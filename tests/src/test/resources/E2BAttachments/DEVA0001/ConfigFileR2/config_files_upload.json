@@ -1,0 +1,12 @@
+{
+   "configType": "box",
+   "consumerId": "BOX_API",
+   "targetOperation": true,
+   "targetInfo":{
+        "targetName": "BOX"
+   },
+   "operationInfo":{
+    "operationType": "FILE-UPLOAD",
+    "parentFolderId": "242796138259"
+   }
+ }

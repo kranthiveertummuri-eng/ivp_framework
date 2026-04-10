@@ -1,0 +1,282 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ichicsr lang="en">
+  <ichicsrmessageheader>
+    <messagetype>ichicsr</messagetype>
+    <messageformatversion>2.1</messageformatversion>
+    <messageformatrelease>2.0</messageformatrelease>
+    <messagenumb>IVP_034s43rfewqwdd324wfv6tdvddfv44_SDT2</messagenumb>
+    <messagesenderidentifier>BP-SWISSMEDIC</messagesenderidentifier>
+    <messagereceiveridentifier>IQVIA_E2B_DEV</messagereceiveridentifier>
+    <messagedateformat>204</messagedateformat>
+    <messagedate>20211117000041</messagedate>
+  </ichicsrmessageheader>
+  <safetyreport>
+    <safetyreportversion>1</safetyreportversion>
+    <safetyreportid>CA-CompanyX-0001</safetyreportid>
+    <primarysourcecountry>CA</primarysourcecountry>
+    <occurcountry>CA</occurcountry>
+    <transmissiondateformat>102</transmissiondateformat>
+    <transmissiondate>20000101</transmissiondate>
+    <reporttype>1</reporttype>
+    <serious>1</serious>
+    <seriousnessdeath>1</seriousnessdeath>
+    <seriousnesslifethreatening>1</seriousnesslifethreatening>
+    <seriousnesshospitalization>1</seriousnesshospitalization>
+    <seriousnessdisabling>2</seriousnessdisabling>
+    <seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+    <seriousnessother>2</seriousnessother>
+    <receivedateformat>102</receivedateformat>
+    <receivedate>19970102</receivedate>
+    <receiptdateformat>102</receiptdateformat>
+    <receiptdate>19980103</receiptdate>
+    <additionaldocument>1</additionaldocument>
+    <documentlist>death certificate, discharge summary, medical history, autopsy report, clinical records, passport,id</documentlist>
+    <fulfillexpeditecriteria>1</fulfillexpeditecriteria>
+    <companynumb>CA-pharmaceutical company-Report1</companynumb>
+    <duplicate>1</duplicate>
+    <casenullification>1</casenullification>
+    <nullificationreason>portions of previous reports were found to be erroneous and key data was missing.  invalid information regarding the drug reaction.  previously transmitted report should be considered completely void.</nullificationreason>
+    <medicallyconfirm>1</medicallyconfirm>
+    <reportduplicate>
+      <duplicatesource>smith, coopers, barnies, and young pharmaceuticals</duplicatesource>
+      <duplicatenumb>nmbr1234567891011121314151617181920</duplicatenumb>
+    </reportduplicate>
+    <reportduplicate>
+      <duplicatesource>smith, coopers, barnies, and young pharmaceuticals</duplicatesource>
+      <duplicatenumb>number12345678910111213141516171819</duplicatenumb>
+    </reportduplicate>
+    <linkedreport>
+      <linkreportnumb>12345678910111213141516171819202122</linkreportnumb>
+    </linkedreport>
+    <linkedreport>
+      <linkreportnumb>report number 123456789101234567891</linkreportnumb>
+    </linkedreport>
+    <primarysource>
+      <reportertitle>technician</reportertitle>
+      <reportergivename>rakesh the 2nd</reportergivename>
+      <reportermiddlename>jogn doe</reportermiddlename>
+      <reporterfamilyname>clarskkent</reporterfamilyname>
+      <reporterorganization>friedman farms industrial pharmaceuticals of aberdeenie, md.</reporterorganization>
+      <reporterdepartment>departments of pharmacology, research and development groups</reporterdepartment>
+      <reporterstreet>12345 hammermill boulevard, suite 24100a</reporterstreet>
+      <reportercity>Vancouver</reportercity>
+      <reporterstate>Ontario</reporterstate>
+      <reporterpostcode>85226-0301ab</reporterpostcode>
+      <reportercountry>CA</reportercountry>
+      <qualification>1</qualification>
+      <literaturereference>Kundal, S. Seizure and delirium secondary to carboplatin and pantoprazole therapy-induced hypomagnesemia in a cancer patient.. Clinical Case Reports. 2021;9(8):10.1002/ccr3.4572</literaturereference>
+      <studyname>sponsor study number 12345678912345</studyname>
+      <sponsorstudynumb>IVP001</sponsorstudynumb>
+      <observestudytype>2</observestudytype>
+    </primarysource>
+    <sender>
+      <sendertype>1</sendertype>
+      <senderorganization>pharmaceutical company</senderorganization>
+      <senderdepartment>departments of international public policy and drug research</senderdepartment>
+      <sendertitle>technician</sendertitle>
+      <sendergivename>eduardo ricardo san riviera</sendergivename>
+      <sendermiddlename>roberto de miel</sendermiddlename>
+      <senderfamilyname>vasquez de navarro de santa camposa</senderfamilyname>
+      <senderstreetaddress>54321 hammermill boulevard, suite 12345a</senderstreetaddress>
+      <sendercity>Montreal</sendercity>
+      <senderstate>Nunavut</senderstate>
+      <senderpostcode>85226-0301abc</senderpostcode>
+      <sendercountrycode>CA</sendercountrycode>
+      <sendertel>4105550001</sendertel>
+      <sendertelextension>12345</sendertelextension>
+      <sendertelcountrycode>001</sendertelcountrycode>
+      <senderfax>4105500078</senderfax>
+      <senderfaxextension>54321</senderfaxextension>
+      <senderfaxcountrycode>001</senderfaxcountrycode>
+      <senderemailaddress>theaireworld@uniteddrugr.com</senderemailaddress>
+    </sender>
+    <receiver>
+      <receivertype>6</receivertype>
+      <receiverorganization>national organization for alternative affordable antibiotics</receiverorganization>
+      <receiverdepartment>department of standards in research, development, and policy</receiverdepartment>
+      <receivertitle>researcher</receivertitle>
+      <receivergivename>annabella christine katherine</receivergivename>
+      <receivermiddlename>anna maria</receivermiddlename>
+      <receiverfamilyname>antonita-guillermo marvellosa</receiverfamilyname>
+      <receiverstreetaddress>98765 hammermill boulevard, suite 123456</receiverstreetaddress>
+      <receivercity>Toronto</receivercity>
+      <receiverstate>Quebec</receiverstate>
+      <receiverpostcode>10101-987654</receiverpostcode>
+      <receivercountrycode>CA</receivercountrycode>
+      <receivertel>7035550002</receivertel>
+      <receivertelextension>54321</receivertelextension>
+      <receivertelcountrycode>023</receivertelcountrycode>
+      <receiverfax>7035550009</receiverfax>
+      <receiverfaxextension>12345</receiverfaxextension>
+      <receiverfaxcountrycode>023</receiverfaxcountrycode>
+      <receiveremailaddress>theabsoltireworld@unitugrese567890.com</receiveremailaddress>
+    </receiver>
+    <patient>
+      <patientinitial>BWP</patientinitial>
+      <patientinvestigationnumb>16862</patientinvestigationnumb>
+      <patientbirthdateformat>102</patientbirthdateformat>
+      <patientbirthdate>19560301</patientbirthdate>
+      <patientsex>1</patientsex>
+      <patientdeath>
+        <patientdeathdateformat>610</patientdeathdateformat>
+        <patientdeathdate>202105</patientdeathdate>
+        <patientautopsyyesno>3</patientautopsyyesno>
+        <patientdeathcause>
+          <patientdeathreportmeddraversion>24.0</patientdeathreportmeddraversion>
+          <patientdeathreport>10042244</patientdeathreport>
+        </patientdeathcause>
+        <patientautopsy>
+          <patientdetermautopsmeddraversion>24.0</patientdetermautopsmeddraversion>
+          <patientdetermineautopsy>10000369</patientdetermineautopsy>
+        </patientautopsy>
+      </patientdeath>
+      <reaction>
+        <primarysourcereaction>disease progression</primarysourcereaction>
+        <reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+        <reactionmeddrallt>10051398</reactionmeddrallt>
+        <reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+        <reactionmeddrapt>Malignant neoplasm progression</reactionmeddrapt>
+        <termhighlighted>3</termhighlighted>
+        <reactionoutcome>5</reactionoutcome>
+      </reaction>
+      <reaction>
+        <primarysourcereaction>HIV infection</primarysourcereaction>
+        <reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+        <reactionmeddrallt>10020161</reactionmeddrallt>
+        <reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+        <reactionmeddrapt>HIV infection</reactionmeddrapt>
+        <reactionoutcome>3</reactionoutcome>
+      </reaction>
+      <test>
+        <testdateformat>610</testdateformat>
+        <testdate>202105</testdate>
+        <testname>10055157</testname>
+        <testresult>0.61</testresult>
+        <testunit>ng/dL</testunit>
+        <moreinformation>1</moreinformation>
+      </test>
+      <test>
+        <testdateformat>610</testdateformat>
+        <testdate>202105</testdate>
+        <testname>10053792</testname>
+        <testresult>1.71</testresult>
+        <testunit>pg/ml</testunit>
+        <moreinformation>1</moreinformation>
+      </test>
+      <drug>
+        <drugcharacterization>1</drugcharacterization>
+        <medicinalproduct>PdM UAT INV Clinical Drug 1</medicinalproduct>
+        <obtaindrugcountry>US</obtaindrugcountry>
+        <drugbatchnumb>ABL-1370, ABU-1070</drugbatchnumb>
+        <drugauthorizationholder>PHR</drugauthorizationholder>
+        <drugstructuredosagenumb>195</drugstructuredosagenumb>
+        <drugstructuredosageunit>003</drugstructuredosageunit>
+        <drugseparatedosagenumb>1</drugseparatedosagenumb>
+        <drugintervaldosageunitnumb>2</drugintervaldosageunitnumb>
+        <drugintervaldosagedefinition>803</drugintervaldosagedefinition>
+        <drugdosagetext>195 milligram, q2wk</drugdosagetext>
+        <drugadministrationroute>042</drugadministrationroute>
+        <drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+        <drugindication>10060121</drugindication>
+        <drugstartdateformat>102</drugstartdateformat>
+        <drugstartdate>20210512</drugstartdate>
+        <actiondrug>6</actiondrug>
+        <activesubstance>
+          <activesubstancename>PdM UAT Drug Ingredient 1</activesubstancename>
+        </activesubstance>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10051398</drugreactionasses>
+          <drugassessmentsource>REPORTER</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>No Information</drugresult>
+        </drugreactionrelatedness>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10051398</drugreactionasses>
+          <drugassessmentsource>COMPANY</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Not Related</drugresult>
+        </drugreactionrelatedness>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020161</drugreactionasses>
+          <drugassessmentsource>REPORTER</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Not Related</drugresult>
+        </drugreactionrelatedness>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020161</drugreactionasses>
+          <drugassessmentsource>COMPANY</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Related</drugresult>
+        </drugreactionrelatedness>
+      </drug>
+      <drug>
+        <drugcharacterization>1</drugcharacterization>
+        <medicinalproduct>PdM UAT INV Clinical Drug 1</medicinalproduct>
+        <obtaindrugcountry>US</obtaindrugcountry>
+        <drugbatchnumb>ABL-1370, ABU-1070</drugbatchnumb>
+        <drugauthorizationholder>PHR</drugauthorizationholder>
+        <drugstructuredosagenumb>195</drugstructuredosagenumb>
+        <drugstructuredosageunit>003</drugstructuredosageunit>
+        <drugseparatedosagenumb>1</drugseparatedosagenumb>
+        <drugintervaldosageunitnumb>2</drugintervaldosageunitnumb>
+        <drugintervaldosagedefinition>803</drugintervaldosagedefinition>
+        <drugdosagetext>195 milligram, q2wk</drugdosagetext>
+        <drugadministrationroute>042</drugadministrationroute>
+        <drugstartdateformat>102</drugstartdateformat>
+        <drugstartdate>20210515</drugstartdate>
+        <actiondrug>6</actiondrug>
+        <activesubstance>
+          <activesubstancename>PdM UAT Drug Ingredient 1</activesubstancename>
+        </activesubstance>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10051398</drugreactionasses>
+          <drugassessmentsource>REPORTER</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>No Information</drugresult>
+        </drugreactionrelatedness>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10051398</drugreactionasses>
+          <drugassessmentsource>COMPANY</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Not Related</drugresult>
+        </drugreactionrelatedness>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020161</drugreactionasses>
+          <drugassessmentsource>REPORTER</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Not Related</drugresult>
+        </drugreactionrelatedness>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020161</drugreactionasses>
+          <drugassessmentsource>COMPANY</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Related</drugresult>
+        </drugreactionrelatedness>
+      </drug>
+      <summary>
+        <narrativeincludeclinical>This 65-year-old male patient was involved in a  study described as "PdM (PdM UAT INV Generic Drug 1) Patient Support Program" (Protocol: PdM PAP). The patient (patient ID: 16862) received PdM UAT INV Generic Drug 1. The report describes a case of fatal MALIGNANT NEOPLASM PROGRESSION (disease progression). 
+
+On 12-May-2021, the patient started PdM UAT INV Generic Drug 1 (batch no. 1370, 1070) (IV), (195 milligram, every 2 weeks). On an unknown date, the patient experienced MALIGNANT NEOPLASM PROGRESSION (seriousness criteria death and medically significant). The patient died in May 2021. 
+The reported cause of death was underlying disease. It is unknown if an autopsy was performed. Patients caretaker informed on 04-Jun-2021 that patient expired before two weeks back due to disease progression without taking infusion and caretaker was not in state to confirm death date so 21-May-2021 as mentioned as atop date. 
+
+For PdM UAT INV Generic Drug 1(IV), the reporter did not provide any causality assessments. 
+PdM UAT INV Generic Drug 1 used for Squamous cell carcinoma of Head and Neck 
+
+Requested for batch number
+
+PHR Medical Evaluation Comment:
+This patient died due to malignant neoplasm progression after receiving PdM UAT INV Generic Drug 1 therapy. Malignant neoplasm progression leading to fatal outcome is inherent to the nature of the underlying malignancy and was considered not related to study therapy.</narrativeincludeclinical>
+        <sendercomment>PHR Medical Evaluation Comment:
+This patient died due to malignant neoplasm progression after receiving PdM UAT INV Generic Drug 1 therapy. Malignant neoplasm progression leading to fatal outcome is inherent to the nature of the underlying malignancy and was considered not related to study therapy. The reporter agrees to above comments.</sendercomment>
+      </summary>
+    </patient>
+  </safetyreport>
+</ichicsr>

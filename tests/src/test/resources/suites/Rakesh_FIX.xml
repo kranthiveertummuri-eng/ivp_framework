@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Formal V6 Cycle 2" parallel="methods" thread-count="4">
+    <test name="Formal V6 Cases Cycle 2">
+        <packages>
+            <!--package name="web.caseintake.inboxitems.ELEM_102150.*"/-->
+            <!--package name="web.caseintake.intakeitems.ELEM_100089.*"></package-->
+            <!--package name="web.caseintake.inboxitems.ELEM_94019.*"></package-->
+            <!--package name="web.caseintake.inboxitems.ELEM_92114.*"></package-->
+            <package name="web.caseintake.intakeitems.ELEM_113581.*"></package>
+        </packages>
+        <classes>
+            <!--IT Affiliate -->
+            <!--class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR2FDACaseCreation"></class-->
+            <!--class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR2PlusCaseCreation"></class-->
+            <!--class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForPVICaseCreation"></class-->
+            <!--class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR2EMACaseCreation"></class-->
+            <!--class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR3EMACaseCreation"></class-->
+            <!--class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR2FDACaseFollowUpCreationTest"></class-->
+            <!--class name="web.caseintake.intakeitems.ELEM_40504.CreateNewCaseAnywayFromModalWindowTest"></class>
+            <class name="web.caseintake.smoke.fileupload.UploadUniqueFileToInboxInProgressTest"></class>
+            <class name="web.caseintake.intakeitems.bulkprint.ELEM_99284.ELEM_99652.verifyBulkPrintSuccessSummaryAndIntakeTest"></class>
+            <class name="web.caseintake.intakeitems.print.ELEM_81785.NotOwnerDownloadPrintReportTest"></class -->
+<!--            <class name="web.caseintake.intakeitems.ELEM_62171.VerifyMarkingDocumentStatusUploadedManuallyTest"/>-->
+        </classes>
+    </test>
+</suite>

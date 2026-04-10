@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Regression V6.1" parallel="classes" thread-count="3">
+    <test name="DVC">
+        <classes>
+            <class name="web.caseintake.intakeitems.ELEM_65126.VerifyEventHospitalizationBlankDVCTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_65126.VerifyEventHospitalizationWithPopulatedStartDateDVCTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_65126.VerifyEventHospitalNameAsBlankDVCTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_65310.VerifyNotCodedProductDVCTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_65310.VerifyProductIndicatorDVCTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_65310.VerifyProductNameAsReportedDVCTEst"/>
+            <class name="web.caseintake.intakeitems.ELEM_65310.VerifySuspectProductDVCTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_75006.VerifyEventDiagnosisDVCTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_77227.VerifyInitialFollowUpCRDAndMRDRulesTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_81338.VerifyUserNotAccessToIntakeFromE2BTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_81338.VerifyUserNotAccessToProductsIntakeFromE2BTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_81338.VerifyUserNotAccessToSpontaneousIntakeFromE2BTest"/>
+        </classes>
+    </test>
+</suite>

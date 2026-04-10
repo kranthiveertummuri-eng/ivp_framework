@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Promethium Smoke Cases" parallel="classes" thread-count="1">
+
+    <test name="Promethium Smoke Cases">
+        <classes>
+            <!--<class name="web.promethium.PII_Protection.V8.ELEM_156233_VerifyMultipleUsersPiiAccessForSameBU_CI"/>-->
+            <!--<class name="web.promethium.BU_Change.V8.ELEM_159281_VerifyErrorWhenBUIsDifferent"/>-->
+            <!--<class name="singlethread.promethium.Security.V8.ELEM_157587_VerifyMultiBUAssignment"/>-->
+            <!--&lt;!&ndash;&lt;!&ndash;cadmium&ndash;&gt;&ndash;&gt;-->
+            <class name="singlethread.promethium.Switch_BU.V8.ELEM_137599_VerifySwitchBUTest"/>
+            <!--<class name="web.promethium.PriorityAssignment.V8.ELEM_124710_IntakeAssignedToQueueAfterAutoBUAssignment"/>-->
+        </classes>
+    </test>
+</suite>

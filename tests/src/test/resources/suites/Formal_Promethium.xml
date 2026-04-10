@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Promethium New Cases" parallel="classes" thread-count="1">
+
+    <test name="Promethium New Cases">
+        <classes>
+            <class name="web.promethium.ELEM_171744.VerifyJustificationStepRemoval_ELEM169613"/>
+            <class name="web.promethium.ELEM_171744.VerifyJustificationStepRemoval_ELEM169541"/>
+            <class name="web.promethium.ELEM_171744.VerifyJustificationStepRemoval_ELEM169553"/>
+
+            <class name="web.promethium_sm.actionSecurity.VerifyGenerateDraftEnabled_ELEM152070"/>
+            <class name="web.promethium_sm.actionSecurity.VerifyGenerateFinalEnabled_ELEM152071"/>
+            <class name="web.promethium_sm.actionSecurity.VerifyGenerateFinalDisabled_ELEM152069"/>
+            <class name="web.promethium_sm.actionSecurity.VerifyBulkReportGeneration_ELEM152491"/>
+            <class name="web.promethium_sm.actionSecurity.VerifyGenerateDraftDisabled_ELEM152068"/>
+            <class name="web.promethium_sm.actionSecurity.VerifyReportGenerationFromReportDetails_ELEM151127"/>
+
+            <class name="web.promethium.bulkAssignments.VerifyInboxBulkAssignments_ELEM169831"/>
+            <class name="web.promethium.bulkAssignments.VerifyInboxBulkAssignments_ELEM170273"/>
+            <class name="web.promethium.bulkAssignments.VerifyIntakeBulkAssignments_ELEM169905"/>
+            <class name="web.promethium.bulkAssignments.VerifyCaseBulkAssignments_ELEM170307"/>
+
+            <class name="web.promethium.PriorityAssignment.V8.ELEM_124469_CaseAssignedToCurrentWorkflowStageQueueAfterAutoBUAssignment"/>
+            <class name="web.promethium.Security.V8.ELEM_124532_BusinessUnitAssignmentWindowAfterCancelAutoBUAssignment"/>
+            <class name="web.promethium.PriorityAssignment.V8.ELEM_124710_IntakeAssignedToQueueAfterAutoBUAssignment"/>
+            <class name="web.promethium.PriorityAssignment.V8.ELEM_124681_Auto_BU_Assignment_For_Intake_BU"/>
+            <class name="singlethread.promethium.BU_Change.V8.ELEM_158101_IntakeOptionalTasksToQueueAfterChangeBU"/>
+            <class name="web.promethium.PriorityAssignment.V8.ELEM_139092_VerifyToastMessageWhileRoutingDEtoMR"/>
+
+            <class name="web.promethium_sm.editReport.VerifyEditAutoScheduleReportDestination_ELEM158786"/>
+            <class name="web.promethium_sm.editReport.VerifyEditAutoScheduleReportForm_ELEM158784"/>
+            <class name="web.promethium_sm.editReport.VerifyDeletionOfAutoScheduleReport_ELEM158787"/>
+
+            <class name="web.promethium.PII_Attachments.V8.ELEM_161747_CP_VerifyInvalidDocumentsDisplayedOnlyOnDEStage"/>
+            <class name="web.promethium.PII_Attachments.V8.ELEM_161891_CP_VerifyDeleteButtonFunctionalityForNonPIIandPIIUsers"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,627 @@
+ENGLISH;JAPANESE
+"Country of Incidence" is missing.;発現国：空欄
+01-AUG-2021;018月2021
+ABC-001;
+ABC-001 (Coated tablet, 50 mg);ABC-001 (コーティング錠, 50 mg)
+ABC-001 (Coated tablet, 60 mg);ABC-001 (コーティング錠, 60 mg)
+ABC-001 (Coated tablet, 100 mg);ABC-001 (コーティング錠, 100 mg)
+Accept;受領
+ACK Status;ACK ステータス
+Accept All;すべてを受領
+Active;アクティブ
+Active (Y/N);アクティブ
+Actions;アクション
+Add;追加
+Add All;すべてを追加
+Add Justification;理由を追加
+Address Information;住所
+App Launcher;アプリケーション
+Are any subjects given this investigational drug?;投薬中の症例の有無
+AE as Reported;報告された有害事象名
+AE - MedDRA LLT;有害事象名 - MedDRA LLT
+AE - MedDRA PT;有害事象名 - MedDRA PT
+A configured value must be selected from the study browser before the study can be successfully encoded and saved;試験を正常にエンコードして保存するには、試験ブラウザから設定された値を選択する必要があります。
+A phase I open label study for IVP Product 1;IVP製品1の第 I 相非盲検試験
+Analysis of Similar Events;類似事象の解析
+Available;利用可能
+Available Fields;選択可能な項目
+Assign To Self;自分に割り当て
+Attachments;添付ファイル
+Archived;アーカイブ済み
+Batch Information;バッチ情報
+Batch Lot Tested;バッチ/ロット 調査済
+New Task;新規のタスク
+Blinded;盲検
+Blinding Status;盲検状況
+Blinding Type;盲検の種類
+Bulk Print Job;一括印刷ジョブ
+Cancel;キャンセル
+Contact for Correspondence;レター送付先
+Case Category;症例分類
+Case Category is missing.;症例の分類：空欄
+Case Intake;ケースインテーク
+Cause of Death / Autopsy;死因/剖検
+Case Compare;症例比較画面
+Case Comparison;症例の比較
+Case Merge;症例統合
+Case Processing;ケース処理
+Case Narrative;臨床経過及びその他の記述情報
+Case Number;症例番号
+Case number;症例番号
+Case Overview;症例概要
+Case Processing;ケース処理
+Case State;症例ステータス
+Case Type;症例の種類
+Case Type is missing.;症例の種類：空欄
+Change Owner;責任者の変更
+Central Receipt Date;セントラル情報入手日
+Central Receipt Date cannot be a future date.;セントラル情報入手日 ：未来日付は入力できません
+City;市区町村
+Clear All;すべてクリア
+Clinical Trial;臨床試験
+Close;クローズ
+Close Edit form;編集フォームを閉じる
+Close Form Print Preview;フォーム印刷プレビューを閉じる
+Close this window;このウィンドウを閉じる
+Coded;コーディング
+Company Comments;企業の意見
+Company Diagnosis ;企業の診断
+Company Diagnosis - MedDRA LLT;企業の診断 - MedDRA LLT
+Company Diagnosis - MedDRA PT;企業の診断 - MedDRA PT
+Compare;比較
+Complete;完了
+Complete this field.;この項目を入力してください。
+Contact Information;連絡先の情報
+Country;国
+Country Of Incidence;発現国
+Common Name Compartment;一般名区分
+Company Product Browser;自社品辞書
+Company Product Dictionary Browser;自社製品辞書 Browser
+Complete;完了
+Confirmation;確認
+Concentration;含有量
+Concentration [Unit];含有量 [単位]
+Concomitant;併用薬
+Consumer;消費者
+Condition As Reported;報告された疾病
+Condition - MedDRA LLT;疾病 - MedDRA LLT
+Condition - MedDRA PT;疾病 - MedDRA PT
+Constituent Information;構成銘柄情報
+Constituent Part;成分名
+County;郡
+Create New Case;新規症例の作成
+Mark as Invalid;無効
+Create Follow up;追加情報の作成
+Customize Columns;カラムをカスタマイズ
+Data Entry;データ入力
+Dashboard;ダッシュボード
+Date:;日付:インテイクアイテム番号
+Date of Birth;生年月日
+Date of Death;死亡日
+Death Details;死亡の詳細情報
+Delete;削除
+Department;部署
+Description As Reported;報告された事象名
+Development Phase;開発相
+Doctor;医師
+Document Name;文書名
+Document processing;文書処理
+Document Processing Status;ドキュメント処理ステータス
+Dosage Information;投与情報
+Double blinded;二重盲検
+Drug Name;薬剤名
+Drug Code;薬剤コード
+Drug Code Compartment 1;薬剤コード区分1
+Drug Code Compartment 2;薬剤コード区分２
+Duplicate Search;重複検索
+Edit;編集
+Edit Narrative and Case Comment;臨床経過及びその他の記述情報とコメント (新規)
+Edit Patient;患者 (編集)
+Edit Reporter;報告者 (編集)
+Edit Study;試験 (編集)
+Email Address;メールアドレス
+"Email ID" is not formatted correctly.;メール ID：書式が正しくありません
+Encoded successfully.;正常にエンコードすることができました。
+End Date;終了日
+Event As Reported;報告された事象名
+Event;有害事象
+Event - MedDRA SOC;有害事象名 - MedDRA SOC
+Event - MedDRA HLGT;有害事象名 - MedDRA HLGT
+Event - MedDRA HLT;有害事象名 - MedDRA HLT
+Event - MedDRA LLT;有害事象名 - MedDRA LLT
+Event - MedDRA PT;有害事象名 - MedDRA PT
+Event - Product Assessments;有害事象 - 製品 評価
+Events;有害事象
+Event Information;有害事象情報
+Event - Product Assessment;有害事象 - 製品 評価
+Exception: Validation;例外: バリデーション
+Exclude Inactive Studies;無効な試験を除外する
+Exclude Withdrawn License;廃止されたライセンスを除外する
+External Error Case not Created;IVP外エラー：症例は作成されませんでした
+Finalization;最終化
+First Dose;初回投与日
+First Name;名
+Follow Up;追加情報 1
+Follow Up Received;続報受領
+Formulation;剤型
+Form Print Preview;フォーム印刷プレビュー
+Full Search;完全検索
+File Name;ファイル名
+Generic Name;一般名
+Generate;作成
+Group 1;グループ 1
+HCP Other;その他の医療専門家
+Health Care Professional;医療専門家
+Hold Justification;保留の理由
+Hospitalization for treatment or extension of hospitalization period;治療のための入院又は入院期間の延長が
+Inbox Item;インボックスアイテム
+Inbox Item #;インボックスアイテム番号
+Incoming file contains followup information to existing case selected;受信ファイルには選択された既存症例の追加情報が含まれています
+Indication As Reported;報告された使用理由
+Initials;イニシャル
+Initial / Follow Up;初回情報 / 追加情報
+Inactive Studies;無効な試験
+Inbox Status;インボックスステータス
+Include Inactive Studies;無効な試験を含む
+Include Withdrawn License;廃止されたライセンスを含める
+Include Archive Records;アーカイブのレコードを含む
+Incoming file is not related to existing case selected;受信ファイルは選択された既存症例に関連していない
+Indication As Reported;報告された使用理由
+Indication - MedDRA LLT;使用理由 - MedDRA LLT
+Indication - MedDRA PT;使用理由 - MedDRA PT
+Intake Dashboard;インテイクダッシュボード
+Intake Number;インテイク番号
+Intake Status;インテイクステータス
+Intake Item #;インテイクアイテム番号
+Intake Items by Channel;入手方法ごとのインテイクアイテム
+Intake Item list;インテイクアイテムリスト
+Intake Items by Status;ステータスごとのインテイクアイテム
+Intake Item received more than 1 Day ago;1日以上前に入手したインテイクアイテム
+Intake Status Review;インテイクステータスレビュー
+Institution ID;施設ID
+Institution Information;施設情報
+Institution Lookup;施設の検索
+Internal Error Case not Created;IVP外エラー：症例は作成されませんでした
+Invalid;無効
+Invalid Justification;無効理由
+Invalidity Date;無効化した日付
+Invalidated By;無効化したユーザー
+In Progress;進行中
+IVP Generic 1;IVP ジェネリック 1
+IVP Generic Placebo 1;IVP ジェネリック プラセボ 1
+IVP-001;スーパードラッグ1ジャパン
+IVP-001 (Tablet, 75 mg);スーパードラッグ1ジャパン (錠剤, 75 mg)
+IVP-002;スーパードラッグ2ジャパン
+IVP-002 (Coated tablet, 100 mg);スーパードラッグ2ジャパン (コーティング錠, 100 mg)
+Japan;日本
+JDrug Browser;JDrug ブラウザ
+JDrug Code;J-DRUGコード
+JDRUG Code;JDrug コード
+JDrug selected Product;JDrug が選択した製品
+Justification;理由
+Justification, Select an Option;理由, オプションを選択
+Fatal;死亡
+Last Dose;最終投与日
+Last Modified Date;最終変更日
+Last Name;姓
+Lab Test Reported;報告された検査名
+License Product Type;廃止されたライセンス
+List View Controls;リストビューコントロール
+Literature;文献
+Literature Information;文献参照情報
+Local Receipt Date;現地情報入手日
+Maintenance FLG;メンテナンスFLG
+Manufacturer Abbreviation;メーカー略称
+Manufacturer Code;製造元コード
+Manufacturer Receipt Date;製造元情報入手日
+Marked As Initial;初回情報としてマーク
+Mark As Invalid;無効
+Mark as Valid;有効
+Masked;マスクされている
+Middle Name;ミドルネーム
+MedDRA Launcher;MedDRA ブラウザ
+Message;メッセージ
+Move selection to Available;選択を利用可能に移動
+Move selection to Selected;選択を選択済みに移動
+Move selection to Visible Fields;参照可能項目 に移動
+Name [Title, First, Last];氏名 [敬称, 名, 姓]
+Name;名前
+Narrative and Case Comments;臨床経過及びその他の記述情報とコメント
+Narrative Supplement;臨床経過及びその他の記述情報の捕捉情報
+Negative ACK generated;否定応答が生成されました
+New;新規
+New Case Created;新規症例が作成された
+New Narrative and Case Comment;臨床経過及びその他の記述情報とコメント (編集)
+New Reporter;報告者 (新規)
+New Study;試験 (新規)
+New Patient;患者 (新規)
+No;いいえ
+None;なし
+No records found;レコードは見つかりませんでした。
+Non-Study Product;治験薬以外
+Notice;通知
+Notification Number;届出回数
+OK;わかった
+On Hold;保留中
+Open label;非盲検
+Open In New Window;新規のウィンドウで開く
+Organization / Institution;施設
+Other;その他
+Outcome;転帰
+Owner;担当者
+Owner Last Name;所有者 姓
+Owner Full Name;責任者氏名
+Owner First Name;所有者 名
+Owner Alias;所有者(別名)
+Owner cannot be changed for Duplicate Inbox status as it's the end state of the record.;重複 インボックスステータスは、レコードの最終状態であるため、責任者を変更することはできません。
+Owner cannot be changed for Accepted Inbox status as it's the end state of the record.;受領済み インボックスステータスは、レコードの最終状態であるため、責任者を変更することはできません。
+Parent;親
+Parent Details;親詳細
+Parent's Medical History;親の治療歴
+Parent's Product History;親の医薬品使用歴
+Patient's Vaccine History;患者のワクチン接種歴
+Patient;患者
+Patient > Patient Details;患者 > 患者情報
+Patient Lab Tests;検査
+Patient Information;患者情報
+PROTECTED;機密情報
+Primary_Reporter;第一次報告者
+Primary Reporter;第一次報告者
+Print Options;印刷オプション
+Protect Confidentiality;機密保護
+Lab Test - MedDRA LLT;検査名 - MedDRA LLT
+Lab Test - MedDRA PT;検査名 - MedDRA PT
+Lab Test Reported;報告された検査名
+Local Receipt Date cannot be a future date.;現地情報入手日 ：未来日付は入力できません
+Medical Treatment;治療
+Patient's Medical History;患者の治療歴
+Patient's Product History;患者の医薬品使用歴
+Patient / Subject ID;患者 / 被験者 ID
+Pending;保留
+Pending As Initial;初期として保留中
+Pending as Initial;初期として保留中
+Personal Information;個人の情報
+Permanent or significant disability/dysfunction;永続的又は顕著な障害・機能不全に陥る
+Phase I;第Ⅰ相
+Physician;医師
+Phone Number;電話番号
+Please note that this change will perform data merge with existing case;この変更により、データが既存症例とマージされますのでご注意ください。
+Postal Code;郵便番号
+Positive ACK generated;肯定応答が生成されました
+Prior Vaccine Related Adverse Events;過去のワクチンに関連する有害事象
+Primary Source Information;プライマリソース情報
+Preview Differences;差異レポートプレビュー
+Proceed;続行
+Proceed anyway;とにかく続行
+Proceed to merge;追加情報
+Product Category;製品カテゴリー
+Product Device Codes;製品機器コード
+Product Identifier;治験薬か否か
+Product Indication;製品使用理由
+Product Indicator;製品識別子
+Product Information;製品情報
+Product Name;製品名
+Product Name as reported;報告された製品名
+Product Name As Reported;報告された製品名
+Product Type;製品の位置付け
+Products;製品
+Product;製品
+Project ID;プロジェクト ID
+Protected;保護
+Protocol ID;プロトコル ID
+QA Investigation Result Date;QA 調査結果入手日
+QA Investigations;QA 調査
+QA Received Date;QA 受付日
+Rash;発疹
+Recently Viewed;
+Reaction As Reported;報告された副作用
+Reaction - MedDRA LLT;副作用 - MedDRA LLT
+Reaction - MedDRA PT;副作用 - MedDRA PT
+Recognize Form;様式を認識
+Reporters;報告者
+Reporter;報告者
+Reporter Browse;報告者
+Reporter ID;報告者 ID
+Reporter Information;報告者情報
+Reporter Search;報告者検索
+Reprocess;再プロセス
+Select Fields to Display;表示する項目を選択
+State or Province;都道府県
+Street Address;住所
+Street Address 2;住所２
+Successfully Generated;正常に生成されました
+Summary of Bulk Print;一括印刷のサマリー
+"Suspect Product" is not encoded.;被疑薬：コーディングされていません
+System successfully submitted request for new case creation;システムは新しいケース作成のリクエストを正常に送信しました
+System will change status of selected Intake now. Do you want to proceed?;システムが、選択されたインテイクのステータスを変更します。続行しますか？
+Target Disease;対象疾患
+Table;テーブル
+The Central Receipt Date is mandatory.;セントラル情報入手日：必須
+The Product has been encoded successfully;製品を正常にエンコードすることができました。
+The Local Receipt Date is mandatory.;現地情報入手日：必須
+thing;もの
+Title / Salutation;敬称
+Total No. of Records Selected;選択されたレコードの合計
+Total No. of Records Successfully Printed;正常に印刷されたレコードの合計
+Total No. of Records Failed to Print;印刷に失敗したレコードの合計
+translation on;翻訳オン
+translation off;翻訳オフ
+Qualification;資格
+Qualification Detail;資格の詳細
+Qualification Information;資格の詳細情報
+Refresh Tab;タブを更新
+Review;レビュー
+Results in Death;死に至るもの
+References;参照番号
+Reporter Comments;報告者の意見
+Relationship;既存症例との関係性
+Return to results;結果に戻る
+Routing Comment;ルーティング コメント
+Run-In;導入期間
+Save;保存
+Search;検索
+Section;項目
+Select;選択
+Selected;選択済み
+Selection;選択
+Select a date;の日付を選択
+Select Item;項目を選択
+Select Item 1;項目を選択 1
+Select list display;リスト表示を選択
+Send for Processing;処理のために送信
+Send notification email;通知メールを送信
+Sender Comments;送信者の意見
+Settings;設定
+Simple Search;簡単な検索
+Solicited;依頼に基づく非自発的な情報源
+sodium chloride;塩化ナトリウム
+SODIUM FLUORIDE 1.1% TOOTHPASTE - DENTAL;フッ化ナトリウム1.1％歯磨き粉-歯科
+SODIUM FLUORIDE 1.1% TOOTHPASTE - DENTAL (Chewable Tablet, 0 );フッ化ナトリウム1.1％歯磨き粉-歯科 (咀嚼錠, 0 )
+Standard Name Code;標準名コード
+Start Date;発現日
+Status;スターテス
+Study Arm Name;試験群名
+Study Arm Name | Study Arm Stage;試験群名 | 試験群ステージ
+Study Arm Phase;試験群フェーズ
+Study Arm Stage;試験群ステージ
+Study Arm(s);試験群
+Study is not encoded.;試験：コーディングされていません
+Study Information;試験情報
+Study Browser;試験ブラウザ
+Study Description;試験詳細
+Study;試験
+Study Phase;開発相
+Study Product;治験製品
+Study Product(s);試験製品
+Study Title;試験名
+Submission;提出
+Submit;提出
+Suspected Follow Up;追加情報の疑い
+Tablet;錠剤
+Today;今日
+United States;日本
+Unblinded by Investigator;治験担当医により開鍵
+Unblinded by Sponsor during Study;試験中に治験依頼者により開鍵
+Unblinding Date;開鍵日
+Unblinding User;開鍵担当者
+Undefined Study Arm;未定義の研究群
+Undefined Study Arm | UNDEFINED;Undefined Study Arm | 試験群ステージ 定義なし
+Undefined Study Arm | Study Arm Stage Undefined;Undefined Study Arm | 試験群ステージ 定義なし
+Upload;アップロード
+Upload File;アップロードされたファイル
+Usage Compartment 1;使用区分1
+Usage Compartment 2;使用区分2
+Yes;はい
+You have not visited all the Sections. Please review all the Section before creating Follow Up.;すべてのセクションにアクセスしていません。追加情報を作成する前に、すべてのセクションを確認してください。
+Your entry does not match the allowed format DD-MMM-YYYY 00:00 AM/PM;エントリが許可された形式と一致しません YYYY-MM-DD 00:00
+Vaccine;ワクチン
+View Error;エラーを表示
+View report (intake items acquired more than 1 day ago);レポートの表示 (1日以上前に入手したインテイクアイテム)
+View report (intake items by status);レポートの表示 (ステータスごとのインテイクアイテム)
+View report (intake items by acquisition method);レポートの表示 (入手方法ごとのインテイクアイテム)
+Was an Autopsy Performed?;剖検は実施されたか？
+Withdrawn License;廃止されたライセンス
+what is needed;必要であるもの
+Wonder Drug US;ワンダードラッグジャパン
+Wonder Drug Vs Placebo | OTHER;Wonder Drug Vs Placebo | その他
+Wonder Drug Vs Placebo | Other;Wonder Drug Vs Placebo | その他
+Wonder Drug Vs Placebo - Arm2 | OTHER;Wonder Drug Vs Placebo - Arm2 | その他
+WNDG002 Run-In | Run-In;WNDG002 Run-In | 導入期間
+WHODD Selected Product;WHODD 選択された製品
+Suspected Follow Up;追加情報の疑い
+System successfully submitted request for new case creation;システムは新しいケース作成のリクエストを正常に送信しました
+Incoming file is not related to existing case selected;受信ファイルは選択された既存症例に関連していない
+Follow Up Received;続報受領
+Follow Up;追加情報 1
+Reporter Institution Organization Browser Icon;報告者
+NF Picklist 5 Value 1;マスクされている
+NF Picklist 5 Value 2;情報入手を試みたが得られなかった
+NF Picklist 5 Value 3;この情報の入手は試みていない
+Organization;施設
+Name;名前
+Fatal;死亡
+Caused / Prolonged Hospitalization;治療のための入院又は入院期間の延長が必要であるもの
+Hospitalization Start Date;入院日
+Hospitalization End Date;退院日
+Close Tab;閉じる
+Weight;体重
+Unit;単位
+Height;身長
+DeathDetails;死亡に関連する情報
+Female;女性
+Days;日
+Pregnant;妊娠中
+Gender;性別
+Neonates;新生児
+Age At Vaccination;ワクチン接種時の年齢
+Age at Onset;発現時の年齢
+Gestation Period;妊娠期間
+Unit is selected but Weight value is not entered;「単位」が選択されていますが、体重 の値が入力されていません
+Unit is selected but Height value is not entered;「単位」が選択されていますが、身長の値が入力されていません
+Unit is selected but Age At Vaccination is not entered;「単位」が選択されていますが、ワクチン接種時の年齢 の値が入力されていません
+Unit is selected but Age at Onset value is not entered;「単位」が選択されていますが、発現時の年齢 の値が入力されていません
+Unit is selected but Gestation Period value is not entered;「単位」が選択されていますが、妊娠期間 の値が入力されていません
+Incorrect Email DVC Message;メール ID：書式が正しくありません
+Device;医療機器
+Manufacturer Details;製造元情報
+Investigator Site Details;施設情報
+Investigator Contact Details;施設担当者連絡先
+translation on;翻訳オン
+translation off;翻訳オフ
+Primary_Reporter;第一次報告者
+Contact for Correspondence;レター送付先
+Middle Name;ミドルネーム
+New Reporter;報告者 (新規)
+Edit Reporter;報告者 (編集)
+Name;名前
+Primary Reporter;第一次報告者
+Document Name;文書名
+Preview;プレビュー
+Storage File Type;格納ファイルの種類
+Document Status;文書ステータス
+Sender Information;症例安全性報告の送信者の情報
+Company Sponsored Interventional Study;企業介入試験
+Great Britain;イギリス
+true;はい
+Study;試験
+Study Type;試験の種類
+Injury;損傷
+jpn;日本語
+Print Options;印刷オプション
+Protect Confidentiality;機密保護
+Generate;作成
+Successfully Generated;正常に生成されました
+Total No. of Records Selected;選択されたレコードの合計
+Total No. of Records Successfully Printed;正常に印刷されたレコードの合計
+Total No. of Records Failed to Print;印刷に失敗したレコードの合計
+Summary of Bulk Print;一括印刷のサマリー
+New Patient;患者 (新規)
+Edit Patient;患者 (編集)
+Date:;日付:
+Intake Item #;インテイクアイテム番号
+Bulk Print Job;一括印刷ジョブ
+Patient > Patient Details;患者 > 患者情報
+PROTECTED;機密情報
+Form Print Preview;フォーム印刷プレビュー
+Close Form Print Preview;フォーム印刷プレビューを閉じる
+Intake Dashboard;インテイクダッシュボード
+Dashboard;ダッシュボード
+Intake Status Review;インテイクステータスレビュー
+Intake Items by Status;ステータスごとのインテイクアイテム
+Intake Item received more than 1 Day ago;1日以上前に入手したインテイクアイテム
+View report (intake items acquired more than 1 day ago);レポートの表示 (1日以上前に入手したインテイクアイテム)
+Intake Items by Channel;入手方法ごとのインテイクアイテム
+Intake Item list;インテイクアイテムリスト
+View report (intake items by status);レポートの表示 (ステータスごとのインテイクアイテム)
+View report (intake items by acquisition method);レポートの表示 (入手方法ごとのインテイクアイテム)
+Upload;アップロード
+Upload File;アップロードされたファイル
+Complete this field.;この項目を入力してください。
+The Central Receipt Date is mandatory.;セントラル情報入手日：必須
+Central Receipt Date cannot be a future date.;セントラル情報入手日 ：未来日付は入力できません
+The Local Receipt Date is mandatory.;現地情報入手日：必須
+Local Receipt Date cannot be a future date.;現地情報入手日 ：未来日付は入力できません
+"Suspect Product" is not encoded.;被疑薬：コーディングされていません
+Section;項目
+Study is not encoded.;試験：コーディングされていません
+Message;メッセージ
+what is needed;必要であるもの
+Initial Receipt date;初回受領日
+Percentage Result;比率の結果
+Preview;プレビュー
+Storage File Type;格納ファイルの種類
+Document Status;文書ステータス
+Sender Information;症例安全性報告の送信者の情報
+Company Sponsored Interventional Study;企業介入試験
+Great Britain;イギリス
+true;はい
+Study;試験
+Study Type;試験の種類
+Injury;損傷
+jpn;日本語
+Gender;性別
+Female;女性
+Last Menstrual Period;最終月経日
+Height;身長
+Weight;体重
+Extracted;抽出済み
+what is needed;必要であるもの
+Reporter Institution Organization Browser Icon;報告者
+NF Picklist 5 Value 1;情報入手を試みたが得られなかった
+NF Picklist 5 Value 2;伏せられている
+NF Picklist 5 Value 3;この情報の入手は試みていない
+Organization / Institution;施設
+Organization;施設
+Name;名前
+Fatal;死亡
+Caused / Prolonged Hospitalization;治療のための入院又は入院期間の延長が必要であるもの
+Hospitalization Start Date;入院日
+Hospitalization End Date;退院日
+Close Tab;閉じる
+Weight;体重
+Unit;単位
+Height;身長
+DeathDetails;死亡に関連する情報
+Female;女性
+Days;日
+Pregnant;妊娠中
+Gender;性別
+Neonates;新生児
+Age At Vaccination;ワクチン接種時の年齢
+Age at Onset;発現時の年齢
+Gestation Period;妊娠期間
+Unit is selected but Weight value is not entered;「単位」が選択されていますが、体重 の値が入力されていません
+Unit is selected but Height value is not entered;「単位」が選択されていますが、身長の値が入力されていません
+Unit is selected but Age At Vaccination is not entered;「単位」が選択されていますが、ワクチン接種時の年齢 の値が入力されていません
+Unit is selected but Age at Onset value is not entered;「単位」が選択されていますが、発現時の年齢 の値が入力されていません
+Unit is selected but Gestation Period value is not entered;「単位」が選択されていますが、妊娠期間 の値が入力されていません
+Incorrect Email DVC Message;メール ID：書式が正しくありません
+Device;医療機器
+Manufacturer Details;製造元情報
+Investigator Site Details;施設情報
+Investigator Contact Details;施設担当者連絡先
+Expiration Date;使用期限
+Implantation Date;移植日
+Explantation Date;外植日
+Device Manufactured Date;機器が製造された日付
+Device Available for Evaluation?;評価可能な機器であるか？
+Date Returned to Manufacturer;回収日
+Date received by Manufacturer;製造元受理日
+Therapy Start Date;治療開始日
+Therapy End Date;治療終了日
+Your entry does not match the allowed format DD-MMM-YYYY;エントリが許可された形式と一致しません YYYY-MM-DD
+Returned to Manufacturer;現品回収
+Therapy Dates;治療日
+The Central Receipt Date is mandatory.;セントラル情報入手日：必須
+The Local Receipt Date is mandatory.;現地情報入手日：必須
+Diagnosis / Symptom;診断/症状
+Symptom;症状
+"Event" is marked as a Symptom, but no Diagnosis is linked.;有害事象」は症状としてマークされていますが、診断がリンクされていません
+Central receipt date is before the local receipt date;「セントラル情報入手日」が「現地情報入手日」よりも前の日付になっています
+Click to View;クリックして表示
+Initial / Follow;初報/続報
+Due Date;出産予定日
+Last Menstrual Period;最終月経日
+Patient Medical Product History Start Date;開始日
+Condition Type;疾患区分
+Subject;件名
+Priority;優先度
+Description;詳細
+High;高
+Medium;中
+Refresh;更新
+Created By;作成者
+Completed;完了
+DVR Generated;DVR 生成された
+Masked;マスクされている
+Asked But Unknown;情報入手を試みたが得られなかった
+Not Asked;この情報の入手は試みていない
+No Information;情報なし
+--None--;--なし--
+Event Hospitalizations;入院
+The record has been updated successfully;レコードは正常に更新されました
+Release Hold;保留解除
+Intake %s is successfully released from hold;インテイク%sの保留を正常に解除しました
+ERROR;エラー
+You can not perform this action while the Intake Item has "Pending" Status;メッセージ : 摂取アイテムがある間は、このアクションを実行できません "保留" 状態
+Justification Other;理由 その他

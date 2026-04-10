@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Smoke Polonium" parallel="classes" thread-count="4">
+    <test name="Smoke Test">
+        <groups>
+            <run>
+                <include name="SmokeV7"/>
+                <include name="SmokeV8"/>
+                <exclude name="Japan"/>
+                <exclude name="FullIVP"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.caseintake.*"/>
+            <package name="web.caseprocessing.*"/>
+            <package name="web.polonium.*"/>
+        </packages>
+    </test>
+</suite>

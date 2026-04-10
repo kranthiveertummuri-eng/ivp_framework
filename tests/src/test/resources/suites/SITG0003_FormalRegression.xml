@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="SITG0003 Formal Regression" parallel="classes" thread-count="3">
+
+    <parameter name = "retry_count" value="1"/>
+
+    <test name="Formal Regression">
+        <packages>
+            <package name="web.caseintake.intakeitems.ELEM_113581.*"/>
+            <package name="web.caseintake.smoke.as2intake.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_117226.*"/>
+            <package name="web.caseintake.smoke.emailintake.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_119391.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_118590.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_123671.*"/>
+        </packages>
+        <classes>
+            <class name="web.caseintake.inboxitems.ELEM_121550.VerifyR3EMAAutoRejectTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerPVIMultipleICSRInvalidIntakeTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_125851.ColumnNameChangedFromOwnerToAssigneeTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_108377.MultiplesSelectionOfSDTests"/>
+            <class name="web.caseintake.intakeitems.bulkprint.ELEM_119380.VerifyIntakeBulkPrintTimestampOnBellNotificationTest"/>
+            <class name="web.caseprocessing.bulkprint.ELEM_119380.VerifyCaseBulkPrintBellNotificationTimestampTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR3MultipleICSRIntakeInvalidTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR3MultipleICSRNewCaseTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR3MultipleICSRDuplicateTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_118590.VerifyE2BIntakeReferencesToolTipTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR2EMAMultipleICSRTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR3NewCaseTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR2FDAMultipleICSRIntakeInvalidTest"/>
+            <class name="web.caseintake.smokeconfluence.VerifyRedactionUtilityAndBoxPreviewer"/>
+            <class name="web.caseintake.smoke.affiliatesecurity.AffiliateSecuritySupervisorSmokeTest"/>
+        </classes>
+    </test>
+</suite>

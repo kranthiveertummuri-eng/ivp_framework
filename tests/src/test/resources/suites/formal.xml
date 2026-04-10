@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Case Intake" parallel="classes" thread-count="3">
+
+    <test name="Regression Test Failures">
+        <packages>
+            <package name="web.caseintake.intakeitems.ELEM_111258.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_119391.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_125851.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_113581.*"/>
+            <package name="web.caseintake.intakeitems.bulkprint.ELEM_119380.*"/>
+            <package name="web.caseprocessing.bulkprint.ELEM_119380.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_118936.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_118590.*"/>
+            <package name="web.caseprocessing.print.ELEM_120143.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_117226.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_121552.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_121554.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_121550.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_136811.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_136811.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_127293.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_127300.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_127285.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_122590.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_119878.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_128503.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_143719.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_143467.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_142433.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_142859.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_142859.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_145590.*"/>
+        </packages>
+        <classes>
+            <class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR3EMACaseFollowUpCreationTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_123671.AlertMessageForBlankCRDAndLRDFieldsTest"></class>
+            <class name="web.caseintake.smoke.as2intake.CreateNewCaseFromAs2R3InboxTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR3MultipleICSRIntakeInvalidTest"></class>
+            <class name="web.caseintake.intakeitems.ELEM_111258.VerifyOtherSeriousCheckboxCheckedForE2BR2Test"></class>
+            <class name="web.caseintake.intakeitems.ELEM_111258.VerifyOtherSeriousCheckboxCheckedForE2BR3Test"></class>
+        </classes>
+    </test>
+
+</suite>

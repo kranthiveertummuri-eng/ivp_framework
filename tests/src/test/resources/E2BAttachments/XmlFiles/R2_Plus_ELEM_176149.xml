@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ichicsr lang="EN">
+    <ichicsrmessageheader>
+        <messagetype>ichicsr</messagetype>
+        <messageformatversion>2.1</messageformatversion>
+        <messageformatrelease>2.0</messageformatrelease>
+       <messagenumb>CDVA__R2+kh__202gj2fg121122</messagenumb>
+    <messagesenderidentifier>PTY-014</messagesenderidentifier>
+    <messagereceiveridentifier>PTY-000</messagereceiveridentifier>
+        <messagedateformat>204</messagedateformat>
+        <messagedate>20240617133457</messagedate>
+    </ichicsrmessageheader>
+    <safetyreport>
+        <safetyreportversion>0</safetyreportversion>
+        <safetyreportid>PVI-FR-2024-001138</safetyreportid>
+        <occurcountry>FR</occurcountry>
+        <reporttype>1</reporttype>
+        <serious>1</serious>
+        <seriousnessdeath>2</seriousnessdeath>
+        <seriousnesslifethreatening>2</seriousnesslifethreatening>
+        <seriousnesshospitalization>2</seriousnesshospitalization>
+        <seriousnessdisabling>1</seriousnessdisabling>
+        <seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+        <seriousnessother>2</seriousnessother>
+        <receivedateformat>102</receivedateformat>
+        <receivedate>20240617</receivedate>
+        <receiptdateformat>102</receiptdateformat>
+        <receiptdate>20240617</receiptdate>
+        <companynumb>PVI-FR-2024-001138</companynumb>
+        <primarysource>
+            <reportertitle />
+            <reportergivename>Antonio</reportergivename>
+            <reporterfamilyname>Russi</reporterfamilyname>
+            <reporterstreet>Quevedo 20</reporterstreet>
+            <reportercity>Irixoa</reportercity>
+            <reporterpostcode>15313</reporterpostcode>
+            <reportercountry>FR</reportercountry>
+            <qualification>1</qualification>
+        </primarysource>
+        <primarysource>
+            <reportertitle />
+            <reportergivename>Javier</reportergivename>
+            <reporterfamilyname>Herrero</reporterfamilyname>
+            <reporterorganization>Clínica Universidad de Navarra</reporterorganization>
+            <reporterstreet>Rúa do Paseo 76</reporterstreet>
+            <reportercity>Tomares</reportercity>
+            <reporterpostcode>41940</reporterpostcode>
+            <reportercountry>ES</reportercountry>
+            <qualification>3</qualification>
+        </primarysource>
+        <sender>
+            <sendertype>1</sendertype>
+            <senderorganization>PTY-014</senderorganization>
+            <senderdepartment>DS&amp;E</senderdepartment>
+            <sendertitle>IVP COLLECT</sendertitle>
+        </sender>
+        <receiver>
+            <receivertype>1</receivertype>
+            <receiverorganization>PTY-000</receiverorganization>
+            <receiverdepartment>DS&amp;E</receiverdepartment>
+            <receivertitle>IVP</receivertitle>
+        </receiver>
+        <patient>
+            <patientinitial>AD</patientinitial>
+            <patientonsetage />
+            <patientonsetageunit />
+            <gestationperiod />
+            <patientweight>4</patientweight>
+            <patientheight />
+            <patientsex>1</patientsex>
+            <patientmedicalhistorytext />
+            <reaction>
+                <primarysourcereaction>Cleft lip</primarysourcereaction>
+                <reactionmeddrallt>Cleft lip</reactionmeddrallt>
+                <reactionoutcome>3</reactionoutcome>
+            </reaction>
+            <drug>
+                <drugcharacterization>1</drugcharacterization>
+                <medicinalproduct>CAMPATH-1H</medicinalproduct>
+                <drugbatchnumb>AMTX2234</drugbatchnumb>
+                <drugstructuredosagenumb>12</drugstructuredosagenumb>
+                <drugstructuredosageunit>003</drugstructuredosageunit>
+                <drugseparatedosagenumb>4</drugseparatedosagenumb>
+                <drugintervaldosageunitnumb>1</drugintervaldosageunitnumb>
+                <drugintervaldosagedefinition>804</drugintervaldosagedefinition>
+                <drugdosagetext />
+                <drugdosageform>Lyophilisate for suspension</drugdosageform>
+                <drugadministrationroute>042</drugadministrationroute>
+                <drugindication>Relapsing multiple sclerosis</drugindication>
+                <drugstartdateformat>102</drugstartdateformat>
+                <drugstartdate>20200611</drugstartdate>
+                <drugenddateformat>102</drugenddateformat>
+                <drugenddate>20230708</drugenddate>
+                <actiondrug>6</actiondrug>
+                <drugadditional></drugadditional>
+                <drugreactionrelatedness />
+            </drug>
+            <summary>
+                <narrativeincludeclinical>This case was reported through PVI by a registered user and has provided consent for follow-up contact.
+******************* START OF PRODUCT TAB **********************
+-----------------START OF CAMPATH-1H---------------------------------
+
+##Is the therapy ongoing?: Non
+##Was the suspect product used outside the terms of the approved product labelling?: Non
+##(TBE)Please provide the infusion/drug administration location: Hôpital/clinique
+##Do you have the batch / lot number available?: Oui
+-------------------END OF CAMPATH-1H---------------------------------
+******************* END OF PRODUCT TAB **********************
+******************* Start of Event Information **********************
+-----------------START OF Cleft lip---------------------------------
+
+##Was there any corrective treatment?: Non
+##(TBE)Was the safety information/side effect(s) related to a Sanofi product?: En rapport
+##If several Sanofi suspect drugs are reported, please specify the ones which are considered responsible of this safety information.  CAMPATH-1H
+##Was the safety information reported as serious: Oui, c'était grave
+##If yes, did the safety information/side effect result in any of the following?: A provoqué une anomalie ou une malformation congénitales.
+-------------------END OF Cleft lip---------------------------------
+******************* End of  Event Information **********************
+*******************START OF  Patient ********************
+##Where did the patient experience the safety information?: ES
+##What is the gender of the patient?: Homme
+##Was there parental drug exposure?: Oui
+##(TBE)Does the patient have a medical history/condition, concomitant disease and risk factor or lab tests?: Non
+##(TBE)Is the patient involved in a Sanofi Program or study (i.e. Patient Program, Market Research, Clinical trial,…?): Oui
+##Patient ID (if applicable/available): 324123456
+##What is the program/study name or ID?: OBS13434
+##If date of birth and patient's age are unknown, please select an age group: 2 
+ ********************END OF  Patient ********************
+
+*******************START OF  Coordonnées du contact ********************
+##(TBE)Are you responding to Sanofi Pharmacovigilance Follow-up request?: Non
+##Were you provided with a Sanofi case reference number?: Non
+##Email address_3: testuser4hcp@yopmail.com
+##(TBE)Qualification_3: Employé(e) Sanofi
+##Phone Number_1: 739 561 928
+##Email address_1: Sample@test.com
+##Is Sanofi authorized to contact the reporter regarding this notification?_1: Oui
+##Phone Number_3: 03.53.10.87.20
+##Postcode/Zipcode_3: 60100
+##(TBE)State/Province/Region_3: Picardie
+##Town/City_3: Creil
+##Address line 1_3: 11 boulevard Bryas
+##Last Name_3: Collect
+##First Name_3: Sanofi
+##Clock Start Date: 17-Jun-2024
+##Would you recommend contacting another healthcare professional if we need more information about your report?_2: Oui
+##Email address_2: hcpspain@yopmail.com
+##Phone Number_2: 649 098 773 
+ ********************END OF  Coordonnées du contact ********************</narrativeincludeclinical>
+                </summary>
+        </patient>
+    </safetyreport>
+</ichicsr>

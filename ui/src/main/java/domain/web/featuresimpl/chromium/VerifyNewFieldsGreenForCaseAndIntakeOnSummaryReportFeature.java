@@ -1,0 +1,31 @@
+package domain.web.featuresimpl.chromium;
+
+import domain.web.featuresimpl.Feature;
+import domain.web.pageobjects.pages.CaseIntakePageFactory;
+
+import java.io.File;
+
+public class VerifyNewFieldsGreenForCaseAndIntakeOnSummaryReportFeature implements Feature {
+
+    private final File differenceReport;
+    private final String field;
+    private final Character fieldSelected;
+    private final int index;
+
+    public VerifyNewFieldsGreenForCaseAndIntakeOnSummaryReportFeature(File differenceReport, String field, Character fieldSelected, int index) {
+        this.differenceReport = differenceReport;
+        this.field = field;
+        this.fieldSelected = fieldSelected;
+        this.index = index;
+    }
+
+    @Override
+    public void init() {
+    }
+
+    @Override
+    public void execute() {
+        CaseIntakePageFactory.getPDFReportParsing()
+                .verifySummaryReportFieldIsGreenColoredAtIndex(differenceReport, field, fieldSelected, index);
+    }
+}

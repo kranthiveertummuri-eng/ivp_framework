@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Inbox_Part3" parallel="classes" thread-count="3">
+    <test name="Inbox Part 3">
+        <groups>
+            <run>
+                <include name="Regression"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.caseintake.inboxitems.ELEM_118936.*"/>
+            <package name="web.caseprocessing.print.ELEM_120143.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_119582.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_123671.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_119878.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_127285.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_127293.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_127300.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_122590.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_128503.*"/>
+        </packages>
+    </test>
+</suite>

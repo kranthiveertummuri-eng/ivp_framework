@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Polonium Smoke Confluence Page" parallel="methods" thread-count="4">
+    <test name="Polonium Smoke">
+        <classes>
+
+            <!-- E2B ACK & NACK & MDN Error & Received -->
+            <class name="web.caseintake.inboxitems.ELEM_121550.VerifyR3EMAiTriageAcceptedTest"/>
+<!--            <class name ="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR3EMAACaseCreationAndVerifyACKAndMDNReceivedStatusTest"/>-->
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2PlusCaseCreationAndVerifyACKAndMDNReceivedStatusTest"/>
+            <!-- E2B Intake Creation -->
+            <class name="web.caseintake.smokeconfluence.CreateAs2PviInboxTest"/>
+            <class name="web.caseintake.smokeconfluence.CreateAs2R2InboxAndSingleICSRTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR2EMACaseCreation"/>
+<!--            <class name="web.caseintake.smoke.as2intake.CreateNewCaseFromAs2R2ParameterInboxTest"/>-->
+            <class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR3EMACaseCreation"/>
+<!--            <class name="web.caseintake.smokeconfluence.CreateNewCaseFromAs2R2PlusInboxTest"/>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_115912.GenerateMultipleR2EMAICSRTest"/>-->
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2EMACaseCreationAndVerifyACKAndMDNErrorStatusTest"/>
+
+
+
+
+
+        </classes>
+    </test>
+</suite>

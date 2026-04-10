@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="ReRun suite" parallel="classes" thread-count="3">
+    <listeners>
+        <listener class-name="reporting.LightningCustomEmailReport"></listener>
+    </listeners>
+    <test name="Polonium - ReRun Kranthiveer">
+        <groups>
+            <run>
+                <include name="ELEM-167544"/>
+                <include name="ELEM-167537"/>
+                <include name="ELEM-167529"/>
+                <include name="ELEM-167491"/>
+                <include name="ELEM-165454"/>
+                <include name="ELEM-165453"/>
+                <include name="ELEM-165450"/>
+                <include name="ELEM-160670"/>
+                <include name="ELEM-159868"/>
+                <include name="ELEM-159865"/>
+
+                <include name="ELEM-159864"/>
+                <include name="ELEM-159863"/>
+                <include name="ELEM-159862"/>
+                <include name="ELEM-159856"/>
+                <include name="ELEM-159854"/>
+                <include name="ELEM-159853"/>
+                <include name="ELEM-159852"/>
+                <include name="ELEM-159850"/>
+                <include name="ELEM-159204"/>
+                <include name="ELEM-159132"/>
+
+                <include name="ELEM-158896"/>
+                <include name="ELEM-142649"/>
+<!--                <include name="ELEM-159850"/>-->
+<!--                <include name="ELEM-159204"/>-->
+<!--                <include name="ELEM-159132"/>-->
+
+<!--                <include name="ELEM-77748"/>-->
+<!--                <include name="ELEM-167177"/>-->
+<!--                <include name="ELEM-165080"/>-->
+<!--                <include name="ELEM-159070"/>-->
+<!--                <include name="ELEM-153977"/>-->
+<!--                <include name="ELEM-144598"/>-->
+            </run>
+        </groups>
+        <packages>
+            <package name="web.*"/>
+        </packages>
+    </test>
+
+</suite>

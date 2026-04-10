@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="TechnetiumSanity" parallel="classes" thread-count="4">
+
+    <parameter name="retry_count" value="0"/>
+    <test name="Technetium - Sanity">
+        <classes>
+<!--            <class name="web.caseintake.japan.ELEM_155760.R3PMDAJapanE2BReport_SectionC2"/>-->
+<!--            <class name="web.caseintake.japan.ELEM_155760.R3PMDAJapanE2BReport_SectionC3"/>-->
+<!--            <class name="web.caseintake.japan.ELEM_155760.R3PMDAJapanE2BReport_SectionC5"/>-->
+<!--            <class name="web.caseintake.japan.ELEM_145403.R3PMDAJapanE2BReport_SectionEi"/>-->
+
+            <class name="web.Technetium.CI.E2BViewer.V_8.ELEM_167134_CI_MHRA_MHRAHealthCanada_SwissMedic_VerifyDoseUnitAndAdministrationValue"/>
+            <class name="web.Technetium.CI.E2BViewer.V_8.ELEM_167133_CI_PVI_FDA_VerifyDoseUnitAndAdministrationValue"/>
+
+
+<!--            <class name="web.Technetium.InboxItem.Email.VerifyInboxNotMovingToTransformationFailure_ELEM_159775"/>-->
+<!--            <class name="web.Technetium.InboxItem.Email.VerifyInboxNotMovingToTransformationFailure_ELEM_162451"/>-->
+<!--            <class name="web.Technetium.InboxItem.Email.VerifyInboxNotMovingToTransformationFailure_ELEM_162453"/>-->
+<!--            <class name="web.Technetium.InboxItem.Email.VerifyInboxNotMovingToTransformationFailure_ELEM_162454"/>-->
+<!--            <class name="web.Technetium.InboxItem.Email.VerifyInboxNotMovingToTransformationFailure_ELEM_162455"/>-->
+
+<!--            <class name="web.Technetium.CI.ACK.V_8_1.ELEM_166963_CI_E2B_R3EMA_VerifyIntakeNumberInPositiveACKForR3EMASingleICSR"/>-->
+<!--            <class name="web.Technetium.CI.ACK.V_8_1.ELEM_166965_CI_E2B_R2EMA_VerifyIntakeNumberInPositiveACKForR2EMASingleICSR"/>-->
+<!--            <class name="web.Technetium.CI.ACK.V_8_1.ELEM_166966_CI_E2B_R2EMA_VerifyIntakeNumberInPositiveACKForR2EMAMultiICSR"/>-->
+<!--            <class name="web.Technetium.CI.ACK.V_8_1.ELEM_167064_CI_E2B_R2FDA_VerifyIntakeNumberInPositiveACKForR2FDASingleICSR"/>-->
+<!--            <class name="web.Technetium.CI.ACK.V_8_1.ELEM_167066_CI_E2B_MHRA_VerifyIntakeNumberInPositiveACKForMHRASingleICSR"/>-->
+<!--            <class name="web.Technetium.CI.ACK.V_8_1.ELEM_167067_CI_E2B_MHRA_VerifyIntakeNumberInPositiveACKForMHRAMultiICSR"/>-->
+<!--            <class name="web.Technetium.CI.ACK.V_8_1.ELEM_167068_CI_E2B_HC_VerifyIntakeNumberInPositiveACKForHCSingleICSR"/>-->
+<!--            <class name="web.Technetium.CI.ACK.V_8_1.ELEM_167070_CI_E2B_R2Plus_VerifyIntakeNumberInPositiveACKForR2PlusSingleICSR"/>-->
+
+<!--            <class name="web.Technetium.CI.ACK.V_8_1.ELEM_166791_CI_E2B_R3_VerifyAA_CADetailsInACKForR3MultipleICSR"/>-->
+<!--            <class name="web.Technetium.CI.ACK.V_8_1.ELEM_166788_CI_E2B_R3_VerifyAA_CADetailsInACKForR3SingleICSR"/>-->
+<!--            <class name="web.Technetium.CI.ACK.V_8_1.ELEM_166790_CI_E2B_R3_VerifyAA_CADetailsInACKForR3MultipleICSR"/>-->
+
+<!--            <class name="web.Technetium.CI.E2B.V_8_1.ELEM_167006_CI_E2B_R2_R3_VerifySystemHandleSpecialCharacters"/>-->
+<!--            <class name="web.Technetium.CI.E2BViewer.V_8.ELEM_156470_CI_E2B_R3_VerifyProductSubstanceAndNamePartFields"/>-->
+
+<!--            <class name="web.Technetium.InboxItem.EmailE2B.ELEM_156742_VerifyAckReceiptsForAllRecipientsForNonE2BAttachment"/>-->
+<!--            <class name="web.Technetium.InboxItem.EmailE2B.ELEM_157295_VerifyAckReceiptsForAllRecipients"/>-->
+
+<!--            <class name="web.caseprocessing.print.ELEM_155862.ELEM_159795_VerifyCasePrintForNewPatientEventProductUncheckedFields"/>-->
+<!--            <class name="web.caseprocessing.print.ELEM_155862.ELEM_161593_VerifyVaccinationSiteForPIIEnabledUserFields"/>-->
+<!--            <class name="web.caseprocessing.print.ELEM_155862.ELEM_158735_VerifyCasePrintForNewPatientEventProductCheckedFields"/>-->
+<!--            <class name="web.caseprocessing.print.ELEM_155862.ELEM_153844_VerifyIntakePrintForNewPatientEventProductCheckedFields"/>-->
+<!--            <class name="web.caseprocessing.print.ELEM_155862.ELEM_158733_VerifyCasePrintForNewProductAndCaseOverviewFields"/>-->
+
+            <class name="web.caseintake.intakeitems.print.ELEM_165732.VerifyGenderIdentificationInPrintTest"/>
+            <class name="web.Technetium.CI.E2BViewer.V_8.ELEM_179059_CI_VerifyTermHighlightedByTheReporterHealthCanada"/>
+            <class name="web.Technetium.CI.E2BViewer.V_8.ELEM_179060_CI_VerifyTermHighlightedByTheReporterE2bR2Plus"/>
+
+
+        </classes>
+    </test>
+</suite>

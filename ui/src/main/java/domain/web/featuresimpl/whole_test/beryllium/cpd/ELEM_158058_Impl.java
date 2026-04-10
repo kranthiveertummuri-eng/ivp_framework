@@ -1,0 +1,30 @@
+package domain.web.featuresimpl.whole_test.beryllium.cpd;
+
+import data.dto.CPDSearchFieldsForDto;
+import domain.web.featuresimpl.Feature;
+import domain.web.page_objects_unified.pages.UnifiedPageFactory;
+
+import java.util.List;
+
+public class ELEM_158058_Impl implements Feature {
+
+    private final CPDSearchFieldsForDto cpdSearchFieldsForDto;
+    private final List<String> expectedColumns;
+    public ELEM_158058_Impl(CPDSearchFieldsForDto cpdSearchFieldsForDto,List<String> expectedColumns) {
+        this.cpdSearchFieldsForDto = cpdSearchFieldsForDto;
+        this.expectedColumns = expectedColumns;
+    }
+
+    @Override
+    public void init() {
+    }
+
+    @Override
+    public void execute() {
+        UnifiedPageFactory.getCPDBrowserOverlay()
+                .verifySelectedProductType(cpdSearchFieldsForDto.getProductType())
+                .verifyTheColumnsOfTheResultsTable(expectedColumns);
+
+    }
+}
+

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite name="Case Intake" parallel="tests" thread-count="4">
+
+
+    <test name="E2B | R2 PLUS | Verify Case level seriousness when the value of seriousness disabling in the source XML is Yes">
+        <classes>
+            <class name="web.actinium.event.v8.ELEM_176149_CI_R2_Plus_VerifyCaselevelseriousnesswhenthevalueofseriousnessdisablinginthesourceXMLisYes"></class>
+        </classes>
+    </test>
+
+
+</suite>

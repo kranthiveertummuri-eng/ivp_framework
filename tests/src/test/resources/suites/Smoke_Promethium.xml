@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Promethium Smoke Suite" parallel="classes" thread-count="1">
+    <suite-files>
+        <suite-file path="Promethium_Smoke_Single_Thread.xml"/>
+    </suite-files>
+    <test name="Promethium - Smoke">
+        <groups>
+            <run>
+                <include name="Promethium_Smoke"/>
+                <include name="SmokeV8"/>
+                <include name="Smoke"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.promethium.*"/>
+        </packages>
+    <classes>
+        <class name="singlethread.promethium.Switch_BU.V8.ELEM_137718_VerifySwitchBUForCPUser"/>
+    </classes>
+    </test>
+</suite>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Polonium Smoke Confluence Page" parallel="methods" thread-count="4">
+    <test name="Polonium Smoke">
+        <classes>
+            <!--IT Affiliate -->
+<!--            <class name="web.caseintake.smokeconfluence.AffiliateSecuritySmokeTest"/>-->
+<!--            <class name="web.caseintake.smokeconfluence.AffiliateAvailabilityAffNewTest"/>-->
+<!--            <class name="web.caseintake.smokeconfluence.VerifyAffiliateStatuses"/>-->
+            <!--Redaction & Box Previewer-->
+            <class name="web.caseintake.inboxitems.ELEM_108377.MultiplesSelectionOfSDTests"/>
+            <class name="web.caseintake.smokeconfluence.VerifyRedactionUtilityAndBoxPreviewer"/>
+            <!--Email Inbox Creation, Doc Upload and Box Previewer -->
+            <class name="web.caseintake.smokeconfluence.InboxCreationAndUploadDoc"/>
+            <!--Document Processing & Intake creation -->
+            <class name="web.caseintake.smokeconfluence.DocumentProcessingEphesoftFlow"/>
+            <!-- Translation/NLP - Unstructured Form -->
+            <class name="web.caseintake.smokeconfluence.VerifyGermanNLPTest"/>
+            <!-- Create Manual Intake & Case -->
+            <class name="web.caseintake.smokeconfluence.NewCaseFromIntakeCreatedManually"/>
+            <class name="web.caseintake.intakeitems.ELEM_42219.CreateIntakeManuallyTest"/>
+            <class name="web.caseintake.intakeitems.UploadUniqueFileToIntakeInProgressTest"></class>
+
+            <!-- Intake Print -->
+            <class name="web.caseintake.smokeconfluence.IntakePrint"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_83122.VerifyEmailIntakePrintTest"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_83122.VerifyE2BIntakePrintTest"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_83122.VerifyManualIntakePrintTest"/>
+            <!-- Intake Bulk Print -->
+            <class name="web.caseintake.intakeitems.bulkprint.ELEM_98443.ELEM_99634.verifyCaseIntakeBulkPrintMultipleSelectionPopUpNew"/>
+            <class name="web.caseintake.intakeitems.bulkprint.ELEM_99284.ELEM_100465.verifyBulkPrintPCCheckBoxFalse"/>
+            <!-- Case Print -->
+            <class name="web.caseintake.smokeconfluence.CasePrintTest"/>
+            <!-- Case Bulk Print -->
+            <class name="web.caseprocessing.bulkprint.ELEM_100055.verifyCPBulkPrintSuccessSummaryAndIntakeTest"/>
+
+
+
+
+
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Actinium" parallel="classes" thread-count="4">
+
+
+
+    <test name="V8.1 | CI | Verify Dependent codelist when user selects a value in parent list">
+        <classes>
+            <class name="web.actinium.picklistVerification.v8_1.ELEM_167299_Verify_dependent_codelist_when_user_selects_value_in_parent_list"></class>
+        </classes>
+    </test>
+
+    <test name="V8.1 | CP | Verify new field - WHO Drug code under Additional Information">
+        <classes>
+            <class name="web.actinium.productSectionNewFiledVerification.v8_1.ELEM_166883_VerifyNewFieldWHODrugCodeUnderAdditionalInformation"></class>
+        </classes>
+    </test>
+
+    <test name="V8 | CI | Verify the presence of field Gender Identification ">
+        <classes>
+            <class name="web.actinium.auditTrail.v8_1.ELEM_166808_Validate_the_presence_of_field_Gender_Identification_Patient"/>
+        </classes>
+    </test>
+
+    <test name="V8 | CI | Verify the DME Event functionality calculation for DME Event Override Justification">
+        <classes>
+            <class name="web.actinium.event.v8.ELEM_158941_CI_Verify_DME_Event_Functionality_Calculation_DME_Event_Override_Justification"></class>
+        </classes>
+    </test>
+
+    <test name="V8 | CI | Verify the AESI Event functionality calculation for AESI Event Override Justification">
+        <classes>
+            <class name="web.actinium.event.v8.ELEM_158770_CI_Verify_AESI_Event_Functionality_Calculation_AESI_Event_Override_Justification"></class>
+        </classes>
+    </test>
+
+    <test name="V8 | CI | Verify automated configuration of Auto-Seriousness when an event is manually encoded and for all intake configurations">
+        <classes>
+            <class name="web.actinium.event.v8.ELEM_156078_CI_Verify_automated_configuration_of_Auto_Seriousness_for_event_with_intake_configurations"></class>
+        </classes>
+    </test>
+
+
+    <test name="V8 | CI | Verify the DVCs related to the new fields under Product Administration">
+        <classes>
+            <class name="web.actinium.dvc.v8.ELEM_161496_Verify_DVC_Related_to_new_fields_under_Product_Administration"></class>
+        </classes>
+    </test>
+
+
+</suite>

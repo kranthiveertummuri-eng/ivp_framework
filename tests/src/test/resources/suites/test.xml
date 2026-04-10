@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Promethium New Cases" parallel="classes" thread-count="1">
+
+    <test name="Promethium New Cases">
+        <classes>
+           <class name="web.promethium.SmartWorkflow.V8.ELEM_151344_VerifyUserIsAbleToCloseCaseIfCaseIsInvalidViaMrStage"/>
+           <class name="web.promethium.SmartWorkflow.V8.ELEM_150069_VerifyUserIsUnableToCloseCaseIfCaseIsValid"/>
+        </classes>
+    </test>
+</suite>

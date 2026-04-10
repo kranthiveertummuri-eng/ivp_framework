@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="FormalRegression_Chromium_CI_Only" parallel="classes" thread-count="3">
+    <listeners>
+        <listener class-name="reporting.LightningCustomEmailReport"></listener>
+    </listeners>
+    <test name="FormalRegression_Chromium_CI_Only">
+        <groups>
+            <run>
+                <include name="ELEM-167782"/>
+                <include name="ELEM-167459"/>
+                <include name="ELEM-167453"/>
+                <include name="ELEM-167452"/>
+                <include name="ELEM-167429"/>
+                <include name="ELEM-167353"/>
+                <include name="ELEM-166921"/>
+                <include name="ELEM-166919"/>
+                <include name="ELEM-166917"/>
+                <include name="ELEM-166916"/>
+                <include name="ELEM-166912"/>
+                <include name="ELEM-166910"/>
+                <include name="ELEM-166907"/>
+                <include name="ELEM-166783"/>
+                <include name="ELEM-166759"/>
+                <include name="ELEM-166741"/>
+                <include name="ELEM-162826"/>
+                <include name="ELEM-160888"/>
+                <include name="ELEM-160088"/>
+                <include name="ELEM-160085"/>
+                <include name="ELEM-159639"/>
+                <include name="ELEM-159238"/>
+                <include name="ELEM-159041"/>
+                <include name="ELEM-158586"/>
+                <include name="ELEM-154370"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.*"/>
+        </packages>
+    </test>
+
+</suite>

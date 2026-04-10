@@ -1,0 +1,2902 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MCCI_IN200100UV01 ITSVersion="XML_1.0" xsi:schemaLocation="urn:hl7-org:v3 http://eudravigilance.ema.europa.eu/XSD/multicacheschemas/MCCI_IN200100UV01.xsd" xmlns="urn:hl7-org:v3" xmlns:fo="http://www.w3.org/1999/XSL/Format" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mif="urn:hl7-org:v3/mif">
+  <!--N.1.2: Batch Number-->
+  <id extension="1000991_100_pl8999555_RAK_00545dfrfgffgffgfgt63" root="2.16.840.1.113883.3.989.2.1.3.22" />
+  <!--N.1.5: Date of Batch Transmission-->
+  <creationTime value="20230804135447+0000" />
+  <responseModeCode code="D" />
+  <interactionId root="2.16.840.1.113883.1.6" extension="MCCI_IN200100UV01" />
+  <!--N.1.1: Type of Messages in Batch-->
+  <name code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.1" codeSystemVersion="2.0" />
+  <!--N.2.r: ICH ICSR MESSAGE Header - (1)-->
+  <PORR_IN049016UV>
+    <!--N.2.r.1: Message Identifier-->
+    <id extension="FR-REGENERON PHARMACEUTICALS, INC.-2023-093579" root="2.16.840.1.113883.3.989.2.1.3.1" />
+    <!--N.2.r.4: Date of Message Creation-->
+    <creationTime value="20230804135443+0000" />
+    <interactionId root="2.16.840.1.113883.1.6" extension="PORR_IN049016UV" />
+    <processingCode code="P" />
+    <processingModeCode code="T" />
+    <acceptAckCode code="AL" />
+    <!--N.2.r.3: Message Receiver Identifier-->
+    <receiver typeCode="RCV">
+      <device classCode="DEV" determinerCode="INSTANCE">
+        <id extension="IQVIA_E2B_DEV" root="2.16.840.1.113883.3.989.2.1.3.12" />
+      </device>
+    </receiver>
+    <!--N.2.r.2: Message Sender Identifier-->
+    <sender typeCode="SND">
+      <device classCode="DEV" determinerCode="INSTANCE">
+        <id extension="BP-GSK" root="2.16.840.1.113883.3.989.2.1.3.11" />
+      </device>
+    </sender>
+    <controlActProcess classCode="CACT" moodCode="EVN">
+      <code code="PORR_TE049016UV" codeSystem="2.16.840.1.113883.1.18" />
+      <!--C.1.2: Date of Creation-->
+      <effectiveTime value="20230804135443+0000" />
+      <!--C.1: Identification of the Case Safety Report -->
+      <subject typeCode="SUBJ">
+        <investigationEvent classCode="INVSTG" moodCode="EVN">
+          <!--C.1.1: Sender's (case) Safety Report Unique Identifier  -->
+          <id root="2.16.840.1.113883.3.989.2.1.3.1" extension="FR-REGENERON PHARMACEUTICALS, INC.-2023-093579" />
+          <!--C.1.8.1: Worldwide Unique Case Identification Number  -->
+          <id root="2.16.840.1.113883.3.989.2.1.3.2" extension="FR-REGENERON PHARMACEUTICALS, INC.-2023-093579" />
+          <!--H.1: Case Narrative Including Clinical Course, Therapeutic Measures, Outcome and Additional Relevant Information  -->
+          <code code="PAT_ADV_EVNT" codeSystem="2.16.840.1.113883.5.4" />
+          <text>RGN MCN: 2023-093571
+Protocol: R668-BP-1902: Evaluate the Efficacy and Safety of Dupilumab in Adults with Bullous Pemphigoid
+Patient number: 250209-004
+Initial received date: 25-Jul-2023, 27-Jul-2023 and 02-Aug-2023 (processed together)
+Follow up received date: N/A
+
+Right lower limb motor deficit [Motor dysfunction]: Hospitalization; Onset date: 12-Jul-2023; Severity: Severe; Outcome: Not recovered/Not resolved.
+
+Worsening of left hallux necrosis [Extremity necrosis]: Hospitalization; Onset date: 25-Jul-2023; Severity: Severe; Outcome: Not recovered/Not resolved. 
+
+An 82-year-old, male patient with bullous pemphigoid was enrolled in study R668-BP-1902. The patient experienced above-referenced SAEs on 12-Jul-2023 and 25-Jul-2023, after receiving study drug.
+ 
+The patient received first dose of study drug, REGN668 or placebo, 600 mg (loading dose), on Day 1 (04-May-2023), followed by 300mg (maintenance dose), every 2 weeks, thereafter. The most recent dose of study drug, REGN668 or placebo, administered to the patient prior to the events was on 11-Jul-2023 and the patient received a total of 6 doses prior to the onset of the events. Study drug was continued in response to the events.
+
+On 16-May-2023, the patient with diabetes underwent lymphocyte immunophenotyping which showed lymphopenia. On the 30-May-2023, patient had an ingrown toenail and received pedicure care, which resulted in the hallux necrosis and started treatment with Mupiderm (mupirocin) applied once daily, topically. On the 13-Jun-2023, the dry necrosis evolved into fibrin. On the 27-Jun-2023, the necrosis was still improving, treatment with Mupiderm continued and daily scraping of the fibrin was prescribed and myelogram performed. On the 11-Jul-2023, there was no improving and the toe was cold, purplish, and insensitive. A vascular surgeon ordered an arterial doppler ultrasound. On 12-Jul-2023, patient developed motor deficit of the right lower limb which resulted in gait disorders with steppage walking and several falls that caused patient to utilise a cane to walk. The patient reported right lower limb weakness since years back, which worsened since approximately two weeks. On 25-Jul-2023, the patient developed worsening of left hallux necrosis. New necrosis lesion was identified at the base of the left fifth metatarsal and the patient needed hospitalization. The patient started using a wheelchair. Neurologic exploration of right lower limb weakness was ongoing. On the same day, arterial doppler ultrasound was performed, a new necrosis lesion was identified at the base of the left 5th metatarsal, and the left hallux necrosis was still not improving, even though local treatment was ongoing, and the patient was admitted to hospital due to worsening of a left hallux necrosis and a motor deficit of the right lower limb. 
+
+Relevant medical history included type 2 diabetes mellitus.
+
+Relevant concomitant medications included prednisolone.
+
+Causality assessment is as follows:  
+REGN668 or Placebo/ R668-BP-1902: 
+Extremity necrosis: Severity = Severe; Investigator Causality = Not Related; Company Causality = Not Related 
+Investigator causality rationale: Probably related to the diabetes decompensation due to oral corticosteroid. Other suspected causes included oral corticosteroid.
+Motor dysfunction: Severity = Severe; Investigator Causality = Not Related; Company Causality = Not Related 
+Investigator causality rationale: Probably related to the diabetes decompensation due to oral corticosteroid.
+Company causality rationale: Causality for both reported events is assessed as not related due to the lack of known biological rationale for causality of such events, the lack of prior similar reports and the presence of other risk factors for the patient such as an advanced age, medical history of type 2 diabetes mellitus and concurrent use of prednisolone.
+
+Relationship to study conduct or study procedure: The Investigator assessed the events as related to study conduct or study procedure (related to oral corticosteroid). 
+
+Expectedness Assessment per IB (version 16): 
+Left hallux necrosis: unexpected
+Worsening of left hallux necrosis: unexpected</text>
+          <statusCode code="active" />
+          <!--C.1.4: Date Report Was First Received from Source  -->
+          <effectiveTime>
+            <low value="20250725" />
+          </effectiveTime>
+          <!--C.1.5: Date of receipt of the most recent information for this report  -->
+          <availabilityTime value="20230725" />
+          <!--D: Patient Characteristics-->
+          <component typeCode="COMP">
+            <adverseEventAssessment classCode="INVSTG" moodCode="EVN">
+              <subject1 typeCode="SBJ">
+                <primaryRole classCode="INVSBJ">
+                  <player1 classCode="PSN" determinerCode="INSTANCE">
+                    <!--D.1: Patient (name or initials)-->
+                    <name nullFlavor="MSK" />
+                    <!--D.5: Patient Sex-->
+                    <administrativeGenderCode code="1" codeSystem="1.0.5218" />
+                    <!--D.1.1.4: Patient Medical Record Number(s) and Source(s) of the Record Number (Investigation Number) -->
+                    <asIdentifiedEntity classCode="IDENT">
+                      <id nullFlavor="MSK" root="2.16.840.1.113883.3.989.2.1.3.10" />
+                      <code code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.4" codeSystemVersion="2.0" />
+                    </asIdentifiedEntity>
+                  </player1>
+                  <!--C.5: Study Identification-->
+                  <subjectOf1 typeCode="SBJ">
+                    <researchStudy classCode="CLNTRL" moodCode="EVN">
+                      <!--C.5.3: Sponsor Study Number -->
+                      <id extension="WNDG002" root="2.16.840.1.113883.3.989.2.1.3.5" />
+                      <!--C.5.4: Study type in which the reaction(s)/event(s) were observed -->
+                      <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.8" codeSystemVersion="2.0" />
+                      <!--C.5.2: Study Name-->
+                      <title>Evaluate the Efficacy and Safety of Dupilumab in Adults with Bullous Pemphigoid</title>
+                      <!--C.5.1.r: Study Registration - (1)-->
+                      <authorization typeCode="AUTH">
+                        <studyRegistration classCode="ACT" moodCode="EVN">
+                          <!--C.5.1.r.1: Study Registration Number -->
+                          <id extension="107969" root="2.16.840.1.113883.3.989.2.1.3.6" />
+                          <author typeCode="AUT">
+                            <territorialAuthority classCode="TERR">
+                              <governingPlace classCode="COUNTRY" determinerCode="INSTANCE">
+                                <!--C.5.1.r.2: Study Registration Country -->
+                                <code code="US" codeSystem="1.0.3166.1.2.2" />
+                              </governingPlace>
+                            </territorialAuthority>
+                          </author>
+                        </studyRegistration>
+                      </authorization>
+                      <!--C.5.1.r: Study Registration - (2)-->
+                      <authorization typeCode="AUTH">
+                        <studyRegistration classCode="ACT" moodCode="EVN">
+                          <!--C.5.1.r.1: Study Registration Number -->
+                          <id extension="2019-003520-20" root="2.16.840.1.113883.3.989.2.1.3.6" />
+                          <author typeCode="AUT">
+                            <territorialAuthority classCode="TERR">
+                              <governingPlace classCode="COUNTRY" determinerCode="INSTANCE">
+                                <!--C.5.1.r.2: Study Registration Country -->
+                                <code code="EU" codeSystem="1.0.3166.1.2.2" />
+                              </governingPlace>
+                            </territorialAuthority>
+                          </author>
+                        </studyRegistration>
+                      </authorization>
+                    </researchStudy>
+                  </subjectOf1>
+                  <!--D.2.2a: Age at Time of Onset of Reaction / Event (number)-->
+                  <subjectOf2 typeCode="SBJ">
+                    <observation moodCode="EVN" classCode="OBS">
+                      <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                      <!--D.2.2b: Age at Time of Onset of Reaction / Event (unit)-->
+                      <value xsi:type="PQ" value="82" unit="a" />
+                    </observation>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <organizer classCode="CATEGORY" moodCode="EVN">
+                      <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.20" codeSystemVersion="2.0" />
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (1)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10001723" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="true" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (2)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10002475" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="201201" />
+                            <!--D.7.1.r.4: End Date-->
+                            <high value="201201" />
+                          </effectiveTime>
+                          <!--D.7.1.r.5: Comments-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="10" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="ED">ANGIOPLASTY AND CIRCUMFLEX ARTERY ACTIVE STENT PLACEMENT</value>
+                            </observation>
+                          </outboundRelationship2>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="false" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (3)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10048561" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="200809" />
+                            <!--D.7.1.r.4: End Date-->
+                            <high value="200809" />
+                          </effectiveTime>
+                          <!--D.7.1.r.5: Comments-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="10" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="ED">ANGIOPLASTY AND MIDDLE CIRCUMFLEX ARTERY ACTIVE STENT PLACEMENT</value>
+                            </observation>
+                          </outboundRelationship2>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="false" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (4)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10081425" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="2016" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="true" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (5)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10003658" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="202203" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="true" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (6)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10007661" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="20220701" />
+                            <!--D.7.1.r.4: End Date-->
+                            <high value="20220701" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="false" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (7)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10051592" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="200809" />
+                            <!--D.7.1.r.4: End Date-->
+                            <high value="200809" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="false" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (8)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10007692" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="20160407" />
+                            <!--D.7.1.r.4: End Date-->
+                            <high value="20160407" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="false" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (9)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10034902" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="200809" />
+                            <!--D.7.1.r.4: End Date-->
+                            <high value="200809" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="false" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (10)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10020604" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="2016" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="true" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (11)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10067585" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="2018" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="true" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (12)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10060880" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="2010" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="true" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (13)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10025327" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="2023" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="true" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (14)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10000438" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="2008" />
+                            <!--D.7.1.r.4: End Date-->
+                            <high value="2008" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="false" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (15)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10000439" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="2008" />
+                            <!--D.7.1.r.4: End Date-->
+                            <high value="2008" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="false" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (16)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10015053" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="201604" />
+                            <!--D.7.1.r.4: End Date-->
+                            <high value="201604" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="false" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (17)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10024947" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="true" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <!--D.7.1.r: Relevant Medical History and Concurrent Conditions (not including reaction / event) - (18)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--D.7.1.r.1a: MedDRA Version for Medical History-->
+                          <!--D.7.1.r.1b: Medical History (disease / surgical procedure / etc.) (MedDRA code)-->
+                          <code code="10009852" codeSystemVersion="26.0" codeSystem="2.16.840.1.113883.6.163" />
+                          <effectiveTime xsi:type="IVL_TS">
+                            <!--D.7.1.r.2: Start Date-->
+                            <low value="1944" />
+                            <!--D.7.1.r.4: End Date-->
+                            <high value="1944" />
+                          </effectiveTime>
+                          <!--D.7.1.r.3: Continuing-->
+                          <inboundRelationship typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="false" />
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                  <!--E.i: REACTION(S)/EVENT(S) - (1)-->
+                  <subjectOf2 typeCode="SBJ">
+                    <observation moodCode="EVN" classCode="OBS">
+                      <!--Reaction/event [reaction/event reference ID]-->
+                      <id root="021a3d27-f115-4dc6-e063-867411acc206" />
+                      <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                      <effectiveTime xsi:type="IVL_TS">
+                        <!--E.i.4: Date of start of reaction/event-->
+                        <low value="20230712" />
+                      </effectiveTime>
+                      <!--E.i.2.1a: MedDRA Version for Reaction / Event-->
+                      <!--E.i.2.1b: Reaction / Event (MedDRA code)-->
+                      <value xsi:type="CE" codeSystem="2.16.840.1.113883.6.163" code="10079472" codeSystemVersion="26.0" />
+                      <!-- E.i.9: Identification of the Country Where the Reaction / Event Occurred -->
+                      <location typeCode="LOC">
+                        <locatedEntity classCode="LOCE">
+                          <locatedPlace classCode="COUNTRY" determinerCode="INSTANCE">
+                            <code code="FR" codeSystem="1.0.3166.1.2.2" />
+                          </locatedPlace>
+                        </locatedEntity>
+                      </location>
+                      <!-- E.i.1.2: Reaction / Event as Reported by the Primary Source for Translation -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="30" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="ED">RIGHT LOWER LIMB MOTOR DEFICIT</value>
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.3.2a: Results in Death -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="34" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="BL" nullFlavor="NI" />
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.3.2b: Life Threatening -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="21" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="BL" nullFlavor="NI" />
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.3.2c: Caused / Prolonged Hospitalisation -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="33" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="BL" value="true" />
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.3.2d: Disabling / Incapacitating -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="35" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="BL" nullFlavor="NI" />
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.3.2e: Congenital Anomaly / Birth Defect -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="12" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="BL" nullFlavor="NI" />
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.3.2f: Other Medically Important Condition  -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="26" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="BL" nullFlavor="NI" />
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.7: Outcome of Reaction / Event at the Time of Last Observation  -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="27" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="CE" code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.11" codeSystemVersion="2.0" />
+                        </observation>
+                      </outboundRelationship2>
+                    </observation>
+                  </subjectOf2>
+                  <!--E.i: REACTION(S)/EVENT(S) - (2)-->
+                  <subjectOf2 typeCode="SBJ">
+                    <observation moodCode="EVN" classCode="OBS">
+                      <!--Reaction/event [reaction/event reference ID]-->
+                      <id root="021a3d27-f116-4dc6-e063-867411acc206" />
+                      <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                      <effectiveTime xsi:type="IVL_TS">
+                        <!--E.i.4: Date of start of reaction/event-->
+                        <low value="20230725" />
+                      </effectiveTime>
+                      <!--E.i.2.1a: MedDRA Version for Reaction / Event-->
+                      <!--E.i.2.1b: Reaction / Event (MedDRA code)-->
+                      <value xsi:type="CE" codeSystem="2.16.840.1.113883.6.163" code="10059385" codeSystemVersion="26.0" />
+                      <!-- E.i.9: Identification of the Country Where the Reaction / Event Occurred -->
+                      <location typeCode="LOC">
+                        <locatedEntity classCode="LOCE">
+                          <locatedPlace classCode="COUNTRY" determinerCode="INSTANCE">
+                            <code code="FR" codeSystem="1.0.3166.1.2.2" />
+                          </locatedPlace>
+                        </locatedEntity>
+                      </location>
+                      <!-- E.i.1.2: Reaction / Event as Reported by the Primary Source for Translation -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="30" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="ED">WORSENING OF LEFT HALLUX NECROSIS</value>
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.3.2a: Results in Death -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="34" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="BL" nullFlavor="NI" />
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.3.2b: Life Threatening -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="21" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="BL" nullFlavor="NI" />
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.3.2c: Caused / Prolonged Hospitalisation -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="33" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="BL" value="true" />
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.3.2d: Disabling / Incapacitating -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="35" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="BL" nullFlavor="NI" />
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.3.2e: Congenital Anomaly / Birth Defect -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="12" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="BL" nullFlavor="NI" />
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.3.2f: Other Medically Important Condition  -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="26" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="BL" nullFlavor="NI" />
+                        </observation>
+                      </outboundRelationship2>
+                      <!--E.i.7: Outcome of Reaction / Event at the Time of Last Observation  -->
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="27" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                          <value xsi:type="CE" code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.11" codeSystemVersion="2.0" />
+                        </observation>
+                      </outboundRelationship2>
+                    </observation>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <organizer classCode="CATEGORY" moodCode="EVN">
+                      <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.20" codeSystemVersion="2.0" />
+                      <!--F.r: Results of Tests and Procedures Relevant to the Investigation of the Patient - (1)-->
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <!--F.r.2.2a: MedDRA Version for Test Name-->
+                          <!--F.r.2.2b: Test Name (MedDRA code)-->
+                          <code code="10013596" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                            <!--F.r.2.1: Test Name (free text)-->
+                            <originalText>ARTERIAL DOPPLER ULTRASOUND</originalText>
+                          </code>
+                          <!--F.r.1: Test Date-->
+                          <effectiveTime value="20230725" />
+                          <!--F.r.3.4: Result Unstructured Data (free text)-->
+                          <value xsi:type="ED">Test Result:Unknown [arb'U];</value>
+                          <interpretationCode codeSystem="2.16.840.1.113883.3.989.2.1.1.12" codeSystemVersion="2.0" />
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <!--F.r.6: Comments (free text)-->
+                              <code code="10" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="comment" />
+                              <value xsi:type="ED" />
+                            </observation>
+                          </outboundRelationship2>
+                          <!--F.r.7: More information available-->
+                          <outboundRelationship2 typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="25" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="moreInformationAvailable" />
+                              <value xsi:type="BL" value="false" />
+                            </observation>
+                          </outboundRelationship2>
+                        </observation>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <organizer classCode="CATEGORY" moodCode="EVN">
+                      <code code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.20" codeSystemVersion="2.0" />
+                      <!--G.k: DRUG(S) INFORMATION - (1)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f117-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>REGN668 Or Placebo</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>Dupilumab</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <outboundRelationship1 typeCode="SAS">
+                            <!--G.k.9.i.3.1a: Time Interval between Beginning of Drug Administration and Start of Reaction / Event (number)-->
+                            <!--G.k.9.i.3.1b: Time Interval between Beginning of Drug Administration and Start of Reaction / Event (unit)-->
+                            <pauseQuantity value="69" unit="d" />
+                            <!--G.k.9.i.1: Reaction(s) / Event(s) Assessed-->
+                            <actReference classCode="OBS" moodCode="EVN">
+                              <id root="021a3d27-f115-4dc6-e063-867411acc206" />
+                            </actReference>
+                          </outboundRelationship1>
+                          <outboundRelationship1 typeCode="SAE">
+                            <!--G.k.9.i.3.2a: Time Interval between Last Dose of Drug and Start of Reaction / Event (number)-->
+                            <!--G.k.9.i.3.2b: Time Interval between Last Dose of Drug and Start of Reaction / Event (unit)-->
+                            <pauseQuantity value="790" unit="min" />
+                            <!--G.k.9.i.1: Reaction(s) / Event(s) Assessed-->
+                            <actReference classCode="OBS" moodCode="EVN">
+                              <id root="021a3d27-f115-4dc6-e063-867411acc206" />
+                            </actReference>
+                          </outboundRelationship1>
+                          <outboundRelationship1 typeCode="SAS">
+                            <!--G.k.9.i.3.1a: Time Interval between Beginning of Drug Administration and Start of Reaction / Event (number)-->
+                            <!--G.k.9.i.3.1b: Time Interval between Beginning of Drug Administration and Start of Reaction / Event (unit)-->
+                            <pauseQuantity value="82" unit="d" />
+                            <!--G.k.9.i.1: Reaction(s) / Event(s) Assessed-->
+                            <actReference classCode="OBS" moodCode="EVN">
+                              <id root="021a3d27-f116-4dc6-e063-867411acc206" />
+                            </actReference>
+                          </outboundRelationship1>
+                          <outboundRelationship1 typeCode="SAE">
+                            <!--G.k.9.i.3.2a: Time Interval between Last Dose of Drug and Start of Reaction / Event (number)-->
+                            <!--G.k.9.i.3.2b: Time Interval between Last Dose of Drug and Start of Reaction / Event (unit)-->
+                            <pauseQuantity value="14" unit="d" />
+                            <!--G.k.9.i.1: Reaction(s) / Event(s) Assessed-->
+                            <actReference classCode="OBS" moodCode="EVN">
+                              <id root="021a3d27-f116-4dc6-e063-867411acc206" />
+                            </actReference>
+                          </outboundRelationship1>
+                          <!--G.k.2.5: Investigational Product Blinded-->
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="6" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="BL" value="true" />
+                            </observation>
+                          </outboundRelationship2>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>600 mg, single, loading dose</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <!--G.k.4.r.5: Date and Time of Last Administration-->
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <!--G.k.4.r.2: Number of Units in the Interval  -->
+                                  <!--G.k.4.r.3: Definition of the Time Interval Unit -->
+                                  <period value="1" unit="d" />
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <low value="202305041140" />
+                                  <high value="202305041140" />
+                                </comp>
+                              </effectiveTime>
+                              <!--G.k.4.r.1a: Dose (number)-->
+                              <!--G.k.4.r.1b: Dose (unit)-->
+                              <doseQuantity value="600" unit="mg" />
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>Injection</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (2)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>300 mg, Q2W, maintenance dose</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <!--G.k.4.r.5: Date and Time of Last Administration-->
+                              <!--G.k.4.r.6a: Duration of Drug Administration (number)-->
+                              <!--G.k.4.r.6b: Duration of Drug Administration (unit)-->
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <!--G.k.4.r.2: Number of Units in the Interval  -->
+                                  <!--G.k.4.r.3: Definition of the Time Interval Unit -->
+                                  <period value="2" unit="wk" />
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <low value="202305161100" />
+                                  <high value="202306271150" />
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <width value="60530" unit="min" />
+                                </comp>
+                              </effectiveTime>
+                              <!--G.k.4.r.1a: Dose (number)-->
+                              <!--G.k.4.r.1b: Dose (unit)-->
+                              <doseQuantity value="300" unit="mg" />
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>Injection</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (3)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>300 mg, single,last dose prior to the event onset</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <!--G.k.4.r.5: Date and Time of Last Administration-->
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <!--G.k.4.r.2: Number of Units in the Interval  -->
+                                  <!--G.k.4.r.3: Definition of the Time Interval Unit -->
+                                  <period value="1" unit="d" />
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <low value="202307111050" />
+                                  <high value="202307111050" />
+                                </comp>
+                              </effectiveTime>
+                              <!--G.k.4.r.1a: Dose (number)-->
+                              <!--G.k.4.r.1b: Dose (unit)-->
+                              <doseQuantity value="300" unit="mg" />
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>Injection</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="31" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.9.i.4: Did Reaction Recur on Re-administration?-->
+                              <value xsi:type="CE" code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.16" codeSystemVersion="2.0" />
+                              <!--G.k.9.i.1: Reaction(s) / Event(s) Assessed-->
+                              <outboundRelationship1 typeCode="REFR">
+                                <actReference moodCode="EVN" classCode="OBS">
+                                  <id root="021a3d27-f115-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="31" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.9.i.4: Did Reaction Recur on Re-administration?-->
+                              <value xsi:type="CE" code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.16" codeSystemVersion="2.0" />
+                              <!--G.k.9.i.1: Reaction(s) / Event(s) Assessed-->
+                              <outboundRelationship1 typeCode="REFR">
+                                <actReference moodCode="EVN" classCode="OBS">
+                                  <id root="021a3d27-f116-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10006567" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>Bullous Pemphigoid</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f117-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <!--G.k: DRUG(S) INFORMATION - (2)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f123-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>PREDNISOLONE</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>PREDNISOLONE</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>0.5 mg/kg/day</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <!--G.k.4.r.5: Date and Time of Last Administration-->
+                              <!--G.k.4.r.6a: Duration of Drug Administration (number)-->
+                              <!--G.k.4.r.6b: Duration of Drug Administration (unit)-->
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <!--G.k.4.r.2: Number of Units in the Interval  -->
+                                  <!--G.k.4.r.3: Definition of the Time Interval Unit -->
+                                  <period value="1" unit="d" />
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <low value="20230505" />
+                                  <high value="20230613" />
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <width value="39" unit="d" />
+                                </comp>
+                              </effectiveTime>
+                              <!--G.k.4.r.10.1: Route of Administration (free text)-->
+                              <routeCode>
+                                <originalText>Oral use</originalText>
+                              </routeCode>
+                              <!--G.k.4.r.1a: Dose (number)-->
+                              <!--G.k.4.r.1b: Dose (unit)-->
+                              <doseQuantity value="0.5" unit="mg/kg" />
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>
+                                      </originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (2)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>0.3 mg/kg/day</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <!--G.k.4.r.5: Date and Time of Last Administration-->
+                              <!--G.k.4.r.6a: Duration of Drug Administration (number)-->
+                              <!--G.k.4.r.6b: Duration of Drug Administration (unit)-->
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <!--G.k.4.r.2: Number of Units in the Interval  -->
+                                  <!--G.k.4.r.3: Definition of the Time Interval Unit -->
+                                  <period value="1" unit="d" />
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <low value="20230614" />
+                                  <high value="20230626" />
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <width value="12" unit="d" />
+                                </comp>
+                              </effectiveTime>
+                              <!--G.k.4.r.10.1: Route of Administration (free text)-->
+                              <routeCode>
+                                <originalText>Oral use</originalText>
+                              </routeCode>
+                              <!--G.k.4.r.1a: Dose (number)-->
+                              <!--G.k.4.r.1b: Dose (unit)-->
+                              <doseQuantity value="0.3" unit="mg/kg" />
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>
+                                      </originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (3)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>0.5 mg/kg/day</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <!--G.k.4.r.5: Date and Time of Last Administration-->
+                              <!--G.k.4.r.6a: Duration of Drug Administration (number)-->
+                              <!--G.k.4.r.6b: Duration of Drug Administration (unit)-->
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <!--G.k.4.r.2: Number of Units in the Interval  -->
+                                  <!--G.k.4.r.3: Definition of the Time Interval Unit -->
+                                  <period value="1" unit="d" />
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <low value="20230627" />
+                                  <high value="20230724" />
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <width value="27" unit="d" />
+                                </comp>
+                              </effectiveTime>
+                              <!--G.k.4.r.10.1: Route of Administration (free text)-->
+                              <routeCode>
+                                <originalText>Oral use</originalText>
+                              </routeCode>
+                              <!--G.k.4.r.1a: Dose (number)-->
+                              <!--G.k.4.r.1b: Dose (unit)-->
+                              <doseQuantity value="0.5" unit="mg/kg" />
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>
+                                      </originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.5a: Cumulative Dose to First Reaction (number)-->
+                          <!--G.k.5b: Cumulative Dose to First Reaction (unit)-->
+                          <outboundRelationship2 typeCode="SUMM">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="14" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <value xsi:type="PQ" value="30.6" unit="mg/kg" />
+                            </observation>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10006567" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>Bullous Pemphigoid</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f123-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <!--G.k: DRUG(S) INFORMATION - (3)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f118-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>BISOPROLOL</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>BISOPROLOL</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>UNK</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220328" />
+                              </effectiveTime>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>
+                                      </originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10020772" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>HYPERTENSION</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f118-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <!--G.k: DRUG(S) INFORMATION - (4)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f119-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>DIFFU K</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>POTASSIUM CHLORIDE</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>UNK</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220711" />
+                              </effectiveTime>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>
+                                      </originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10036898" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>PROPHYLAXIS</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f119-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <!--G.k: DRUG(S) INFORMATION - (5)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f11a-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>ELIQUIS</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>APIXABAN</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>UNK</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220328" />
+                              </effectiveTime>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>
+                                      </originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10053468" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>ANTITHROMBOTIC</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f11a-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <!--G.k: DRUG(S) INFORMATION - (6)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f11b-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>EMPAGLIFLOZIN</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>EMPAGLIFLOZIN</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>UNK</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220328" />
+                              </effectiveTime>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>
+                                      </originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10064080" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>NYHA II HEART FAILURE</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f11b-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <!--G.k: DRUG(S) INFORMATION - (7)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f11c-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>ATORVASTATIN CALCIUM TRIHYDRATE;EZETIMIBE</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>ATORVASTATIN CALCIUM TRIHYDRATE</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (2)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>EZETIMIBE</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>UNK</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220328" />
+                              </effectiveTime>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>
+                                      </originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10020604" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>HYPERCHOLESTEROLEMIA</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f11c-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <!--G.k: DRUG(S) INFORMATION - (8)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f11d-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>FUROSEMIDE</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>FUROSEMIDE</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>UNK</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220711" />
+                              </effectiveTime>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>
+                                      </originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10081425" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>ARTERIAL HYPERTENSION</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f11d-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <!--G.k: DRUG(S) INFORMATION - (9)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f11e-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>METFORMINE [METFORMIN]</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>METFORMIN</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>UNK</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220328" />
+                              </effectiveTime>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>
+                                      </originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10067585" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>TYPE 2 DIABETE</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f11e-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <!--G.k: DRUG(S) INFORMATION - (10)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f11f-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>OMEPRAZOLE</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>OMEPRAZOLE</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>UNK</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220711" />
+                              </effectiveTime>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>
+                                      </originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10036898" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>PROPHYLAXIS</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f11f-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <!--G.k: DRUG(S) INFORMATION - (11)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f120-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>VALSARTAN</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>VALSARTAN</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>UNK</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="2018" />
+                              </effectiveTime>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>
+                                      </originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10081425" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>ARTERIAL HYPERTENSION</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f120-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <!--G.k: DRUG(S) INFORMATION - (12)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f122-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>CERAT DE GALIEN</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>BEESWAX WHITE</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (2)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>PRUNUS AMYGDALUS OIL</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>UNK</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20230425" />
+                              </effectiveTime>
+                              <!--G.k.4.r.10.1: Route of Administration (free text)-->
+                              <routeCode>
+                                <originalText>Topical</originalText>
+                              </routeCode>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>Cream</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10006567" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>Bullous Pemphigoid</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f122-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <!--G.k: DRUG(S) INFORMATION - (13)-->
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <!--G.k[GID]: Drug UUID-->
+                          <id root="021a3d27-f121-4dc6-e063-867411acc206" />
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <!--G.k.2.2: Medicinal Product Name as Reported by the Primary Source-->
+                                <name>DESONIDE</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <!--G.k.3: Holder and Authorisation / Application Number of Drug -->
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <!--G.k.3.1: Authorisation / Application Number-->
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <!--G.k.3.2: Country of Authorisation / Application-->
+                                            <code codeSystem="1.0.3166.1.2.2" code="FR" />
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <!--G.k.2.3.r: Substance / Specified Substance Identifier and Strength - (1)-->
+                                <ingredient classCode="ACTI">
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.2.3.r.2a: Substance / Specified Substance TermID Version Date / Number -->
+                                    <!--G.k.2.3.r.2b: Substance / Specified Substance TermID -->
+                                    <!--G.k.2.3.r.1: Substance / Specified Substance Name-->
+                                    <name>DESONIDE</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <!--G.k.2.4: Identification of the Country Where the Drug Was Obtained-->
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" />
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>FR</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <!--G.k.4.r: Dosage and Relevant Information  - (1)-->
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <!--G.k.4.r.8: Dosage Text-->
+                              <text>UNK</text>
+                              <!--G.k.4.r.4: Date and Time of Start of Drug-->
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20230426" />
+                              </effectiveTime>
+                              <!--G.k.4.r.10.1: Route of Administration (free text)-->
+                              <routeCode>
+                                <originalText>Topical</originalText>
+                              </routeCode>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <!--G.k.4.r.7: Batch / Lot Number-->
+                                    <lotNumberText nullFlavor="UNK" />
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <!--G.k.4.r.9.1: Pharmaceutical form (Dosage form)-->
+                                    <formCode>
+                                      <originalText>Cream</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <!--G.k.7.r: Indication for Use in Case - (1)-->
+                          <inboundRelationship typeCode="RSON">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                              <!--G.k.7.r.2a: MedDRA Version for Indication-->
+                              <!--G.k.7.r.2b: Indication (MedDRA code)-->
+                              <value xsi:type="CE" code="10006567" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="26.0">
+                                <!--G.k.7.r.1: Indication as Reported by the Primary Source-->
+                                <originalText>Bullous Pemphigoid</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter" />
+                                </assignedEntity>
+                              </performer>
+                              <outboundRelationship1 typeCode="REFR">
+                                <!--G.k[GID]: Drug UUID-->
+                                <actReference classCode="SBADM" moodCode="EVN">
+                                  <id root="021a3d27-f121-4dc6-e063-867411acc206" />
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </inboundRelationship>
+                          <!--G.k.8: Action(s) Taken with Drug-->
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15" codeSystemVersion="2.0" />
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                </primaryRole>
+              </subject1>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f117-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.9.i.2.r: Relatedness of Drug to Reaction(s) / Event(s) - (1)-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <!--G.k.9.i.2.r.3: Result of Assessment-->
+                  <value xsi:type="ST">Not Related</value>
+                  <!--G.k.9.i.2.r.2: Method of Assessment-->
+                  <methodCode>
+                    <originalText>Global Introspection</originalText>
+                  </methodCode>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code>
+                        <!--G.k.9.i.2.r.1: Source of Assessment-->
+                        <originalText>Primary Source Reporter</originalText>
+                      </code>
+                    </assignedEntity>
+                  </author>
+                  <!--G.k.9.i.1: Reaction(s) / Event(s) Assessed-->
+                  <subject1 typeCode="SUBJ">
+                    <adverseEffectReference classCode="OBS" moodCode="EVN">
+                      <id root="021a3d27-f115-4dc6-e063-867411acc206" />
+                    </adverseEffectReference>
+                  </subject1>
+                  <!--Reference to Drug-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f117-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.9.i.2.r: Relatedness of Drug to Reaction(s) / Event(s) - (2)-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <!--G.k.9.i.2.r.3: Result of Assessment-->
+                  <value xsi:type="ST">Not Related</value>
+                  <!--G.k.9.i.2.r.2: Method of Assessment-->
+                  <methodCode>
+                    <originalText>Global Introspection</originalText>
+                  </methodCode>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code>
+                        <!--G.k.9.i.2.r.1: Source of Assessment-->
+                        <originalText>Pharmaceutical Company</originalText>
+                      </code>
+                    </assignedEntity>
+                  </author>
+                  <!--G.k.9.i.1: Reaction(s) / Event(s) Assessed-->
+                  <subject1 typeCode="SUBJ">
+                    <adverseEffectReference classCode="OBS" moodCode="EVN">
+                      <id root="021a3d27-f115-4dc6-e063-867411acc206" />
+                    </adverseEffectReference>
+                  </subject1>
+                  <!--Reference to Drug-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f117-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.9.i.2.r: Relatedness of Drug to Reaction(s) / Event(s) - (3)-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <!--G.k.9.i.2.r.3: Result of Assessment-->
+                  <value xsi:type="ST">Not Related</value>
+                  <!--G.k.9.i.2.r.2: Method of Assessment-->
+                  <methodCode>
+                    <originalText>Global Introspection</originalText>
+                  </methodCode>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code>
+                        <!--G.k.9.i.2.r.1: Source of Assessment-->
+                        <originalText>Primary Source Reporter</originalText>
+                      </code>
+                    </assignedEntity>
+                  </author>
+                  <!--G.k.9.i.1: Reaction(s) / Event(s) Assessed-->
+                  <subject1 typeCode="SUBJ">
+                    <adverseEffectReference classCode="OBS" moodCode="EVN">
+                      <id root="021a3d27-f116-4dc6-e063-867411acc206" />
+                    </adverseEffectReference>
+                  </subject1>
+                  <!--Reference to Drug-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f117-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.9.i.2.r: Relatedness of Drug to Reaction(s) / Event(s) - (4)-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <!--G.k.9.i.2.r.3: Result of Assessment-->
+                  <value xsi:type="ST">Not Related</value>
+                  <!--G.k.9.i.2.r.2: Method of Assessment-->
+                  <methodCode>
+                    <originalText>Global Introspection</originalText>
+                  </methodCode>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code>
+                        <!--G.k.9.i.2.r.1: Source of Assessment-->
+                        <originalText>Pharmaceutical Company</originalText>
+                      </code>
+                    </assignedEntity>
+                  </author>
+                  <!--G.k.9.i.1: Reaction(s) / Event(s) Assessed-->
+                  <subject1 typeCode="SUBJ">
+                    <adverseEffectReference classCode="OBS" moodCode="EVN">
+                      <id root="021a3d27-f116-4dc6-e063-867411acc206" />
+                    </adverseEffectReference>
+                  </subject1>
+                  <!--Reference to Drug-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f117-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f123-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f118-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f119-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f11a-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f11b-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f11c-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f11d-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f11e-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f11f-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f120-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f122-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <!--G.k.1: Characterization of Drug Role-->
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+                  <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0" />
+                  <!--G.k[GID]: Drug UUID-->
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="021a3d27-f121-4dc6-e063-867411acc206" />
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+            </adverseEventAssessment>
+          </component>
+          <!--C.1.6.1: Are Additional Documents Available?  -->
+          <component typeCode="COMP">
+            <observationEvent classCode="OBS" moodCode="EVN">
+              <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+              <value xsi:type="BL" value="false" />
+            </observationEvent>
+          </component>
+          <!--C.1.7: Does This Case Fulfil the Local Criteria for an Expedited Report?-->
+          <component typeCode="COMP">
+            <observationEvent classCode="OBS" moodCode="EVN">
+              <code code="23" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" />
+              <value xsi:type="BL" value="false" />
+            </observationEvent>
+          </component>
+          <!--C.1.8.2: First Sender of This Case  -->
+          <outboundRelationship typeCode="SPRT">
+            <relatedInvestigation classCode="INVSTG" moodCode="EVN">
+              <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.22" codeSystemVersion="2.0" />
+              <subjectOf2 typeCode="SUBJ">
+                <controlActEvent classCode="CACT" moodCode="EVN">
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.3" codeSystemVersion="2.0" />
+                    </assignedEntity>
+                  </author>
+                </controlActEvent>
+              </subjectOf2>
+            </relatedInvestigation>
+          </outboundRelationship>
+          <!--C.2.r: Primary Source(s) of Information - (1)-->
+          <outboundRelationship typeCode="SPRT">
+            <!--C.2.r.5: Primary Source for Regulatory Purposes-->
+            <priorityNumber value="1" />
+            <relatedInvestigation classCode="INVSTG" moodCode="EVN">
+              <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.22" codeSystemVersion="2.0" />
+              <subjectOf2 typeCode="SUBJ">
+                <controlActEvent classCode="CACT" moodCode="EVN">
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <addr />
+                      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+                        <name>
+                          <!--C.2.r.1.2: Reporter's Given Name-->
+                          <given>Sophie</given>
+                          <!--C.2.r.1.4: Reporter's Family Name-->
+                          <family>Duvert-lehembre</family>
+                        </name>
+                        <!--C.2.r.4: Qualification-->
+                        <asQualifiedEntity classCode="QUAL">
+                          <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.6" codeSystemVersion="2.0" />
+                        </asQualifiedEntity>
+                        <!--C.2.r.3: Reporter's Country Code-->
+                        <asLocatedEntity classCode="LOCE">
+                          <location determinerCode="INSTANCE" classCode="COUNTRY">
+                            <code code="FR" codeSystem="1.0.3166.1.2.2" />
+                          </location>
+                        </asLocatedEntity>
+                      </assignedPerson>
+                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <!--C.2.r.2.2: Reporter's Department-->
+                        <assignedEntity classCode="ASSIGNED">
+                          <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <!--C.2.r.2.1: Reporter's Organization-->
+                            <name>Hôpital Claude Huriez</name>
+                          </representedOrganization>
+                        </assignedEntity>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </author>
+                </controlActEvent>
+              </subjectOf2>
+            </relatedInvestigation>
+          </outboundRelationship>
+          <!--C.3: Information on Sender of Case Safety Report-->
+          <subjectOf1 typeCode="SUBJ">
+            <controlActEvent classCode="CACT" moodCode="EVN">
+              <author typeCode="AUT">
+                <assignedEntity classCode="ASSIGNED">
+                  <!--C.3.1: Sender Type-->
+                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.7" codeSystemVersion="2.0" />
+                  <addr>
+                    <!--C.3.4.1: Sender's Street Address-->
+                    <streetAddressLine>777 OLD SAW MILL RIVER ROAD</streetAddressLine>
+                    <!--C.3.4.2: Sender's City-->
+                    <city>TARRYTOWN</city>
+                    <!--C.3.4.3: Sender's State or Province-->
+                    <state>NY</state>
+                    <!--C.3.4.4: Sender's Postal Code-->
+                    <postalCode>10591-6707</postalCode>
+                  </addr>
+                  <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+                    <name />
+                    <!--C.3.4.5: Sender's Country Code-->
+                    <asLocatedEntity classCode="LOCE">
+                      <location classCode="COUNTRY" determinerCode="INSTANCE">
+                        <code code="US" codeSystem="1.0.3166.1.2.2" />
+                      </location>
+                    </asLocatedEntity>
+                  </assignedPerson>
+                  <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <!--C.3.3.1: Sender's Department-->
+                    <name>REGULATORY DEVELOPMENT</name>
+                    <assignedEntity classCode="ASSIGNED">
+                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <!--C.3.2: Sender's Organization -->
+                        <name>zzREGEPROD</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </representedOrganization>
+                </assignedEntity>
+              </author>
+            </controlActEvent>
+          </subjectOf1>
+          <!--C.1.3: Type of Report  -->
+          <subjectOf2 typeCode="SUBJ">
+            <investigationCharacteristic classCode="OBS" moodCode="EVN">
+              <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.23" codeSystemVersion="1.0" />
+              <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.2" codeSystemVersion="2.0" />
+            </investigationCharacteristic>
+          </subjectOf2>
+          <!--C.1.9.1: Other Case Identifiers in Previous Transmissions  -->
+          <subjectOf2 typeCode="SUBJ">
+            <investigationCharacteristic classCode="OBS" moodCode="EVN">
+              <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.23" codeSystemVersion="1.0" />
+              <value xsi:type="BL" nullFlavor="NI" />
+            </investigationCharacteristic>
+          </subjectOf2>
+        </investigationEvent>
+      </subject>
+    </controlActProcess>
+  </PORR_IN049016UV>
+  <!--N.1.4: Batch Receiver Identifier-->
+  <receiver typeCode="RCV">
+    <device classCode="DEV" determinerCode="INSTANCE">
+      <id extension="IQVIA_E2B_DEV" root="2.16.840.1.113883.3.989.2.1.3.14" />
+    </device>
+  </receiver>
+  <!--N.1.3: Batch Sender Identifier-->
+  <sender typeCode="SND">
+    <device classCode="DEV" determinerCode="INSTANCE">
+      <id extension="BP-GSK" root="2.16.840.1.113883.3.989.2.1.3.13" />
+    </device>
+  </sender>
+</MCCI_IN200100UV01>

@@ -1,0 +1,285 @@
+<ichicsr lang="en">
+    <ichicsrmessageheader>
+        <messagetype>ichicsr</messagetype>
+        <messageformatversion>2.1</messageformatversion>
+        <messageformatrelease>2.0</messageformatrelease>
+        <messagenumb>8BlAwjrBktWi3xL</messagenumb>
+        <messagesenderidentifier>01001927719T</messagesenderidentifier>
+        <messagereceiveridentifier>CDETEST</messagereceiveridentifier>
+        <messagedateformat>204</messagedateformat>
+        <messagedate>20191021112839</messagedate>
+    </ichicsrmessageheader>
+    <safetyreport>
+        <safetyreportversion>1</safetyreportversion>
+        <safetyreportid>PT-NORGINE LIMITED-NOR2020004312</safetyreportid>
+        <primarysourcecountry>US</primarysourcecountry>
+        <occurcountry>US</occurcountry>
+        <transmissiondateformat>102</transmissiondateformat>
+        <transmissiondate>20191021</transmissiondate>
+        <reporttype>1</reporttype>
+        <serious>1</serious>
+        <seriousnessdeath>2</seriousnessdeath>
+        <seriousnesslifethreatening>1</seriousnesslifethreatening>
+        <seriousnesshospitalization>1</seriousnesshospitalization>
+        <seriousnessdisabling>2</seriousnessdisabling>
+        <seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+        <seriousnessother>2</seriousnessother>
+        <receivedateformat>102</receivedateformat>
+        <receivedate>20190703</receivedate>
+        <receiptdateformat>102</receiptdateformat>
+        <receiptdate>20190703</receiptdate>
+        <additionaldocument>1</additionaldocument>
+        <documentlist>Literature Article</documentlist>
+        <fulfillexpeditecriteria>1</fulfillexpeditecriteria>
+        <companynumb>ES-KERNPHARMA-20193451</companynumb>
+        <duplicate>1</duplicate>
+        <medicallyconfirm>1</medicallyconfirm>
+        <reportduplicate>
+            <duplicatesource>KERNPHARMA</duplicatesource>
+            <duplicatenumb>PT-KERNPHARMA-20193451</duplicatenumb>
+        </reportduplicate>
+        <primarysource>
+            <reportergivename>V</reportergivename>
+            <reporterfamilyname>Martins</reporterfamilyname>
+            <reportercountry>US</reportercountry>
+            <qualification>1</qualification>
+            <literaturereference>Martins V, Nascimento R.. A suspicion of nocturnal hypotension that has been shown to be hypertension. Portuguese Journal of Hypertension and Cardiovascular risk. 2019;69:33</literaturereference>
+        </primarysource>
+        <primarysource>
+            <reportergivename>John</reportergivename>
+            <reporterfamilyname>Doe</reporterfamilyname>
+            <reportercountry>BE</reportercountry>
+            <qualification>2</qualification>
+            <literaturereference>Martins V. A suspicion of nocturnal hypotension that has been shown to be hypertension. Portuguese Journal of Hypertension and Cardiovascular risk. 2019;69:33</literaturereference>
+        </primarysource>
+        <primarysource>
+            <reportergivename>Jane</reportergivename>
+            <reporterfamilyname>Doe</reporterfamilyname>
+            <reportercountry>US</reportercountry>
+            <qualification>4</qualification>
+            <literaturereference>Martins V. A suspicion of nocturnal hypotension that has been shown to be hypertension. Portuguese Journal of Hypertension and Cardiovascular risk. 2019;69:33</literaturereference>
+        </primarysource>
+        <sender>
+            <sendertype>1</sendertype>
+            <senderorganization>01001927719T</senderorganization>
+            <sendertitle>ABCDEFGHIOOO</sendertitle>
+            <sendergivename>Eileen</sendergivename>
+            <senderfamilyname>Leonard</senderfamilyname>
+            <senderstreetaddress>GPV HW19-1.01 P.O. Box 5400</senderstreetaddress>
+            <sendercity>Princeton</sendercity>
+            <senderstate>NJ</senderstate>
+            <senderpostcode>08543-5400</senderpostcode>
+            <sendercountrycode>US</sendercountrycode>
+            <sendertel>6098183513</sendertel>
+            <senderfax>6098183804</senderfax>
+            <senderemailaddress>aepbusinessprocess@bms.com</senderemailaddress>
+        </sender>
+        <receiver>
+            <receivertype>2</receivertype>
+            <receiverorganization>CDETEST</receiverorganization>
+            <receivercountrycode>HU</receivercountrycode>
+        </receiver>
+        <patient>
+            <patientinitial>PRIVACY</patientinitial>
+            <gestationperiod>6</gestationperiod>
+            <gestationperiodunit>802</gestationperiodunit>
+            <reaction>
+                <primarysourcereaction>fever</primarysourcereaction>
+                <reactionmeddraversionllt>22.0</reactionmeddraversionllt>
+                <reactionmeddrallt>10016558</reactionmeddrallt>
+                <reactionmeddraversionpt>22.0</reactionmeddraversionpt>
+                <reactionmeddrapt>10037660</reactionmeddrapt>
+                <reactionoutcome>3</reactionoutcome>
+            </reaction>
+            <reaction>
+                <primarysourcereaction>rash</primarysourcereaction>
+                <reactionmeddraversionllt>22.0</reactionmeddraversionllt>
+                <reactionmeddrallt>10037844</reactionmeddrallt>
+                <reactionmeddraversionpt>22.0</reactionmeddraversionpt>
+                <reactionmeddrapt>10037844</reactionmeddrapt>
+                <reactionoutcome>1</reactionoutcome>
+            </reaction>
+            <test>
+                <testdateformat>102</testdateformat>
+                <testdate>20171021</testdate>
+                <testname>10011358</testname>
+                <testresult>0.67</testresult>
+                <testunit>mg/dL</testunit>
+                <moreinformation>2</moreinformation>
+            </test>
+            <test>
+                <testdateformat>102</testdateformat>
+                <testdate>20171021</testdate>
+                <testname>10005729</testname>
+                <testresult>Moderate nocturnal systolic AHT</testresult>
+                <testunit>mg/dL</testunit>
+                <moreinformation>2</moreinformation>
+            </test>
+            <test>
+                <testdateformat>102</testdateformat>
+                <testdate>20171021</testdate>
+                <testname>10005727</testname>
+                <testresult>115-120 / 70-75</testresult>
+                <testunit>mm[Hg]</testunit>
+                <moreinformation>2</moreinformation>
+            </test>
+            <test>
+                <testdateformat>102</testdateformat>
+                <testdate>20171021</testdate>
+                <testname>10011362</testname>
+                <testresult>90</testresult>
+                <testunit>mL/min</testunit>
+                <moreinformation>2</moreinformation>
+            </test>
+            <test>
+                <testdateformat>102</testdateformat>
+                <testdate>20171021</testdate>
+                <testname>10014113</testname>
+                <testresult>Akinesia and aneurysm</testresult>
+                <testunit>mL/dL</testunit>
+                <moreinformation>2</moreinformation>
+            </test>
+            <test>
+                <testdateformat>102</testdateformat>
+                <testdate>20171021</testdate>
+                <testname>10014362</testname>
+                <testresult>Did not show any significant changes</testresult>
+                <testunit>U/L</testunit>
+                <moreinformation>2</moreinformation>
+            </test>
+            <test>
+                <testdateformat>102</testdateformat>
+                <testdate>20171021</testdate>
+                <testname>10073550</testname>
+                <testresult>95.8</testresult>
+                <testunit>mg/dL</testunit>
+                <moreinformation>2</moreinformation>
+            </test>
+            <drug>
+                <drugcharacterization>1</drugcharacterization>
+                <medicinalproduct>Minty Toothpaste US</medicinalproduct>
+                <obtaindrugcountry>US</obtaindrugcountry>
+                <drugbatchnumb>2345</drugbatchnumb>
+                <drugauthorizationcountry>US</drugauthorizationcountry>
+                <drugstructuredosagenumb>50</drugstructuredosagenumb>
+                <drugstructuredosageunit>003</drugstructuredosageunit>
+                <drugseparatedosagenumb>1</drugseparatedosagenumb>
+                <drugintervaldosageunitnumb>1</drugintervaldosageunitnumb>
+                <drugintervaldosagedefinition>804</drugintervaldosagedefinition>
+                <drugdosagetext>50 mg,qd</drugdosagetext>
+                <drugadministrationroute>065</drugadministrationroute>
+                <drugindicationmeddraversion>22.0</drugindicationmeddraversion>
+                <drugindication>10070592</drugindication>
+                <actiondrug>5</actiondrug>
+                <drugrecurreadministration>3</drugrecurreadministration>
+                <activesubstance>
+                    <activesubstancename>Wonder Drug Salt</activesubstancename>
+                </activesubstance>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>22.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10016558</drugreactionasses>
+                    <drugassessmentsource>Health Care professional</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>22.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10037844</drugreactionasses>
+                    <drugassessmentsource>Health Care professional</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>22.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10016558</drugreactionasses>
+                    <drugassessmentsource>Company</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>22.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10037844</drugreactionasses>
+                    <drugassessmentsource>Company</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+            </drug>
+            <drug>
+                <drugcharacterization>2</drugcharacterization>
+                <medicinalproduct>Daunomycin</medicinalproduct>
+                <obtaindrugcountry>US</obtaindrugcountry>
+                <drugbatchnumb>2345</drugbatchnumb>
+                <drugauthorizationcountry>US</drugauthorizationcountry>
+                <drugstructuredosagenumb>70</drugstructuredosagenumb>
+                <drugstructuredosageunit>003</drugstructuredosageunit>
+                <drugseparatedosagenumb>1</drugseparatedosagenumb>
+                <drugintervaldosageunitnumb>1</drugintervaldosageunitnumb>
+                <drugintervaldosagedefinition>804</drugintervaldosagedefinition>
+                <drugdosagetext>30 mg, qd</drugdosagetext>
+                <drugadministrationroute>065</drugadministrationroute>
+                <drugindicationmeddraversion>22.0</drugindicationmeddraversion>
+                <drugindication>10070592</drugindication>
+                <actiondrug>5</actiondrug>
+                <drugrecurreadministration>3</drugrecurreadministration>
+                <activesubstance>
+                    <activesubstancename>Wonder Drug Salt</activesubstancename>
+                </activesubstance>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>22.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10016558</drugreactionasses>
+                    <drugassessmentsource>Health Care professional</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>22.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10037844</drugreactionasses>
+                    <drugassessmentsource>Health Care professional</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>22.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10016558</drugreactionasses>
+                    <drugassessmentsource>Company</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>22.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10037844</drugreactionasses>
+                    <drugassessmentsource>Company</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+            </drug>
+            <summary>
+                <narrativeincludeclinical>This serious regulatory authority case was received from physician from PORTUGAL (ES-KERNPHARMA-20193451) concerning an 82-year-old male patient who took ISOSORBIDE MONONITRATE and had normal pressure glaucoma and recording of the GPN (condition aggravated).
+
+                    Literature citation: Martins V, Nascimento R.; A suspicion of nocturnal hypotension that has been shown to be hypertension; Portuguese Journal of Hypertension and Cardiovascular risk; 2019; 69; 33.
+
+                    The current condition of patient included dyslipidaemia, normal tension glaucoma, hypertension arterial and myocardial infarction.
+
+                    On an unknown date, the patient started to have ISOSORBIDE MONONITRATE (route and lot number not reported) prolonged -release tablet, 50 mg, daily for an unknown indication.
+
+                    Co-suspects included amlodipine, telmisartan(5 mg+80 mg), 1 DF/daily; atorvastatin at a dose of 20 mg, daily and at a dose of 40 mg daily; indapamide at a dose of 1.5 mg, daily; acetylsalicylic acid at a dose of 100 mg, daily (lot number and route unknown for all drugs) all for an unknown indication.
+
+                    Concomitant medications of the patient were not reported.
+
+                    On an unknown date, the patient had normal pressure glaucoma and recording of the GPN(condition aggravated).
+
+                    On an unknown date, the patient’s lab data included creatinine: 0.67 mg/dl, blood pressure ambulatory: moderate nocturnal systolic aht; blood pressure: 115-120 / 70-75 mmhg; creatinine clearance: 90 ml/min; echocardiogram: akinesia and aneurysm; electrocardiogram: did not show any significant changes; ldl cholesterol: 95.8.
+
+                    The outcome of the events was not recovered.
+
+                    The action taken with ISOSORBIDE MONONITRATE, amlodipine w/telmisartan, acetylsalicylic acid was unknown, with atorvastatin was dose increased and with indapamide was drug withdrawn.
+
+                    The causality of events with respect to ISOSORBIDE MONONITRATE and co-suspects was not reported.
+
+                    The case was reportedly, serious (medically significant).
+
+                    Case comment: This is a serious, spontaneous, regulatory authority case reported by a physician concerning an 82 years old elderly male patient who took ISOSORBIDE MONONITRATE for an unknown indication and had normal pressure glaucoma and recording of the GPN (condition aggravated). Patient’s current conditions included normal tension glaucoma, hypertension arterial, dyslipidaemia, and myocardial infarction. The case is assessed as serious (medically significant). Both the events are unlisted as per the current RSI. The reporter causality was not reported for the events. Considering the elderly age and an underlying condition of normal tension glaucoma, hypertension arterial, dyslipidaemia, and myocardial infarction which could provide a plausible alternative explanation for the events; therefore, company causality is assessed as not related for both the events.</narrativeincludeclinical>
+            </summary>
+        </patient>
+    </safetyreport>
+</ichicsr>

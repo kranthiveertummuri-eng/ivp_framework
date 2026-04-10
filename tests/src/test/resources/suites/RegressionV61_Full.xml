@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Regression V6.1" parallel="classes" thread-count="3">
+    <suite-files>
+        <suite-file path="RegressionV61_Codings.xml"/>
+        <suite-file path="RegressionV61_DVC.xml"/>
+        <suite-file path="RegressionV61_Inbox.xml"/>
+        <suite-file path="RegressionV61_Intake.xml"/>
+        <suite-file path="RegressionV61_Print.xml"/>
+    </suite-files>
+</suite>

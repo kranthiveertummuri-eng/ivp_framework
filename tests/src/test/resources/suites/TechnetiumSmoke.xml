@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="TechnetiumSmoke" parallel="classes" thread-count="4">
+
+    <parameter name="retry_count" value="0"/>
+    <test name="Technetium - Sanity">
+        <classes>
+            <class name="web.Technetium.InboxItem.EmailE2B.ELEM_157233_VerifyAckReceiptsForAllRecipients"/>
+            <class name="web.Technetium.InboxItem.EmailE2B.ELEM_157286_VerifyAckReceiptsForAllRecipients"/>
+
+<!--            <class name="web.caseintake.inboxitems.ELEM_122590.EMDRAckGenerationOnCaseCreationTest"/>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_122590.EMDRNackGenerationIntakeInvalidTest"/>-->
+            <class name="web.Technetium.CI.E2BViewer.V_8.ELEM_179057_CI_VerifyTermHighlightedByTheReporterPVI"/>
+            <class name="web.Technetium.CI.E2BViewer.V_8.ELEM_179061_CI_VerifyTermHighlightedByTheReporter"/>
+        </classes>
+    </test>
+</suite>

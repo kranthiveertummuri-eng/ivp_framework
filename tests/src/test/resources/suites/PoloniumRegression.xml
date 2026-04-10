@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Case Intake Polonium Regression" parallel="classes" thread-count="3">
+
+    <groups>
+        <run>
+            <exclude name="poloniumSmoke"/>
+        </run>
+    </groups>
+    <test name="Polonium Regression">
+        <packages>
+            <package name="web.caseintake.inboxitems.ELEM_75457.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_77155.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_77824.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_77847.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_81784.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_81012.*"/>
+
+            <!--            <package name="web.caseprocessing.ELEM_67164.*"/>-->
+            <!--            <package name="web.caseintake.intakeitems.ELEM_57390.*"/>-->
+            <package name="web.caseintake.intakeitems.ELEM_60812.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_60884.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_61636.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_62171.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_64185.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_64204.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_64216.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_64819.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_65048.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_65126.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_65288.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_66848.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_67103.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_68003.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_81785.*"/>
+
+            <package name="web.caseintake.intakeitems.ELEM_68633.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_75006.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_75305.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_77173.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_77227.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_77405.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_81338.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_81783.*"/>
+<!--            <package name="web.caseintake.intakeitems.ELEM_81784.*"/>-->
+<!--            <package name="web.caseintake.intakeitems.ELEM_81785.*"/>-->
+
+        </packages>
+    </test>
+</suite>

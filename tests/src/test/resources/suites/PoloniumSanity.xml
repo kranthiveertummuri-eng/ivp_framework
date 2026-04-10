@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="PoloniumSanity" parallel="classes" thread-count="4">
+
+    <test name="Sanity Suite">
+        <groups>
+            <run>
+                <include name="Sanity"/>
+                <exclude name="DateTime"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.*"/>
+        </packages>
+    </test>
+</suite>

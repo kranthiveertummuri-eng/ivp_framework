@@ -1,0 +1,202 @@
+<ichicsr lang = "en">
+  <ichicsrmessageheader>
+   <messagetype>ichicsr</messagetype>
+   <messageformatversion>2.1</messageformatversion>
+   <messageformatrelease>2.0</messageformatrelease>
+   <messagenumb>US-PHARMA-2022-0087869</messagenumb>
+   <messagesenderidentifier>PTY-US-R2-EMAIL</messagesenderidentifier>
+   <messagereceiveridentifier>IQVIA_E2B_DEV</messagereceiveridentifier>
+   <messagedateformat>204</messagedateformat>
+   <messagedate>20211117000041</messagedate>
+  </ichicsrmessageheader>
+
+    <safetyreport>
+     <safetyreportversion>2</safetyreportversion>
+     <safetyreportid>US-PHARMA-2022-0087869</safetyreportid>
+     <primarysourcecountry>US</primarysourcecountry>
+     <transmissiondateformat>102</transmissiondateformat>
+     <transmissiondate>20211117</transmissiondate>
+     <reporttype>2</reporttype>
+     <serious>1</serious>
+     <seriousnessdeath>1</seriousnessdeath>
+     <seriousnesslifethreatening>2</seriousnesslifethreatening>
+     <seriousnesshospitalization>2</seriousnesshospitalization>
+     <seriousnessdisabling>2</seriousnessdisabling>
+     <seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+     <seriousnessother>1</seriousnessother>
+     <receivedateformat>102</receivedateformat>
+     <receivedate>20220805</receivedate>
+     <receiptdateformat>102</receiptdateformat>
+     <receiptdate>20220806</receiptdate>
+     <additionaldocument>2</additionaldocument>
+     <fulfillexpeditecriteria>1</fulfillexpeditecriteria>
+     <companynumb>US-PHARMA-2022-0087869</companynumb>
+     <medicallyconfirm>1</medicallyconfirm>
+      <primarysource>
+       <reporterfamilyname>PRIVACY</reporterfamilyname>
+       <reportercountry>US</reportercountry>
+       <qualification>1</qualification>
+       <studyname>EVCT-999999-15#A multicenter, Open-label, randomized study in patients with gastric cancer</studyname>
+       <sponsorstudynumb>PdM UAT 002</sponsorstudynumb>
+       <observestudytype>3</observestudytype>
+      </primarysource>
+	  <primarysource>
+	   <reportergivename>John</reportergivename>
+       <reporterfamilyname>Smith</reporterfamilyname>
+       <reportercountry>US</reportercountry>
+       <qualification>2</qualification>
+       <literaturereference>Ichimura T, et al. How to compile medical records using pharmacological thinking skill to be well understood by multiple professionals. lesson 5: evaluation of adverse drug reactions based on physical findings of patients and suggestions to physicians - part 1. The Pharmaceuticals Monthly. 2021;63(6):1136-44</literaturereference>
+      </primarysource>
+      <sender>
+       <sendertype>1</sendertype>
+       <senderorganization>01001927719</senderorganization>
+       <sendertitle>PHR</sendertitle>
+       <sendergivename>Eileen</sendergivename>
+       <senderfamilyname>Leonard</senderfamilyname>
+       <senderstreetaddress>P.O. Box 5400</senderstreetaddress>
+       <sendercity>Princeton</sendercity>
+       <senderstate>NJ</senderstate>
+       <senderpostcode>08543-5400</senderpostcode>
+       <sendercountrycode>US</sendercountrycode>
+       <sendertel>6098183666</sendertel>
+       <senderfax>6098183000</senderfax>
+       <senderemailaddress>process@PHR.com</senderemailaddress>
+      </sender>
+      <receiver>
+       <receivertype>1</receivertype>
+       <receiverorganization>PTY-012</receiverorganization>
+       <receivertitle>Pharma</receivertitle>
+       <receivergivename>Yoshitaka</receivergivename>
+       <receiverfamilyname>Sunaba</receiverfamilyname>
+       <receiverstreetaddress>1-5, Doshomachi 2 Chome,</receiverstreetaddress>
+       <receivercity>Osaka</receivercity>
+       <receiverpostcode>541-8955</receiverpostcode>
+       <receivercountrycode>US</receivercountrycode>
+       <receivertel>662225507</receivertel>
+       <receivertelcountrycode>01</receivertelcountrycode>
+       <receiverfax>662632969</receiverfax>
+       <receiverfaxcountrycode>01</receiverfaxcountrycode>
+       <receiveremailaddress>SafetyTest@quintiles.com</receiveremailaddress>
+      </receiver>
+      <patient>
+       <patientinitial>BWP</patientinitial>
+       <patientinvestigationnumb>16862</patientinvestigationnumb>
+       <patientbirthdateformat>102</patientbirthdateformat>
+       <patientbirthdate>19560301</patientbirthdate>
+       <patientsex>1</patientsex>
+        <patientdeath>
+         <patientdeathdateformat>610</patientdeathdateformat>
+         <patientdeathdate>202105</patientdeathdate>
+         <patientautopsyyesno>3</patientautopsyyesno>
+          <patientdeathcause>
+           <patientdeathreportmeddraversion>24.0</patientdeathreportmeddraversion>
+           <patientdeathreport>10049535</patientdeathreport>
+          </patientdeathcause>
+		  <patientdeathcause>
+           <patientdeathreportmeddraversion>24.0</patientdeathreportmeddraversion>
+           <patientdeathreport>10051398</patientdeathreport>
+          </patientdeathcause>
+        </patientdeath>
+        <reaction>
+         <primarysourcereaction>disease progression</primarysourcereaction>
+         <reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+         <reactionmeddrallt>10051398</reactionmeddrallt>
+         <reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+         <reactionmeddrapt>Malignant neoplasm progression</reactionmeddrapt>
+         <termhighlighted>3</termhighlighted>
+         <reactionoutcome>5</reactionoutcome>
+        </reaction>
+		<reaction>
+         <primarysourcereaction>HIV infection</primarysourcereaction>
+         <reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+         <reactionmeddrallt>10020161</reactionmeddrallt>
+         <reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+         <reactionmeddrapt>HIV infection</reactionmeddrapt>
+         <reactionoutcome>3</reactionoutcome>
+        </reaction>
+		<test>
+         <testdateformat>610</testdateformat>
+         <testdate>202105</testdate>
+         <testname>10055157</testname>
+         <testresult>0.61</testresult>
+         <testunit>ng/dL</testunit>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testdateformat>610</testdateformat>
+         <testdate>202105</testdate>
+         <testname>10053792</testname>
+         <testresult>1.71</testresult>
+         <testunit>pg/ml</testunit>
+         <moreinformation>1</moreinformation>
+        </test>
+        <drug>
+         <drugcharacterization>1</drugcharacterization>
+		 <medicinalproduct>PdM UAT INV Clinical Drug 1</medicinalproduct>
+         <obtaindrugcountry>US</obtaindrugcountry>
+         <drugbatchnumb>ABL-1370, ABU-1070</drugbatchnumb>
+         <drugauthorizationholder>PHR</drugauthorizationholder>
+         <drugstructuredosagenumb>195</drugstructuredosagenumb>
+         <drugstructuredosageunit>003</drugstructuredosageunit>
+         <drugseparatedosagenumb>1</drugseparatedosagenumb>
+         <drugintervaldosageunitnumb>2</drugintervaldosageunitnumb>
+         <drugintervaldosagedefinition>803</drugintervaldosagedefinition>
+         <drugdosagetext>195 milligram, q2wk</drugdosagetext>
+         <drugadministrationroute>042</drugadministrationroute>
+         <drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+         <drugindication>10060121</drugindication>
+         <drugstartdateformat>102</drugstartdateformat>
+         <drugstartdate>20210512</drugstartdate>
+         <actiondrug>6</actiondrug>
+          <activesubstance>
+           <activesubstancename>PdM UAT Drug Ingredient 1</activesubstancename>
+          </activesubstance>
+          <drugreactionrelatedness>
+           <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+           <drugreactionasses>10051398</drugreactionasses>
+           <drugassessmentsource>REPORTER</drugassessmentsource>
+           <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+           <drugresult>No Information</drugresult>
+          </drugreactionrelatedness>
+          <drugreactionrelatedness>
+           <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+           <drugreactionasses>10051398</drugreactionasses>
+           <drugassessmentsource>COMPANY</drugassessmentsource>
+           <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+           <drugresult>Not Related</drugresult>
+          </drugreactionrelatedness>
+		  <drugreactionrelatedness>
+           <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+           <drugreactionasses>10020161</drugreactionasses>
+           <drugassessmentsource>REPORTER</drugassessmentsource>
+           <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+           <drugresult>Not Related</drugresult>
+          </drugreactionrelatedness>
+          <drugreactionrelatedness>
+           <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+           <drugreactionasses>10020161</drugreactionasses>
+           <drugassessmentsource>COMPANY</drugassessmentsource>
+           <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+           <drugresult>Related</drugresult>
+          </drugreactionrelatedness>
+        </drug>
+        <summary>
+         <narrativeincludeclinical>This 65-year-old male patient was involved in a  study described as "PdM (PdM UAT INV Generic Drug 1) Patient Support Program" (Protocol: PdM PAP). The patient (patient ID: 16862) received PdM UAT INV Generic Drug 1. The report describes a case of fatal MALIGNANT NEOPLASM PROGRESSION (disease progression). 
+
+On 12-May-2021, the patient started PdM UAT INV Generic Drug 1 (batch no. 1370, 1070) (IV), (195 milligram, every 2 weeks). On an unknown date, the patient experienced MALIGNANT NEOPLASM PROGRESSION (seriousness criteria death and medically significant). The patient died in May 2021. 
+The reported cause of death was underlying disease. It is unknown if an autopsy was performed. Patients caretaker informed on 04-Jun-2021 that patient expired before two weeks back due to disease progression without taking infusion and caretaker was not in state to confirm death date so 21-May-2021 as mentioned as atop date. 
+
+For PdM UAT INV Generic Drug 1(IV), the reporter did not provide any causality assessments. 
+PdM UAT INV Generic Drug 1 used for Squamous cell carcinoma of Head and Neck 
+
+Requested for batch number
+
+PHR Medical Evaluation Comment:
+This patient died due to malignant neoplasm progression after receiving PdM UAT INV Generic Drug 1 therapy. Malignant neoplasm progression leading to fatal outcome is inherent to the nature of the underlying malignancy and was considered not related to study therapy.</narrativeincludeclinical>
+         <sendercomment>PHR Medical Evaluation Comment:
+This patient died due to malignant neoplasm progression after receiving PdM UAT INV Generic Drug 1 therapy. Malignant neoplasm progression leading to fatal outcome is inherent to the nature of the underlying malignancy and was considered not related to study therapy. The reporter agrees to above comments.</sendercomment>
+        </summary>
+      </patient>
+    </safetyreport>
+
+</ichicsr>

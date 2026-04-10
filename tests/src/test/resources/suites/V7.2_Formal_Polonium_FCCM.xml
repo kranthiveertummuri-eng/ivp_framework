@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="V7.2 Formal Polonium FCCM" parallel="classes" thread-count="3">
+    <test name="Formal V7.2 Test">
+        <groups>
+            <run>
+                <include name="ELEM-146525"/>
+                <include name="ELEM-145159"/>
+                <include name="ELEM-145152"/>
+                <include name="ELEM-144566"/>
+                <include name="ELEM-144527"/>
+                <include name="ELEM-144505"/>
+                <include name="ELEM-146315"/>
+                <include name="ELEM-146313"/>
+                <include name="ELEM-145183"/>
+                <include name="ELEM-145149"/>
+                <include name="ELEM-144427"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.*"/>
+        </packages>
+    </test>
+
+
+
+</suite>

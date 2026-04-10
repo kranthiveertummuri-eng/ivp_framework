@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Case Intake Study" parallel="methods" thread-count="3">
+    <parameter name="retry_count" value="1"/>
+
+    <test name="SITD0001">
+        <classes>
+            <class name="web.caseintake.inboxitems.ELEM_89305.VerifyInboxEmailSDColumnsTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_89305.VerifyInboxAffiliateEmailSDColumnsTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_89305.VerifyInboxAS2ColumnsTest"/>
+
+            <class name="web.caseintake.intakeitems.ELEM_47136.PrimaryReporterInitiateCPDAndWhoDrugTest"/>
+
+
+            <class name="web.caseintake.intakeitems.ELEM_40504.VerifyEventNotCodedWarningOnModalWindowTest"/>
+            <class name="web.caseintake.intakeitems.codings.meddra.MedDraSystemCodingOneResultTest"/>
+            <class name="web.caseintake.intakeitems.codings.meddra.MedDraSystemCodingErrorTest"/>
+
+
+            <class name="web.caseintake.intakeitems.codings.cpd.CpdSystemCodingDoesNotStartIfProductNameAsReportedBlankTest"/>
+            <class name="web.caseintake.intakeitems.codings.cpd.CpdSystemCodingDoesNotStartIfReporterCountryBlankTest"/>
+            <class name="web.caseintake.intakeitems.codings.cpd.CpdSystemCodingMultipleResultsTest"/>
+            <class name="web.caseintake.intakeitems.codings.cpd.CpdSystemCodingNoResultsTest"/>
+            <class name="web.caseintake.intakeitems.codings.cpd.CpdSystemCodingOneResultTest"/>
+
+            <class name="web.caseintake.intakeitems.codings.whodrug.WhoDrugSystemCodingDoesNotStartIfProductNameAsReportedBlankTest"/>
+            <class name="web.caseintake.intakeitems.codings.whodrug.WhoDrugSystemCodingDoesNotStartIfReporterCountryBlankTest"/>
+            <class name="web.caseintake.intakeitems.codings.whodrug.WhoDrugSystemCodingMultipleResultsTest"/>
+            <class name="web.caseintake.intakeitems.codings.whodrug.WhoDrugSystemCodingNoResultsTest"/>
+            <class name="web.beryllium.CI.whodd.v_6.ELEM_19362_WhoDrugSystemCodingOneResultTest"/>
+
+
+            <class name="web.caseintake.intakeitems.ELEM_66848.VerifyNotSuspectProductWDBCodingTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_66848.VerifyProductDrugCPDCodingTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_65310.VerifySuspectProductDVCTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyEditEventAsReportedMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_61636.VerifyEventProductFailedCodingSortingOrderTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_61636.VerifyEventProductSuccessSortingOrderTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyPatientProductHistoryBlankFieldMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyPatientProductHistoryMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyPatientMedicalHistoryMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyPatientVaccineRelatedAdverseEventMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyPatientCauseOfDeathMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyPatientLabTestMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyCompanyDiagnosisMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyEventMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyParentProductHistoryBlankFieldMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyParentMedicalHistoryMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyParentProductHistoryMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyProductIndicationMedDRATest"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,813 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ichicsr SYSTEM "http://eudravigilance.ema.europa.eu/dtd/icsr21xml.dtd">
+<ichicsr lang="en">
+	<ichicsrmessageheader>
+		<messagetype>ichicsr</messagetype>
+		<messageformatversion>2.1</messageformatversion>
+		<messageformatrelease>2.0</messageformatrelease>
+		<messagenumb>18226433_98_2504332131213213212022_AB4567wsdCC</messagenumb>
+		<messagesenderidentifier>BP-SNFI</messagesenderidentifier>
+		<messagereceiveridentifier>IQVIA_E2B_TEST</messagereceiveridentifier>
+		<messagedateformat>204</messagedateformat>
+		<messagedate>20210930154008</messagedate>
+	</ichicsrmessageheader>
+	<safetyreport>
+		<safetyreportversion>2</safetyreportversion>
+		<safetyreportid>US-PFIZER INC-202101196331</safetyreportid>
+		<primarysourcecountry>US</primarysourcecountry>
+		<occurcountry>US</occurcountry>
+		<transmissiondateformat>102</transmissiondateformat>
+		<transmissiondate>20210930</transmissiondate>
+		<reporttype>1</reporttype>
+		<serious>1</serious>
+		<seriousnessdeath>1</seriousnessdeath>
+		<seriousnesslifethreatening>2</seriousnesslifethreatening>
+		<seriousnesshospitalization>1</seriousnesshospitalization>
+		<seriousnessdisabling>2</seriousnessdisabling>
+		<seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+		<seriousnessother>1</seriousnessother>
+		<receivedateformat>102</receivedateformat>
+		<receivedate>20210908</receivedate>
+		<receiptdateformat>102</receiptdateformat>
+		<receiptdate>20210924</receiptdate>
+		<additionaldocument>2</additionaldocument>
+		<documentlist>Source of this Case Safety Report in E2B(R2) Format: Additional documents: </documentlist>
+		<fulfillexpeditecriteria>1</fulfillexpeditecriteria>
+		<authoritynumb>ES-AEMPS-354708</authoritynumb>
+		<companynumb>US-PTY-000-2021TUS056295</companynumb>
+		<duplicate>1</duplicate>
+		<casenullification>2</casenullification>
+		<nullificationreason>2</nullificationreason>
+		<reportduplicate>
+			<duplicatesource>PTY-000</duplicatesource>
+			<duplicatenumb>US-PTY-000-2021TUS056295</duplicatenumb>
+		</reportduplicate>
+		<reportduplicate>
+			<duplicatesource>MLMSERVICE</duplicatesource>
+			<duplicatenumb>US-MLMSERVICE-20210921-3118675-1</duplicatenumb>
+		</reportduplicate>
+		<reportduplicate>
+			<duplicatesource>MLMSERVICE</duplicatesource>
+			<duplicatenumb>3118693</duplicatenumb>
+		</reportduplicate>
+		<linkedreport>
+			<linkreportnumb>ES-MLMSERVICE-20201209-2617513-1</linkreportnumb>
+		</linkedreport>
+		<primarysource>
+			<reportertitle>Dr.</reportertitle>
+			<reportergivename>Sanchit</reportergivename>
+			<reportermiddlename>V</reportermiddlename>
+			<reporterfamilyname>Kundal</reporterfamilyname>
+			<reporterorganization>Maimonides Medical Center</reporterorganization>
+			<reporterdepartment>Department of Internal Medicine</reporterdepartment>
+			<reporterstreet>4802, 10th Avenue</reporterstreet>
+			<reportercity>Brooklyn</reportercity>
+			<reporterstate>NY</reporterstate>
+			<reporterpostcode>11219</reporterpostcode>
+			<reportercountry>US</reportercountry>
+			<qualification>4</qualification>
+			<literaturereference>Kundal, S.. Seizure and delirium secondary to carboplatin and pantoprazole therapy-induced hypomagnesemia in a cancer patient.. Clinical Case Reports. 2021;9(8):10.1002/ccr3.4572</literaturereference>
+			<studyname>Remodulin Ethnographic/ Research across markets</studyname>
+			<sponsorstudynumb>NA</sponsorstudynumb>
+		</primarysource>
+		<sender>
+			<sendertype>1</sendertype>
+			<senderorganization>PTY-012</senderorganization>
+			<senderdepartment>Global Pharmacovigilance Office</senderdepartment>
+			<sendertitle>Country Sa</sendertitle>
+			<sendergivename>Lin</sendergivename>
+			<sendermiddlename>D</sendermiddlename>
+			<senderfamilyname>Cong</senderfamilyname>
+			<senderstreetaddress>Pfizer, Inc. 100 Route 206 North</senderstreetaddress>
+			<sendercity>Peapack</sendercity>
+			<senderstate>NJ</senderstate>
+			<senderpostcode>07977</senderpostcode>
+			<sendercountrycode>US</sendercountrycode>
+			<sendertel>000</sendertel>
+			<sendertelextension>N1</sendertelextension>
+			<sendertelcountrycode>ES</sendertelcountrycode>
+			<senderfax>NA</senderfax>
+			<senderfaxextension>NA</senderfaxextension>
+			<senderfaxcountrycode>NA</senderfaxcountrycode>
+			<senderemailaddress>LGMB@Pfizer.com</senderemailaddress>
+		</sender>
+		<receiver>
+			<receivertype>6</receivertype>
+			<receiverorganization>PTY-000</receiverorganization>
+			<receiverdepartment>xyz</receiverdepartment>
+			<receivertitle>Mrs</receivertitle>
+			<receivergivename>Veronique</receivergivename>
+			<receivermiddlename>F.</receivermiddlename>
+			<receiverfamilyname>Kugener, MD</receiverfamilyname>
+			<receiverstreetaddress>40 Landsdowne Street</receiverstreetaddress>
+			<receivercity>Cambridge</receivercity>
+			<receiverstate>MA</receiverstate>
+			<receiverpostcode>02139</receiverpostcode>
+			<receivercountrycode>US</receivercountrycode>
+			<receivertel>6174441529</receivertel>
+			<receivertelextension>6174441529</receivertelextension>
+			<receivertelcountrycode>US</receivertelcountrycode>
+			<receiverfax>6174441529</receiverfax>
+			<receiverfaxextension>6174441529</receiverfaxextension>
+			<receiverfaxcountrycode>US</receiverfaxcountrycode>
+			<receiveremailaddress>DSSLicensing@Pfizer.com</receiveremailaddress>
+		</receiver>
+		<patient>
+			<patientinitial>UNKNOWN</patientinitial>
+			<patientgpmedicalrecordnumb>1234</patientgpmedicalrecordnumb>
+			<patientspecialistrecordnumb>5678</patientspecialistrecordnumb>
+			<patienthospitalrecordnumb>123456</patienthospitalrecordnumb>
+			<patientinvestigationnumb>1</patientinvestigationnumb>
+			<patientbirthdateformat>102</patientbirthdateformat>
+			<patientbirthdate>19800404</patientbirthdate>
+			<patientonsetage>62</patientonsetage>
+			<patientonsetageunit>801</patientonsetageunit>
+			<gestationperiod>801</gestationperiod>
+			<patientweight>75</patientweight>
+			<patientheight>153</patientheight>
+			<patientsex>1</patientsex>
+			<patientmedicalhistorytext>the patient does not have any family history</patientmedicalhistorytext>
+			<resultstestsprocedures>Electroencephalogram():Continuous vEEG was utilized to rule out non-convulsive seizures.
+Investigation():mild-to- moderate diffuse cerebral dysfunction that is nonspecific in etiology, but may be seen in the context of toxic-metabolic encephalopathies
+Investigation():significant for hypocalcemia and borderline hypokalemia
+Blood calcium():hypocalcemia
+Blood magnesium():Low
+Blood potassium():hypokalemia (3.5 mg/dL)
+Urine electrolytes():Urinary electrolytes revealed high magnesium losses and calculated fractional excretion of magnesium in urine was around 25 percent in presence of normal creatinine, blood urea nitrogen, and estimated glomerular filtration rate
+Electroencephalogram():mild-to- moderate diffuse cerebral dysfunction that is nonspecific in etiology, but may be seen in the context of toxic-metabolic encephalopathies
+Blood calcium():calcium corrected for albumin
+Investigation():drowsy but oriented to time, place, and person. Patient was able to follow simple commands, but had an attention and memory deficit with good registration but poor recall
+Investigation():patient had been confused right after the seizure for a short interval but was now back to baseline. However, over the next few hours patient developed gradual worsening confusion and agitation which persisted for over 48 h.
+Physical examination():generalized weakness with 3/5 strength in all four extremities with preserved deep tendon reflexes.
+Neurological examination():unremarkable with no focal sensory or motor deficits
+Neurological examination():did not reveal any neck rigidity or positive kerning&amp;apos;s sign
+</resultstestsprocedures>
+			<medicalhistoryepisode>
+				<patientepisodenamemeddraversion>24.1</patientepisodenamemeddraversion>
+				<patientepisodename>10037844</patientepisodename>
+				<patientmedicalstartdateformat>102</patientmedicalstartdateformat>
+				<patientmedicalstartdate>20220401</patientmedicalstartdate>
+				<patientmedicalcontinue>2</patientmedicalcontinue>
+				<patientmedicalenddateformat>102</patientmedicalenddateformat>
+				<patientmedicalenddate>20220411</patientmedicalenddate>
+				<patientmedicalcomment>testing</patientmedicalcomment>
+			</medicalhistoryepisode>
+			<medicalhistoryepisode>
+				<patientepisodenamemeddraversion>24.0</patientepisodenamemeddraversion>
+				<patientepisodename>10041849</patientepisodename>
+				<patientmedicalcontinue>1</patientmedicalcontinue>
+			</medicalhistoryepisode>
+			<medicalhistoryepisode>
+				<patientepisodenamemeddraversion>24.0</patientepisodenamemeddraversion>
+				<patientepisodename>10039906</patientepisodename>
+				<patientmedicalcontinue>2</patientmedicalcontinue>
+				<patientmedicalcomment>seizure free for seven years on levetiracetam</patientmedicalcomment>
+			</medicalhistoryepisode>
+			<medicalhistoryepisode>
+				<patientepisodenamemeddraversion>24.0</patientepisodenamemeddraversion>
+				<patientepisodename>10066874</patientepisodename>
+				<patientmedicalcontinue>1</patientmedicalcontinue>
+			</medicalhistoryepisode>
+			<patientpastdrugtherapy>
+				<patientdrugname>10 vegetables</patientdrugname>
+				<patientdrugstartdateformat>102</patientdrugstartdateformat>
+				<patientdrugstartdate>20220401</patientdrugstartdate>
+				<patientdrugenddateformat>102</patientdrugenddateformat>
+				<patientdrugenddate>20220420</patientdrugenddate>
+				<patientindicationmeddraversion>24.1</patientindicationmeddraversion>
+				<patientdrugindication>10037844</patientdrugindication>
+				<patientdrgreactionmeddraversion>24.1</patientdrgreactionmeddraversion>
+				<patientdrugreaction>10037844</patientdrugreaction>
+			</patientpastdrugtherapy>
+			<patientdeath>
+				<patientdeathdateformat>102</patientdeathdateformat>
+				<patientdeathdate>20220413</patientdeathdate>
+				<patientautopsyyesno>1</patientautopsyyesno>
+				<patientdeathcause>
+					<patientdeathreportmeddraversion>24.1</patientdeathreportmeddraversion>
+					<patientdeathreport>10016558</patientdeathreport>
+				</patientdeathcause>
+				<patientautopsy>
+					<patientdetermautopsmeddraversion>24.1</patientdetermautopsmeddraversion>
+					<patientdetermineautopsy>10016558</patientdetermineautopsy>
+				</patientautopsy>
+			</patientdeath>
+			<parent>
+				<parentidentification>parent</parentidentification>
+				<parentweight>120</parentweight>
+				<parentheight>170</parentheight>
+				<parentmedicalrelevanttext>10016558</parentmedicalrelevanttext>
+				<parentmedicalhistoryepisode>
+				<parentmdepisodemeddraversion>24.1</parentmdepisodemeddraversion>
+					<parentmedicalepisodename>episode name</parentmedicalepisodename>
+					<parentmedicalcomment>10016558</parentmedicalcomment>
+				</parentmedicalhistoryepisode>
+				<parentpastdrugtherapy>
+					<parentdrugname>drug name</parentdrugname>
+				</parentpastdrugtherapy>
+			</parent>
+			<reaction>
+				<primarysourcereaction>Hypomagnesemia</primarysourcereaction>
+				<reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+				<reactionmeddrallt>10021028</reactionmeddrallt>
+				<reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+				<reactionmeddrapt>Hypomagnesaemia</reactionmeddrapt>
+				<termhighlighted>3</termhighlighted>
+				<reactionoutcome>6</reactionoutcome>
+			</reaction>
+			<reaction>
+				<primarysourcereaction>Seizure</primarysourcereaction>
+				<reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+				<reactionmeddrallt>10039906</reactionmeddrallt>
+				<reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+				<reactionmeddrapt>Seizure</reactionmeddrapt>
+				<reactionoutcome>1</reactionoutcome>
+			</reaction>
+			<reaction>
+				<primarysourcereaction>hypocalcemia</primarysourcereaction>
+				<reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+				<reactionmeddrallt>10020949</reactionmeddrallt>
+				<reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+				<reactionmeddrapt>Hypocalcaemia</reactionmeddrapt>
+				<reactionoutcome>6</reactionoutcome>
+			</reaction>
+			<reaction>
+				<primarysourcereaction>hypokalemia</primarysourcereaction>
+				<reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+				<reactionmeddrallt>10021018</reactionmeddrallt>
+				<reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+				<reactionmeddrapt>Hypokalaemia</reactionmeddrapt>
+				<reactionoutcome>6</reactionoutcome>
+			</reaction>
+			<test>
+				<testname>Alanine aminotransferase</testname>
+				<testresult>31</testresult>
+				<testunit>[iU]/L</testunit>
+				<lowtestrange>6</lowtestrange>
+				<hightestrange>47</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Anion gap</testname>
+				<testresult>19</testresult>
+				<testunit>mmol/L</testunit>
+				<lowtestrange>3</lowtestrange>
+				<hightestrange>11</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Aspartate aminotransferase</testname>
+				<testresult>28</testresult>
+				<testunit>[iU]/L</testunit>
+				<lowtestrange>10</lowtestrange>
+				<hightestrange>33</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Alk phos</testname>
+				<testresult>71</testresult>
+				<testunit>[iU]/L</testunit>
+				<lowtestrange>36</lowtestrange>
+				<hightestrange>112</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Bicarbonate</testname>
+				<testresult>19</testresult>
+				<testunit>mmol/L</testunit>
+				<lowtestrange>23</lowtestrange>
+				<hightestrange>32</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Bilirubin total</testname>
+				<testresult>0.2</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>0.2</lowtestrange>
+				<hightestrange>1.4</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Calcium</testname>
+				<testresult>6.1</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>8.2</lowtestrange>
+				<hightestrange>10.1</hightestrange>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Calcium</testname>
+				<testresult>6.82</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>8.2</lowtestrange>
+				<hightestrange>10.1</hightestrange>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Chloride</testname>
+				<testresult>106</testresult>
+				<testunit>mmol/L</testunit>
+				<lowtestrange>93</lowtestrange>
+				<hightestrange>105</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Creatinine</testname>
+				<testresult>0.9</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>0.3</lowtestrange>
+				<hightestrange>1.1</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Blood culture</testname>
+				<testresult>sepsis screen was unremarkable</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Lactic acid</testname>
+				<testresult>5.9</testresult>
+				<testunit>mmol/L</testunit>
+				<lowtestrange>0.5</lowtestrange>
+				<hightestrange>1.4</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Serum magnesium</testname>
+				<testresult>0.7</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>1.6</lowtestrange>
+				<hightestrange>2.2</hightestrange>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Serum magnesium</testname>
+				<testresult>1.0</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>1.6</lowtestrange>
+				<hightestrange>2.2</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Serum magnesium</testname>
+				<testresult>1.3</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>1.6</lowtestrange>
+				<hightestrange>2.2</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Serum magnesium</testname>
+				<testresult>1.4</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>1.6</lowtestrange>
+				<hightestrange>2.2</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Phosphorus</testname>
+				<testresult>2.6</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>2.2</lowtestrange>
+				<hightestrange>5.5</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Potassium</testname>
+				<testresult>3.5</testresult>
+				<testunit>mmol/L</testunit>
+				<lowtestrange>3.4</lowtestrange>
+				<hightestrange>4.8</hightestrange>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Sodium</testname>
+				<testresult>138</testresult>
+				<testunit>mmol/L</testunit>
+				<lowtestrange>135</lowtestrange>
+				<hightestrange>149</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Blood test</testname>
+				<testresult>significant for pancytopenia</testresult>
+				<testunit>mg/dL</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>BUN</testname>
+				<testresult>9</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>7</lowtestrange>
+				<hightestrange>21</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Body temperature</testname>
+				<testresult>afebrile</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Chest X-ray</testname>
+				<testresult>sepsis screen was unremarkable</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Computerised tomogram head</testname>
+				<testresult>unremarkable</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Electroencephalogram</testname>
+				<testresult>mild-to- moderate diffuse cerebral dysfunction</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Electroencephalogram</testname>
+				<testresult>unknown results</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>General physical condition</testname>
+				<testresult>within normal limits</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Investigation NOS</testname>
+				<testresult>drowsy but oriented to time, place, and person.</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Investigation NOS</testname>
+				<testresult>patient had been confused right after the seizure</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Investigation NOS</testname>
+				<testresult>did not have any sensory or motor neurodeficits</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Investigation</testname>
+				<testresult>mild-to- moderate diffuse cerebral dysfunction th</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Investigation</testname>
+				<testresult>significant for hypocalcemia and borderline hypoka</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Magnetic resonance imaging head</testname>
+				<testresult>unremarkable</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Mini mental status examination</testname>
+				<testresult>began to improve significantly</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Neurological examination</testname>
+				<testresult>unremarkable with no focal sensory or motor</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Neurological examination</testname>
+				<testresult>did not change</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Neurological examination</testname>
+				<testresult>did not reveal any neck rigidity or positive</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Physical examination</testname>
+				<testresult>generalized weakness with 3/5 strength in all four</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Urinalysis</testname>
+				<testresult>his sepsis screen was unremarkable</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Urine electrolytes</testname>
+				<testresult>Urinary electrolytes revealed high</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Urine magnesium</testname>
+				<testresult>24.93</testresult>
+				<testunit>%</testunit>
+				<hightestrange>3</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<drug>
+				<drugcharacterization>1</drugcharacterization>
+				<obtaindrugcountry>US</obtaindrugcountry>
+				<drugbatchnumb>a1</drugbatchnumb>
+				<drugauthorizationcountry>US</drugauthorizationcountry>
+				<drugauthorizationholder>Pfizer, Inc.</drugauthorizationholder>
+				<drugcumulativedosagenumb>12</drugcumulativedosagenumb>
+				<drugcumulativedosageunit>001</drugcumulativedosageunit>
+				<drugdosagetext>UNK</drugdosagetext>
+				<drugadministrationroute>048</drugadministrationroute>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10066874</drugindication>
+				<actiondrug>1</actiondrug>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>Health Care Professional</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>Not Related</drugresult>
+				</drugreactionrelatedness>
+			</drug>
+			<drug>
+				<drugcharacterization>1</drugcharacterization>
+				<obtaindrugcountry>US</obtaindrugcountry>
+				<drugauthorizationcountry>US</drugauthorizationcountry>
+				<drugauthorizationholder>Pfizer, Inc.</drugauthorizationholder>
+				<drugcumulativedosagenumb>321</drugcumulativedosagenumb>
+				<drugcumulativedosageunit>001</drugcumulativedosageunit>
+				<drugdosagetext>UNK</drugdosagetext>
+				<drugadministrationroute>065</drugadministrationroute>
+				<drugparadministration>001</drugparadministration>
+				<reactiongestationperiod>123</reactiongestationperiod>
+				<reactiongestationperiodunit>804</reactiongestationperiodunit>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10061758</drugindication>
+				<drugstartdateformat>102</drugstartdateformat>
+				<drugstartdate>20211008</drugstartdate>
+				<drugstartperiod>1</drugstartperiod>
+				<drugstartperiodunit>804</drugstartperiodunit>
+				<druglastperiod>234</druglastperiod>
+				<druglastperiodunit>802</druglastperiodunit>
+				<drugenddateformat>102</drugenddateformat>
+				<drugenddate>20210920</drugenddate>
+				<actiondrug>5</actiondrug>
+				<drugrecurreadministration>1</drugrecurreadministration>
+				<drugrecurrence>
+					<drugrecuractionmeddraversion>24.1</drugrecuractionmeddraversion>
+					<drugrecuraction>10052268</drugrecuraction>
+				</drugrecurrence>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+			</drug>
+			<drug>
+				<drugcharacterization>1</drugcharacterization>
+				<obtaindrugcountry>US</obtaindrugcountry>
+				<drugauthorizationcountry>US</drugauthorizationcountry>
+				<drugauthorizationholder>Pfizer, Inc.</drugauthorizationholder>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10041849</drugindication>
+				<drugtreatmentduration>547</drugtreatmentduration>
+				<drugtreatmentdurationunit>804</drugtreatmentdurationunit>
+				<actiondrug>5</actiondrug>
+				<drugadditional>Medication error , Off label use,  </drugadditional>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+			</drug>
+			<drug>
+				<drugcharacterization>1</drugcharacterization>
+				<obtaindrugcountry>US</obtaindrugcountry>
+				<drugauthorizationcountry>US</drugauthorizationcountry>
+				<drugauthorizationholder>Pfizer, Inc.</drugauthorizationholder>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10041865</drugindication>
+				<actiondrug>5</actiondrug>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+			</drug>
+			<drug>
+				<drugcharacterization>2</drugcharacterization>
+				<drugauthorizationnumb>21-366</drugauthorizationnumb>
+				<drugdosagetext>UNK</drugdosagetext>
+				<drugadministrationroute>065</drugadministrationroute>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10061758</drugindication>
+			</drug>
+			<drug>
+				<drugcharacterization>2</drugcharacterization>
+				<drugstructuredosagenumb>8</drugstructuredosagenumb>
+				<drugstructuredosageunit>003</drugstructuredosageunit>
+				<drugseparatedosagenumb>1</drugseparatedosagenumb>
+				<drugintervaldosageunitnumb>1</drugintervaldosageunitnumb>
+				<drugintervaldosagedefinition>804</drugintervaldosagedefinition>
+				<drugdosageform>Tablet</drugdosageform>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10041865</drugindication>
+			</drug>
+			<drug>
+				<drugcharacterization>2</drugcharacterization>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10041849</drugindication>
+			</drug>
+			<drug>
+				<drugcharacterization>2</drugcharacterization>
+				<drugdosagetext>UNK</drugdosagetext>
+				<drugadministrationroute>065</drugadministrationroute>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10061758</drugindication>
+			</drug>
+			<drug>
+				<drugcharacterization>2</drugcharacterization>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10041849</drugindication>
+			</drug>
+			<drug>
+				<drugcharacterization>2</drugcharacterization>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10041865</drugindication>
+			</drug>
+			<summary>
+				<reportercomment>The reporter's causality assessment was provided as related for the event with pantoprazole and carboplatin therapy.</reportercomment>
+				<senderdiagnosis>Based on the information currently available</senderdiagnosis>
+			</summary>
+		</patient>
+	</safetyreport>
+</ichicsr>

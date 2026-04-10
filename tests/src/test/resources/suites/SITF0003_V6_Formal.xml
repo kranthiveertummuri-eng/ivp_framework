@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Formal V6 Cycle 2" parallel="methods" thread-count="6">
+    <test name="Formal V6 Cases Cycle 2">
+        <classes>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyLocalCasePrintFRCountryTest"/>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyCasePrintPIIReadOnlyUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_88474.VerifyBlindedLabelSponsorUserTest"/>
+            <class name="web.caseprocessing.bulkprint.ELEM_100055.VerifyCPBulkPrintReportGenerationPCCheckTrueAndFalseTest"/>
+            <class name="web.caseprocessing.bulkprint.ELEM_100055.verifyCPBulkPrintSuccessSummaryAndIntakeTest"/>
+            <class name="web.caseprocessing.bulkprint.ELEM_100055.VerifyCPBulkPrintReportGenerationPCCheckTrueAndFalseTest"/>
+            <class name="web.caseprocessing.bulkprint.ELEM_100055.verifyCPBulkPrintSuccessSummaryAndIntakeTest"/>
+            <class name="web.caseprocessing.bulkprint.ELEM_100055.verifyCPBulkPrintBthForDifferentSelectedListViewTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2PlusCaseCreationAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxR3EMAAndVerifyNACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.intakeitems.bulkprint.ELEM_99284.ELEM_100465.verifyBulkPrintPCCheckBoxFalse"/>
+            <class name="web.caseintake.intakeitems.bulkprint.ELEM_98443.ELEM_99608.verifyBulkPrintBthForDifferentSelectedListViewTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupPviCaseCreationAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2EMACaseCreationAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseprocessing.bulkprint.ELEM_100055.verifyCPBulkPrintMultipleSelectionPopUpTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2FDACaseCreationAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.intakeitems.bulkprint.ELEM_99284.ELEM_99652.verifyBulkPrintSuccessSummaryAndIntakeTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_92114.IntakeCompletedReplaceCreateNewDocumentInvalidTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_92114.IntakeReplaceCreateNewDocumentInvalidTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_92124.VerifyPartiallyDisabledProtectTogglesTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxR2EMAAndVerifyNACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2PlusDuplicateInboxAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.intakeitems.bulkprint.ELEM_98443.ELEM_99634.verifyCaseIntakeBulkPrintMultipleSelectionPopUpNew"/>
+            <class name="web.caseintake.inboxitems.ELEM_92124.VerifyDisabledProtectTogglesTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_92124.VerifyPartiallyProtectTogglesTest"/>
+            <class name="web.caseintake.intakeitems.bulkprint.ELEM_99284.ELEM_99652.verifyBulkPrintSuccessSummaryAndIntakeTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_92124.VerifyUnprotectAllToggleTest"/>
+        </classes>
+    </test>
+</suite>

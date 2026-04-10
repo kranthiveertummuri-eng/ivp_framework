@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Regression V6" parallel="methods" thread-count="6">
+    <test name="V6 Failed Intake Cases">
+        <classes>
+            <class name="web.caseintake.intakeitems.ELEM_60884.VerifyCOIRuleAfterIntakeCreationTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_60884.VerifyCountryOfIncidenceFromNewCaseTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64185.VerifyAutoPopulatingMRDTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_65126.VerifyEventHospitalNameAsBlankDVCTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_65126.VerifyEventHospitalizationWithPopulatedStartDateDVCTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_65288.VerifyIntakeMultiLangCommentTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_75457.VerifyInvalidInboxUsingOtherOptionTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_75457.VerifyInvalidAffiliateInboxUsingOtherOptionTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_75305.VerifyDocumentTypeOfAS2ChannelTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_75305.VerifyDocumentTypeDocumentWithoutBodyTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_77173.VerifyIntakeSDColumnsTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_81338.VerifyUserNotAccessToIntakeFromE2BTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_81338.VerifyUserNotAccessToProductsIntakeFromE2BTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_81338.VerifyUserNotAccessToSpontaneousIntakeFromE2BTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_81012.VerifyTheSystemIsAbleToExtractDataFromSourceDocumentGermanTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_84355.VerifyInboxDateAttachedTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_87650.VerifyIntakeDateAttachedReplaceTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_87650.VerifyInboxDateAttachedReplaceTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_87650.VerifyInboxDateAttachedCreateNewTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_87650.VerifyIntakeDateAttachedCreateNewTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_87650.VerifyInboxDateAttachedRedactedTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_89305.VerifyInboxEmailSDColumnsTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_89305.VerifyInboxAffiliateEmailSDColumnsTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_90279.VerifyTaskPriorityTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_90279.VerifyTaskNotOwnerTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_88832.VerifyBellNotificationForNewCaseTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_88832.VerifyBellNotificationForErrorCaseTest"/>
+        </classes>
+    </test>
+</suite>

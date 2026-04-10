@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="E2B_ACK_MDN" parallel="classes" thread-count="4">
+
+    <test name="E2B ACK MDN">
+        <packages>
+            <package name="web.caseintake.inboxitems.ELEM_115912.*"/>
+        </packages>
+        <classes>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupPviCaseCreationAndVerifyACKAndMDNErrorStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2EMACaseCreationAndVerifyACKAndMDNErrorStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2FDACaseCreationAndVerifyACKAndMDNReceivedStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2PlusCaseCreationAndVerifyACKAndMDNReceivedStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2PlusDuplicateInboxAndVerifyACKAndMDNReceivedStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR3EMAACaseCreationAndVerifyACKAndMDNReceivedStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxPVIAndVerifyNACKAndMDNErrorStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxR2EMAAndVerifyNACKAndMDNErrorStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxR2FDAAndVerifyNACKAndMDNErrorStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxR3EMAAndVerifyNACKAndMDNErrorStatusTest"></class>
+            <class name="web.caseintake.intakeitems.ELEM_68003.GenerateMultipleICSRTest"></class>
+
+        </classes>
+    </test>
+</suite>

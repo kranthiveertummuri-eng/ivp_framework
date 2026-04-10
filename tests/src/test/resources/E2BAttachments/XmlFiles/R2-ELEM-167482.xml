@@ -1,0 +1,304 @@
+<ichicsr lang="en">
+	<ichicsrmessageheader>
+		<messagetype>ichicsr</messagetype>
+		<messageformatversion>2.1</messageformatversion>
+		<messageformatrelease>2.0</messageformatrelease>
+		<messagenumb>L-20220267-01012</messagenumb>
+		<messagesenderidentifier>PTY-012</messagesenderidentifier>
+		<messagereceiveridentifier>PTY-000</messagereceiveridentifier>
+		<messagedateformat>204</messagedateformat>
+		<messagedate>20210906180706</messagedate>
+	</ichicsrmessageheader>
+	<safetyreport>
+		<safetyreportversion>1</safetyreportversion>
+		<safetyreportid>AU-BRISTOL-MYERS SQUIBB COMPANY-BMS-2018-000567</safetyreportid>		
+		<primarysourcecountry>US</primarysourcecountry>
+		<occurcountry>US</occurcountry>
+		<transmissiondateformat>102</transmissiondateformat>
+		<transmissiondate>20180925</transmissiondate>
+		<reporttype>1</reporttype>
+		<serious>1</serious>
+		<seriousnessdeath>2</seriousnessdeath>
+		<seriousnesslifethreatening>2</seriousnesslifethreatening>
+		<seriousnesshospitalization>1</seriousnesshospitalization>
+		<seriousnessdisabling>2</seriousnessdisabling>
+		<seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+		<seriousnessother>1</seriousnessother>
+		<receivedateformat>102</receivedateformat>
+		<receivedate>20180530</receivedate>
+		<receiptdateformat>102</receiptdateformat>
+		<receiptdate>20180530</receiptdate>
+		<additionaldocument>2</additionaldocument>
+		<documentlist>Literature full article</documentlist>
+		<fulfillexpeditecriteria>1</fulfillexpeditecriteria>
+		<authoritynumb>ABCD-12</authoritynumb>
+		<companynumb>AU-BRISTOL-MYERS SQUIBB COMPANY-BMS-2018-000567</companynumb>
+		<duplicate>1</duplicate>
+		<casenullification>2</casenullification>
+		<nullificationreason>Nullification reason is blank</nullificationreason>
+		<medicallyconfirm>2</medicallyconfirm>
+		
+
+<reportduplicate>
+
+<duplicatesource>PHARMA LABORATORIES, INC</duplicatesource>
+
+<duplicatenumb>US-PHARMA LABORATORIES, INC-2017FSG0032</duplicatenumb>
+
+</reportduplicate>
+
+
+<linkedreport>
+
+<linkreportnumb>ID7</linkreportnumb>
+
+</linkedreport>
+		<primarysource>
+			<reportertitle>Dr.</reportertitle>
+			<reportergivename>Joe</reportergivename>
+			<reportermiddlename>G G G G G G G G</reportermiddlename>
+			<reporterfamilyname>Smith</reporterfamilyname>
+			<reporterorganization>Cigna Medical</reporterorganization>
+			<reporterdepartment>Global Patient Safety</reporterdepartment>
+			<reporterstreet>23, Vladis Strasse</reporterstreet>
+			<reportercity>Irvine</reportercity>
+			<reporterstate>Boston</reporterstate>
+			<reporterpostcode>92618</reporterpostcode>
+			<reportercountry>US</reportercountry>
+			<qualification>1</qualification>
+			<literaturereference>Martins V, Nascimento R.. A suspicion of nocturnal hypotension that has been shown to be hypertension. Portuguese Journal of Hypertension and Cardiovascular risk. 2019;69:33 </literaturereference>
+			</primarysource>
+		<sender>
+			<sendertype>1</sendertype>
+			<senderorganization>PTY-012</senderorganization>
+			<sendertitle>BMS-WWSS</sendertitle>
+			<sendergivename>Eileen</sendergivename>
+			<senderfamilyname>Leonard</senderfamilyname>
+			<senderstreetaddress>GPV HW19-1.01 P.O. Box 5400</senderstreetaddress>
+			<sendercity>Princeton</sendercity>
+			<senderstate>NJ</senderstate>
+			<senderpostcode>08543-5400</senderpostcode>
+			<sendercountrycode>US</sendercountrycode>
+			<sendertel>6098183513</sendertel>
+			<senderfax>6098183804</senderfax>
+			<senderemailaddress>aepbusinessprocess@bms.com</senderemailaddress>
+		</sender>
+		<receiver>
+			<receivertype>2</receivertype>
+			<receiverorganization>PTY-000</receiverorganization>
+			<receivertitle>Center for</receivertitle>
+			<receiverstreetaddress>No. 128 Jian Guo Rd.</receiverstreetaddress>
+			<receivercity>Beijing</receivercity>
+			<receiverpostcode>100053</receiverpostcode>
+			<receivercountrycode>CN</receivercountrycode>
+			<receivertel>0106831334</receivertel>
+			<receivertelcountrycode>86</receivertelcountrycode>
+			<receiverfax>0101234567</receiverfax>
+			<receiverfaxcountrycode>86</receiverfaxcountrycode>
+			<receiveremailaddress>InfosarioSafetyTest@quintiles.com</receiveremailaddress>
+		</receiver>
+		<patient>
+			<patientinitial>AB</patientinitial>
+			<patientgpmedicalrecordnumb>34</patientgpmedicalrecordnumb>
+			<patientspecialistrecordnumb>60</patientspecialistrecordnumb>
+			<patienthospitalrecordnumb>123-09HRN</patienthospitalrecordnumb>
+			<patientinvestigationnumb>5</patientinvestigationnumb>
+			<patientbirthdateformat>102</patientbirthdateformat>
+			<patientbirthdate>19800101</patientbirthdate>
+			<patientonsetage>69</patientonsetage>
+			<patientonsetageunit>801</patientonsetageunit>
+			<patientagegroup>6</patientagegroup>
+			<patientweight>100</patientweight>
+            <patientheight>300</patientheight>
+			<patientsex>2</patientsex>
+			<patientmedicalhistorytext>patient medical history text</patientmedicalhistorytext>
+			<resultstestsprocedures>resultstestsprocedures</resultstestsprocedures>
+			<medicalhistoryepisode>
+				<patientepisodenamemeddraversion>22.0</patientepisodenamemeddraversion>
+				<patientepisodename>10019250</patientepisodename>
+				<patientmedicalstartdateformat>102</patientmedicalstartdateformat>
+				<patientmedicalstartdate>20180501</patientmedicalstartdate>
+				<patientmedicalenddateformat>102</patientmedicalenddateformat>
+                <patientmedicalenddate>20190202</patientmedicalenddate>
+				<patientmedicalcomment>This is Relevant History Notes</patientmedicalcomment>
+			</medicalhistoryepisode>
+			<medicalhistoryepisode>
+				<patientepisodenamemeddraversion>22.0</patientepisodenamemeddraversion>
+				<patientepisodename>10020603</patientepisodename>
+				<patientmedicalstartdateformat>102</patientmedicalstartdateformat>
+				<patientmedicalstartdate>20180615</patientmedicalstartdate>
+				<patientmedicalcontinue>2</patientmedicalcontinue>
+			</medicalhistoryepisode>
+			<!-- Patient Drug Hist -->
+			<patientpastdrugtherapy>
+
+<patientdrugname>Amoxapine</patientdrugname>
+
+<patientdrugstartdateformat>102</patientdrugstartdateformat>
+
+<patientdrugstartdate>20161220</patientdrugstartdate>
+
+
+<patientdrugenddateformat>102</patientdrugenddateformat>
+
+<patientdrugenddate>20171220</patientdrugenddate>
+
+<patientindicationmeddraversion>22.0</patientindicationmeddraversion>
+
+<patientdrugindication>10038280</patientdrugindication>
+
+<patientdrgreactionmeddraversion>22.0</patientdrgreactionmeddraversion>
+
+<patientdrugreaction>10035229</patientdrugreaction>
+
+</patientpastdrugtherapy>
+			<patientdeath>
+				<patientdeathdateformat>102</patientdeathdateformat>
+				<patientdeathdate>20190903</patientdeathdate>
+				<patientautopsyyesno>1</patientautopsyyesno>
+				<patientdeathcause>
+					<patientdeathreportmeddraversion>22.0</patientdeathreportmeddraversion>
+					<patientdeathreport>10028596</patientdeathreport>
+				</patientdeathcause>
+				<patientautopsy>
+					<patientdetermautopsmeddraversion>22.0</patientdetermautopsmeddraversion>
+					<patientdetermineautopsy>10028596</patientdetermineautopsy>
+				</patientautopsy>
+			</patientdeath>
+			<parent>
+
+<parentidentification>DLM DLM DL</parentidentification>
+
+<parentbirthdateformat>102</parentbirthdateformat>
+
+<parentbirthdate>20180903</parentbirthdate>
+
+<parentage>99</parentage>
+
+<parentageunit>801</parentageunit>
+
+<parentlastmenstrualdateformat>102</parentlastmenstrualdateformat>
+
+<parentlastmenstrualdate>20090101</parentlastmenstrualdate>
+
+
+<parentweight>75</parentweight>
+
+<parentheight>180</parentheight>
+
+<parentsex>1</parentsex>
+
+<parentmedicalrelevanttext>Parent Medical History section.</parentmedicalrelevanttext>
+
+
+<parentmedicalhistoryepisode>
+
+<parentmdepisodemeddraversion>22.0</parentmdepisodemeddraversion>
+
+<parentmedicalepisodename>10000003</parentmedicalepisodename>
+
+<parentmedicalstartdateformat>102</parentmedicalstartdateformat>
+
+<parentmedicalstartdate>20160912</parentmedicalstartdate>
+
+
+<parentmedicalcontinue>1</parentmedicalcontinue>
+
+
+<parentmedicalenddateformat>102</parentmedicalenddateformat>
+
+<parentmedicalenddate>20160912</parentmedicalenddate>
+
+
+<parentmedicalcomment>This is Parent Other Relevant History</parentmedicalcomment>
+
+
+</parentmedicalhistoryepisode>
+
+<!-- Parent Drug hist -->
+<parentpastdrugtherapy>
+
+<parentdrugname>Amoxapine</parentdrugname>
+
+
+<parentdrugstartdateformat>102</parentdrugstartdateformat>
+
+<parentdrugstartdate>20151030</parentdrugstartdate>
+
+<parentdrgindicationmeddraversion>22.0</parentdrgindicationmeddraversion>
+
+<parentdrugindication>10038280</parentdrugindication>
+
+<parentdrgreactionmeddraversion>22.0</parentdrgreactionmeddraversion>
+
+<parentdrugreaction>10035229</parentdrugreaction>
+
+</parentpastdrugtherapy>
+
+
+<parentpastdrugtherapy>
+
+<parentdrugname>Daunomycin</parentdrugname>
+
+<parentdrugstartdateformat>102</parentdrugstartdateformat>
+
+<parentdrugstartdate>20161109</parentdrugstartdate>
+
+<parentdrugenddateformat>102</parentdrugenddateformat>
+
+<parentdrugenddate>20161110</parentdrugenddate>
+
+<parentdrgindicationmeddraversion>22.0</parentdrgindicationmeddraversion>
+
+<parentdrugindication>10038280</parentdrugindication>
+
+<parentdrgreactionmeddraversion>22.0</parentdrgreactionmeddraversion>
+
+<parentdrugreaction>10035229</parentdrugreaction>
+
+</parentpastdrugtherapy>
+
+</parent>
+		<reaction>
+        <primarysourcereaction>OVERDOSE</primarysourcereaction>
+        <reactionmeddraversionllt>22.0</reactionmeddraversionllt>
+        <reactionmeddrallt>10033295</reactionmeddrallt>
+        <reactionmeddraversionpt>22.0</reactionmeddraversionpt>
+        <reactionmeddrapt>10033295</reactionmeddrapt>
+        <termhighlighted>1</termhighlighted>
+        <reactionoutcome>1</reactionoutcome>
+</reaction>
+<drug>
+        <drugcharacterization>2</drugcharacterization>
+        <medicinalproduct>Ciprobay</medicinalproduct>
+        <drugstructuredosagenumb>1</drugstructuredosagenumb>
+        <drugstructuredosageunit>032</drugstructuredosageunit>
+        <drugseparatedosagenumb>3</drugseparatedosagenumb>
+        <drugintervaldosageunitnumb>1</drugintervaldosageunitnumb>
+        <drugintervaldosagedefinition>804</drugintervaldosagedefinition>
+        <drugdosagetext>3 Dosage forms</drugdosagetext>
+        <drugindicationmeddraversion>22.0</drugindicationmeddraversion>
+        <drugindication>10010774</drugindication>
+        <actiondrug>5</actiondrug>
+        <activesubstance>
+          <activesubstancename>macrogol 3350</activesubstancename>
+		</activesubstance>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>22.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10028162</drugreactionasses>
+          <drugassessmentsource>Reporter</drugassessmentsource>
+          <drugassessmentmethod>Bardi</drugassessmentmethod>
+          <drugresult>1</drugresult>
+        </drugreactionrelatedness>
+</drug>
+			<summary>
+				<narrativeincludeclinical>daclatasvir dihydrochloridedaclatasvir dihydrochloride</narrativeincludeclinical>
+<reportercomment>This is a case comment section. This is a case comment section. This is a case comment section. This is a case comment section. </reportercomment>
+<senderdiagnosismeddraversion>22.0</senderdiagnosismeddraversion>
+
+<senderdiagnosis>10016558</senderdiagnosis>
+				<sendercomment>BMS</sendercomment>
+			</summary>
+		</patient>
+	</safetyreport>
+</ichicsr>

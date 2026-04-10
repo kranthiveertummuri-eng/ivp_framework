@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Intake_Part2" parallel="classes" thread-count="4">
+    <test name="Intake Part 2">
+        <packages>
+            <package name="web.caseintake.intakeitems.ELEM_65126.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_65288.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_68633.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_75305.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_77173.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_77227.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_77405.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_81338.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_84355.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_87650.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_88832.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_90279.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_93903.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_94339.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_94361.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_97375.ELEM_99174.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_111258.*"/>
+            <package name="web.caseintake.intakeitems.validationrules.*"/>
+            <package name="web.caseintake.intakeitems.print.ELEM_97145.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_101673.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_106797.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_100089.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_118590.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_113581.*"/>
+        </packages>
+        <classes>
+            <class name="web.caseintake.intakeitems.ReferenceSectionTest"/>
+            <class name="web.caseintake.intakeitems.UploadUniqueFileToIntakeInProgressTest"/>
+            <class name="web.caseintake.intakeitems.VerifyAllAndArchivedListViewTest"/>
+            <class name="web.caseintake.smoke.emailintake.CreateNewCaseFromEmailCIOMSInboxTest"/>
+            <class name="web.caseintake.smoke.emailintake.CreateNewCaseFromEmailTakedaInboxTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_59054.VerifyIntakeVisibilityForProductSectionTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_142724.VerifyRemovalOfNoneOptionForInvalidJustificationDropdownTest"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,23 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="CustomExecution" parallel="classes" thread-count="3">
+    <test name="PickedTests" >
+        <method-selectors>
+            <method-selector>
+                <script language="beanshell">
+                    <![CDATA[
+                        String includedGroupsString = System.getProperty("include", "");
+                        String excludedGroupsString = System.getProperty("exclude", "");
+
+                        List includedGroupsList = Arrays.asList(includedGroupsString.split(", *"));
+                        List excludedGroupsList = Arrays.asList(excludedGroupsString.split(", *"));
+
+                        return groups.keySet().containsAll(includedGroupsList) && Collections.disjoint(groups.keySet(), excludedGroupsList);
+                    ]]>
+                </script>
+            </method-selector>
+        </method-selectors>
+        <packages>
+            <package name="web.*"/>
+        </packages>
+    </test>
+</suite>

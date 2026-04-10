@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="TestSuiteKanika" parallel="classes" thread-count="4">
+
+
+    <test name="New Automation Scripts">
+        <groups>
+            <run>
+<!--                <include name="ELEM-146313"/>-->
+<!--                <include name="ELEM-146525"/>-->
+<!--                <include name="ELEM-145155"/>-->
+<!--                <include name="ELEM-146273"/>-->
+<!--                <include name="ELEM-146278"/>-->
+<!--                <include name="ELEM-146283"/>-->
+<!--                <include name="ELEM-146526"/>-->
+<!--                <include name="ELEM-144629"/>-->
+<!--                <include name="ELEM-144628"/>-->
+<!--                <include name="ELEM-146526"/>-->
+<!--                <include name="ELEM-144581"/>-->
+<!--                <include name="ELEM-144589"/>-->
+<!--                <include name="ELEM-124293"/>-->
+<!--                <include name="ELEM-145862"/>-->
+<!--                <include name="ELEM-145934"/>-->
+<!--                <include name="ELEM-147863"/>-->
+<!--                <include name="ELEM-122339"/>-->
+<!--                <include name="ELEM-122323"/>-->
+<!--                <include name="ELEM-145474"/>-->
+<!--                <include name="ELEM-145458"/>-->
+<!--                <include name="ELEM-145455"/>-->
+<!--                <include name="ELEM-139480"/>-->
+<!--                <include name="ELEM-154354"/>-->
+<!--                <include name="ELEM-154389"/>-->
+<!--                <include name="ELEM-154398"/>-->
+<!--                <include name="ELEM-159223"/>-->
+<!--                <include name="ELEM-158701"/>-->
+<!--                <include name="ELEM-158702"/>-->
+<!--                <include name="ELEM-154719"/>-->
+<!--                <include name="ELEM-154721"/>-->
+<!--                <include name="ELEM-150193"/>-->
+<!--                <include name="ELEM-152251"/>-->
+<!--                <include name="ELEM-150193"/>-->
+<!--                <include name="ELEM-152251"/>-->
+<!--                <include name="ELEM-158703"/>-->
+<!--                <include name="ELEM-159220"/>-->
+<!--                <include name="ELEM-156302"/>-->
+<!--                <include name="ELEM-157861"/>-->
+<!--                <include name="ELEM-158110"/>-->
+<!--                <include name="ELEM-158151"/>-->
+<!--                <include name="ELEM-166907"/>-->
+<!--                <include name="ELEM-166910"/>-->
+<!--                <include name="ELEM-166912"/>-->
+<!--                <include name="ELEM-166916"/>-->
+<!--                <include name="ELEM-166917"/>-->
+<!--                <include name="ELEM-166919"/>-->
+<!--                <include name="ELEM-167453"/>-->
+<!--                <include name="ELEM-167459"/>-->
+<!--                <include name="ELEM-168090"/>-->
+<!--                <include name="ELEM-167423"/>-->
+<!--                <include name="ELEM-166921"/>-->
+<!--                <include name="ELEM-171683"/>-->
+<!--                <include name="ELEM-171719"/>-->
+<!--                <include name="ELEM-166741"/>-->
+<!--                <include name="ELEM-166759"/>-->
+<!--                <include name="ELEM-166783"/>-->
+<!--                <include name="ELEM-154093"/>-->
+<!--                <include name="ELEM-154370"/>-->
+<!--                <include name="ELEM-174006"/>-->
+<!--                <include name="ELEM-174007"/>-->
+                    <include name="ELEM-175495"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.*"/>
+        </packages>
+    </test>
+</suite>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Regression V6" parallel="methods" thread-count="6">
+    <test name="Sup_V6_SITF0001">
+        <classes>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_AcceptAllGroupsR3EMAAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_R3EMADuplicateInboxAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_97375.ELEM_99174.verifyUpdateIntakeStatusToSuccessViaEssExpApiTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_97375.ELEM_99174.verifyUpdateIntakeStatusToFailureViaEssExpApiTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_AcceptGroupR2FDAAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_AS2R2PlusInvalidInboxAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_94361.VerifyPendingAsInitialStatusIconTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_Mode_AcceptGroupR2FDACaseCreationAndVerifyACKAndMDNReceivedStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_Mode_AcceptGroupR2EMACaseCreationAndVerifyACKAndMDNErrorStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_Mode_AcceptGroupPviCaseCreationAndVerifyACKAndMDNErrorStatusTest"></class>
+
+            <class name="web.caseintake.intakeitems.ELEM_88832.VerifyBellNotificationForErrorCaseTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_90279.VerifyTaskNotOwnerTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_90279.VerifyTaskPriorityTest"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="DLFixes" parallel="classes" thread-count="2">
+    <parameter name="retry_count" value="2"/>
+    <test name="Random Tests">
+        <classes>
+            <class name="web.caseintake.intakeitems.ELEM_94339.VerifyIntakeBehavesSimilarToMarkAsInitialTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_94339.VerifyPendingAsInitialForE2BIntakeTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_94339.VerifyPendingAsInitialForEmailIntakeTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_94339.VerifyPendingAsInitialForManualIntakeTest"/>
+        </classes>
+    </test>
+</suite>

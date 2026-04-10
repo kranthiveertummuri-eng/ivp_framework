@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Regression V6.1" parallel="classes" thread-count="3">
+    <test name="Intake">
+        <classes>
+            <class name="web.caseintake.intakeitems.archive.ArchiveIntakeTest"/>
+            <class name="web.caseintake.intakeitems.archive.UnarchiveIntakeTest"/>
+            <class name="web.caseintake.intakeitems.archive.UserNotAbleToUnarchiveIntakeTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_35002.verifyIntakeCSRComponentsTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_40504.CreateNewCaseAnywayFromModalWindowTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_40504.CreateNewCaseFromDuplicateSearchScreenTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_40504.CreateNewCaseFromIntakeTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_41603.VerifyFutureErrorMRDTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_41603.VerifyMRDPopulatedTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_41603.VerifyPatientLesserErrorMRDTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_42219.CreateIntakeManuallyTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_42219.VerifyEditInitialFollowUpMandatoryErrorsTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_47136.PrimaryReporterInitiateCPDAndWhoDrugTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_57390.VerifyProductEncodingViaE2BTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_57390.VerifyStudyAndProductEncodingViaE2BTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_57390.VerifyStudyEncodingViaE2BTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_59054.VerifyIntakeVisibilityForProductSectionTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_59054.VerifyIntakeVisibilityForStudyAndProductSectionsTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_59054.VerifyIntakeVisibilityForStudySectionTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64185.VerifyAutoPopulatingMRDTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyEventMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64216.VerifyPatientProductHistoryMedDRATest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64819.VerifyProductAssessmentCodedEventTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64819.VerifyProductAssessmentUncodedEventTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_66848.VerifyProductDrugCPDCodingTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_75006.VerifyInitialCRDAndMRDRulesTest"/>
+        </classes>
+    </test>
+</suite>

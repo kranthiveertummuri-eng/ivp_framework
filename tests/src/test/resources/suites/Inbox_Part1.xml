@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Inbox_Part1" parallel="methods" thread-count="4">
+    <test name="Inbox Part 1">
+        <packages>
+            <package name="web.caseintake.intakeitems.ELEM_62171.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_102150.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_94019.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_142433.*"/>
+        </packages>
+        <classes>
+            <class name="web.caseintake.inboxitems.AcceptTwoGroupsTests"/>
+            <class name="web.caseintake.inboxitems.AddDocumentToGroupViaDragAndDropTest"/>
+            <class name="web.caseintake.inboxitems.AddSourceGroupCommentTest"/>
+            <class name="web.caseintake.inboxitems.AffiliateInboxFunctionalityTest"/>
+            <class name="web.caseintake.inboxitems.AffiliateNewInboxFunctionalityTest"/>
+            <class name="web.caseintake.inboxitems.ChangeOwnerFromInboxPageTest"/>
+            <class name="web.caseintake.inboxitems.DeleteSourceGroupTest"/>
+            <class name="web.caseintake.inboxitems.InboxAffiliateIntakeAndRedactBtnEnabledForDefinedFileTypesTest"/>
+            <class name="web.caseintake.inboxitems.InboxInProgressAndRedactBtnEnabledForDefinedFileTypesTest"/>
+            <class name="web.caseintake.inboxitems.InboxInProgressClickAddToAllGroups"/>
+            <class name="web.caseintake.inboxitems.MarkAffiliateNewInboxAsInvalidTest"/>
+            <class name="web.caseintake.inboxitems.MarkInboxAsAffiliateCompleteTest"/>
+            <class name="web.caseintake.inboxitems.MarkInboxAsInvalidTest"/>
+            <class name="web.caseintake.inboxitems.MarkSDAsInvalidFromSDGridTest"/>
+            <class name="web.caseintake.inboxitems.MarkSDAsInvalidFromSourceGroupTest"/>
+            <class name="web.caseintake.inboxitems.MarkSDAsInvalidViaDragAndDropTest"/>
+            <class name="web.caseintake.inboxitems.MarkSDAsInvalidWithDocStatusInProgressTest"/>
+            <class name="web.caseintake.inboxitems.MarkSDAsRedactedTest"/>
+            <class name="web.caseintake.inboxitems.MultifunctionalBtnNotVisibleOnInboxTest"/>
+            <class name="web.caseintake.inboxitems.NewSourceGroupAvailabilityButtonsTest"/>
+            <class name="web.caseintake.inboxitems.OpenEphesoftFromInboxRecordPageTest"/>
+            <class name="web.caseintake.inboxitems.RemoveDocFromSGAfterDocStatusChangedToInProgressTest"/>
+            <class name="web.caseintake.inboxitems.SendDocumentForProcessingTest"/>
+            <class name="web.caseintake.inboxitems.SwitchDocumentToProtectedTest"/>
+            <class name="web.caseintake.inboxitems.UploadExistedFileToAs2InboxTest"/>
+            <class name="web.caseintake.inboxitems.UploadUniqueFileToAs2InboxTest"/>
+            <class name="web.caseintake.inboxitems.UploadUniqueFileToInboxAffiliateIntakeTest"/>
+            <class name="web.caseintake.inboxitems.UploadUnsupportedFileToAs2InboxTest"/>
+            <class name="web.caseintake.inboxitems.VerifyEmailGlobalSDButtonsTest"/>
+            <class name="web.caseintake.inboxitems.VerifyInboxDetailsAfterAffiliateCompletedTest"/>
+            <class name="web.caseintake.inboxitems.VerifySystemBehaviourWhenEmailSubjectGrater225CharactersTest"/>
+            <class name="web.caseintake.inboxitems.VerifyTwoSourceGroupsAcceptedTest"/>
+            <class name="web.caseintake.smoke.affiliatesecurity.AffiliateSecuritySupervisorSmokeTest"/>
+            <class name="web.caseintake.smokeconfluence.VerifyRedactionUtilityAndBoxPreviewer"/>
+            <class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForFDADuplicateInboxTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR2EMADuplicateInboxTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR2PlusDuplicateInboxTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_143719.ManualIntakeArchiveTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_143719.EmailIntakeArchiveTest"/>
+        </classes>
+    </test>
+</suite>

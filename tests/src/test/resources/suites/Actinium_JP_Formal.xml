@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Actinium JaPan Formal" parallel="classes" thread-count="3">
+    <test name="Actinium JP Formal">
+        <groups>
+            <run>
+                <include name="Actinium_Formal"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.*"/>
+        </packages>
+    </test>
+</suite>

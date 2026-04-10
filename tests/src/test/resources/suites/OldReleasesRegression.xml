@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Old Releases tests" parallel="classes" thread-count="3">
+    <test name="V4-V6">
+       <classes>
+           <class name="web.caseintake.intakeitems.print.ELEM_83122.VerifyCAAFFIntakePrintTest"/>
+           <class name="web.caseintake.intakeitems.print.ELEM_83122.VerifyITAFFIntakePrintTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_67103.VerifyRemovingSeriosnessCriteriaFromEventEmailTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_65126.VerifyEventHospitalizationBlankDVCTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_65126.VerifyEventHospitalizationWithPopulatedStartDateDVCTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_65126.VerifyEventHospitalNameAsBlankDVCTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_61636.VerifyEventProductSuccessSortingOrderTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_64216.VerifyPatientMedicalHistoryMedDRATest"/>
+           <class name="web.caseintake.intakeitems.ELEM_64216.VerifyEventMedDRATest"/>
+           <class name="web.caseintake.intakeitems.ELEM_64216.VerifyParentMedicalHistoryMedDRATest"/>
+           <class name="web.caseintake.intakeitems.ELEM_64216.VerifyPatientProductHistoryBlankFieldMedDRATest"/>
+           <class name="web.caseintake.intakeitems.ELEM_64216.VerifyParentProductHistoryMedDRATest"/>
+           <class name="web.caseintake.intakeitems.ELEM_64216.VerifyPatientProductHistoryMedDRATest"/>
+           <class name="web.caseintake.intakeitems.ELEM_64216.VerifyProductIndicationMedDRATest"/>
+           <class name="web.caseintake.intakeitems.ELEM_41603.VerifyPatientLesserErrorMRDTest"/>
+           <class name="web.caseintake.intakeitems.codings.whodrug.WhoDrugSystemCodingNoResultsTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_41603.VerifyFutureErrorMRDTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_94339.VerifyPendingAsInitialForE2BIntakeTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_94339.VerifyPendingAsInitialForEmailIntakeTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_97375.ELEM_99174.verifyUpdateIntakeStatusToFailureViaEssExpApiTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_94339.VerifyPendingAsInitialForManualIntakeTest"/>
+           <class name="web.caseintake.inboxitems.ELEM_92114.EmailCompletedStatusReplaceCreateNewDocumentValidTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_97375.ELEM_99174.verifyUpdateIntakeStatusToSuccessViaEssExpApiTest"/>
+           <class name="web.caseintake.intakeitems.ELEM_117412.JapanCIBulkPrintBellNotificationTest"/>
+       </classes>
+    </test>
+</suite>

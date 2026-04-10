@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Security" parallel="classes" thread-count="4">
+
+    <parameter name="retry_count" value="1"/>
+
+    <test name="Security">
+        <packages>
+            <package name="web.caseintake.inboxitems.*"/>
+            <package name="web.caseintake.intakeitems.*"/>
+            <package name="web.caseprocessing.*"/>
+        </packages>
+    </test>
+    <test name="Exclusion">
+        <classes>
+            <class name="web.caseintake.intakeitems.ELEM_65288.VerifyIntakeMultiLangCommentTest">
+                <methods>
+                    <exclude name="">verifyIntakeMultiLangCommentTest</exclude>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

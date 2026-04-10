@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Inbox_Part2" parallel="classes" thread-count="3">
+    <test name="Inbox Part 2">
+        <packages>
+            <package name="web.caseintake.inboxitems.ELEM_6126.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_11277.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_29911.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_35001.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_38414.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_38806.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_48609.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_75457.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_77155.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_77824.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_81012.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_89305.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_92114.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_92124.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_108377.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_68003.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_115912.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_119391.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_143467.*"/>
+        </packages>
+    </test>
+</suite>

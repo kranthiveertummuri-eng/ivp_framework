@@ -1,0 +1,43 @@
+package web.caseintake.inboxitems.ELEM_104710;
+
+import data.enums.AppUser;
+import data.enums.caseintake.UserType;
+import data.models.caseintake.InboxComponentModel;
+import data.picklists.ACKStatus;
+import data.picklists.DocumentExtractionStatusCIIB;
+import data.picklists.MDNStatusSnowflake;
+import domain.web.featuresimpl.caseintake.inboxrecord.ChangeOwnerFromRecordFeature;
+import domain.web.featuresimpl.caseintake.inboxrecord.ClickACKAndVerifyACKFormPreviewFeature;
+import domain.web.featuresimpl.caseintake.inboxrecord.SendAndValidateMDNStatusFeature;
+import domain.web.featuresimpl.caseintake.inboxrecord.WaitUntilInboxDocumentProcessingStatusEqualsFeature;
+import domain.web.featuresimpl.caseintake.intakeitems.ChangeOwnerFromIntakeRecordFeature;
+import domain.web.featuresimpl.caseintake.intakeitems.CreateNewCaseFromIntakeFeature;
+import io.qameta.allure.Description;
+import io.qameta.allure.TmsLink;
+import io.qameta.allure.TmsLinks;
+import org.testng.annotations.Test;
+import web.caseintake.CIBaseWebTest;
+import web.caseintake.helpers.InboxItemsHelper;
+
+import java.io.File;
+
+import static utils.E2bFormUtil.getUniqueE2bR2Form;
+
+public class AcceptGroupR2FDACaseCreationAndVerifyACKAndMDNReceivedStatusTest extends CIBaseWebTest {
+    InboxComponentModel inboxItemModel;
+
+    @TmsLinks({@TmsLink("ELEM-100895")})
+    @Description("E2B | R2 FDA | Decoded Viewer | Case Creation ->ACK | MDN Received | Decoded ACK report is opened in a new SF tab")
+    @Test(groups = {"ELEM-100895","SanityV7", "R2FDA", "ACK", "MDN"})
+    public void acceptGroupR2FDACaseCreationAndVerifyACKAndMDNReceivedStatus() {
+        File file = getUniqueE2bR2Form();
+        inboxItemModel = InboxItemsHelper.InboxItemCompute.createE2BInbox(file);
+        add(new ChangeOwnerFromRecordFeature(inboxItemModel, AppUser.US_GLOBAL_INTAKE_USER_1.getName()))
+                .add(new WaitUntilInboxDocumentProcessingStatusEqualsFeature(inboxItemModel, DocumentExtractionStatusCIIB.COMPLETE, UserType.STANDARD_USER))
+                .add(new ChangeOwnerFromIntakeRecordFeature(inboxItemModel, AppUser.US_GLOBAL_INTAKE_USER_1.getName()))
+                .add(new CreateNewCaseFromIntakeFeature(inboxItemModel))
+                .add(new ClickACKAndVerifyACKFormPreviewFeature(inboxItemModel, ACKStatus.POSITIVE_ACK.getName()))
+                .add(new SendAndValidateMDNStatusFeature(inboxItemModel, MDNStatusSnowflake.MDN_RECEIVED))
+                .trigger();
+    }
+}

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="ReRun suite" parallel="classes" thread-count="4">
+    <listeners>
+        <listener class-name="reporting.LightningCustomEmailReport"></listener>
+    </listeners>
+    <test name="Beryllium - V8 Regression">
+        <groups>
+            <run>
+                <include name="ELEM-175780"/>
+                <include name="ELEM-175293"/>
+                <include name="ELEM-175251"/>
+                <include name="ELEM-175250"/>
+                <include name="ELEM-175242"/>
+                <include name="ELEM-175240"/>
+                <include name="ELEM-175237"/>
+                <include name="ELEM-175098"/>
+                <include name="ELEM-174990"/>
+                <include name="ELEM-174988"/>
+                <include name="ELEM-174971"/>
+                <include name="ELEM-174859"/>
+                <include name="ELEM-174855"/>
+                <include name="ELEM-174849"/>
+                <include name="ELEM-174837"/>
+                <include name="ELEM-174829"/>
+                <include name="ELEM-174826"/>
+                <include name="ELEM-174821"/>
+                <include name="ELEM-174817"/>
+                <include name="ELEM-174812"/>
+                <include name="ELEM-174802"/>
+                <include name="ELEM-174751"/>
+                <include name="ELEM-174749"/>
+                <include name="ELEM-174747"/>
+                <include name="ELEM-174743"/>
+                <include name="ELEM-174715"/>
+                <include name="ELEM-174713"/>
+                <include name="ELEM-174647"/>
+                <include name="ELEM-174646"/>
+                <include name="ELEM-174645"/>
+                <include name="ELEM-174625"/>
+                <include name="ELEM-174606"/>
+                <include name="ELEM-174582"/>
+                <include name="ELEM-174581"/>
+                <include name="ELEM-174580"/>
+                <include name="ELEM-174517"/>
+                <include name="ELEM-174513"/>
+                <include name="ELEM-174512"/>
+                <include name="ELEM-174508"/>
+                <include name="ELEM-174414"/>
+                <include name="ELEM-174408"/>
+                <include name="ELEM-174407"/>
+                <include name="ELEM-174404"/>
+                <include name="ELEM-174403"/>
+                <include name="ELEM-174401"/>
+                <include name="ELEM-174393"/>
+                <include name="ELEM-174390"/>
+                <include name="ELEM-174387"/>
+                <include name="ELEM-174221"/>
+                <include name="ELEM-174220"/>
+                <include name="ELEM-168399"/>
+                <include name="ELEM-168397"/>
+                <include name="ELEM-168395"/>
+                <include name="ELEM-168393"/>
+                <include name="ELEM-168391"/>
+                <include name="ELEM-167628"/>
+                <include name="ELEM-167608"/>
+                <include name="ELEM-167607"/>
+                <include name="ELEM-167606"/>
+                <include name="ELEM-167605"/>
+                <include name="ELEM-167604"/>
+                <include name="ELEM-167603"/>
+                <include name="ELEM-167600"/>
+                <include name="ELEM-167598"/>
+                <include name="ELEM-167596"/>
+                <include name="ELEM-167595"/>
+                <include name="ELEM-167589"/>
+                <include name="ELEM-167588"/>
+                <include name="ELEM-167587"/>
+                <include name="ELEM-167586"/>
+                <include name="ELEM-167585"/>
+                <include name="ELEM-167582"/>
+                <include name="ELEM-167580"/>
+                <include name="ELEM-167579"/>
+                <include name="ELEM-167578"/>
+                <include name="ELEM-167577"/>
+                <include name="ELEM-167515"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.beryllium.CI.*"/>
+        </packages>
+    </test>
+
+</suite>

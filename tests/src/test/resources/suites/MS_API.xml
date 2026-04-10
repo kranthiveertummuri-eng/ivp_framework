@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="MS API" parallel="methods" thread-count="2">
+    <test name="MS API">
+        <classes>
+            <class name="web.caseintake.intakeitems.ELEM_88832.VerifyBellNotificationForNewCaseTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_68003.GenerateMultipleICSRTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_77824.CreateInboxUsingNomenclatureMsgTest"/>
+            <class name="web.caseintake.inboxitems.SendDocumentForProcessingTest"/>
+            <class name="web.caseintake.inboxitems.MarkInboxAsInvalidTest"/>
+            <class name="web.caseintake.intakeitems.buttonavailability.MarkAsInvalidIntakeTest"/>
+            <class name="web.caseintake.inboxitems.MarkSDAsInvalidFromSDGridTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_42219.CreateIntakeManuallyTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_62171.VerifyMarkingExtractedDocumentStatusUploadedInboxEmailTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_62171.VerifyMarkingDocumentStatusUploadedInboxAS2Test"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_81783.VerifyPrintReportModalWindowTest"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_81785.OwnerDownloadPrintReportTest"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_81784.VerifySuccessfulNotificationPrintFeatureTest"/>
+            <class name="web.caseintake.inboxitems.UploadUniqueFileToInboxAffiliateIntakeTest"/>
+        </classes>
+    </test>
+</suite>

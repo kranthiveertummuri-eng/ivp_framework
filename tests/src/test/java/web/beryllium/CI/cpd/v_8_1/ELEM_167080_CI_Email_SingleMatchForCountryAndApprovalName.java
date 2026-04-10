@@ -1,0 +1,63 @@
+package web.beryllium.CI.cpd.v_8_1;
+
+import data.dto.EmailDto;
+import data.dto.ProductsGridDto;
+import data.enums.AppUser;
+import data.enums.ProductEncoding;
+import data.enums.salesforce.SfAppName;
+import data.models.caseintake.ProductComponentModel;
+import data.picklists.ProductIdentifierSnowflake;
+import db.models.RefProductHierarchyModel;
+import db.objects.RefProductSnowflake;
+import domain.web.featuresimpl.caseintake.inboxrecord.ProcessEmailInboxCreateAndOpenIntake_Impl;
+import domain.web.featuresimpl.caseintake.product.VerifyProductInProductsGrid_Impl;
+import domain.web.featuresimpl.caseintake.product.VerifyProductOnProductDetailsPage_Impl;
+import domain.web.featuresimpl.salesforce.login.LoginAndSwitchApp_Impl;
+import io.qameta.allure.TmsLink;
+import io.qameta.allure.TmsLinks;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+import web.caseintake.helpers.CreateEmailInboxThroughAPI;
+import web.salesforce.NoLoginWebTest;
+
+public class ELEM_167080_CI_Email_SingleMatchForCountryAndApprovalName extends NoLoginWebTest {
+    private EmailDto emailDto;
+
+    private RefProductHierarchyModel refProductHierarchyModel;
+    private ProductComponentModel productModel;
+    private ProductsGridDto productsGridDto;
+
+    @BeforeClass(alwaysRun = true)
+    public void beforeClass_ELEM_167080_CI_Email_SingleMatchForCountryAndApprovalName() {
+        emailDto = EmailDto.builder().attachmentFileName("CIOMS_ELEM-167080.pdf").build();
+
+        refProductHierarchyModel = RefProductSnowflake.MARVELLOUS_MARMITE_PV_008LIC_0325.getProduct();
+        productModel = ProductComponentModel.builder()
+                .productNameAsReported(refProductHierarchyModel.getApprovalName())
+                .productName(refProductHierarchyModel.getProductNameLocalized())
+                .countryWhereDrugWasObtained(refProductHierarchyModel.getCountryRegionResultsLocalized())
+                .drugAuthorizationCountry(refProductHierarchyModel.getCountryRegionResultsLocalized())
+                .licenseCountryRegion(refProductHierarchyModel.getCountryRegionResultsLocalized())
+                .licenseNumber(refProductHierarchyModel.getLicenseNumber())
+                .licenseName(refProductHierarchyModel.getLicenseName())
+                .licenseCodeType(refProductHierarchyModel.getLicenseCodeTypeLocalized())
+                .build();
+        productsGridDto = ProductsGridDto.builder()
+                .productNameAsReported(refProductHierarchyModel.getApprovalName())
+                .productEncoding(ProductEncoding.PRODUCT_ENCODED)
+                .productIdentifier(ProductIdentifierSnowflake.NON_STUDY_PRODUCT.getLabelLocalized())
+                .build();
+    }
+
+    @TmsLinks({@TmsLink("ELEM-167080")})
+    @Test(groups = {"Beryllium", "ELEM-167080", "Formal", "Sanity", "English", "V8.1"},
+            description = "V8.1 | CI | CPD Auto Encoding | CIOMS | Step 1> Country + Approval Name -> Single match is found -> Verify product encoding")
+    public void ELEM_167080_CI_Email_SingleMatchForCountryAndApprovalName() {
+        add(new LoginAndSwitchApp_Impl(AppUser.CASE_INTAKE_US_SUPERVISOR, SfAppName.CASE_INTAKE)).trigger();
+        add(new CreateEmailInboxThroughAPI(emailDto)).trigger();
+        add(new ProcessEmailInboxCreateAndOpenIntake_Impl(emailDto.getInboxId(), emailDto.getAttachmentFileName())).trigger();
+        add(new VerifyProductInProductsGrid_Impl(productsGridDto)).trigger();
+        add(new VerifyProductOnProductDetailsPage_Impl(productModel)).trigger();
+    }
+
+}

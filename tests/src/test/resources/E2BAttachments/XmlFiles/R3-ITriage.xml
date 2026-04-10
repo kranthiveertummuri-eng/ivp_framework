@@ -1,0 +1,1270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MCCI_IN200100UV01 ITSVersion="XML_1.0"
+                   xsi:schemaLocation="urn:hl7-org:v3 http://eudravigilance.ema.europa.eu/XSD/multicacheschemas/MCCI_IN200100UV01.xsd"
+                   xmlns="urn:hl7-org:v3" xmlns:fo="http://www.w3.org/1999/XSL/Format"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mif="urn:hl7-org:v3/mif">
+    <id extension="R3-valid_Testing_1"
+        root="2.16.840.1.113883.3.989.2.1.3.22"/>
+    <creationTime value="20190118114623-0500"/>
+    <responseModeCode code="D"/>
+    <interactionId root="2.16.840.1.113883.1.6" extension="MCCI_IN200100UV01"/>
+    <name code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.1" codeSystemVersion="2.0"/>
+    <!-- Triage Rejected + data validation failed -->
+    <PORR_IN049016UV>
+        <id root="2.16.840.1.113883.3.989.2.1.3.1" extension="R3-valid_Testing_1"/>
+        <creationTime value="20211110173719"/>
+        <interactionId root="2.16.840.1.113883.1.6" extension="PORR_IN049016UV"/>
+        <processingCode code="P"/>
+        <processingModeCode code="T"/>
+        <acceptAckCode code="NE"/>
+        <receiver typeCode="RCV">
+            <device classCode="DEV" determinerCode="INSTANCE">
+                <id root="2.16.840.1.113883.3.989.2.1.3.12" extension="PTY-000"/>
+            </device>
+        </receiver>
+        <sender typeCode="SND">
+            <device classCode="DEV" determinerCode="INSTANCE">
+                <id root="2.16.840.1.113883.3.989.2.1.3.11" extension="PTY-011"/>
+            </device>
+        </sender>
+        <controlActProcess classCode="CACT" moodCode="EVN">
+            <code code="PORR_TE049016UV" codeSystem="2.16.840.1.113883.1.18"/>
+            <effectiveTime value="20211110173719"/>
+            <subject typeCode="SUBJ">
+                <investigationEvent classCode="INVSTG" moodCode="EVN">
+                    <id root="2.16.840.1.113883.3.989.2.1.3.1" extension="PT-PTY-011-20211104-3207503-1_icsr2"/>
+                    <id root="2.16.840.1.113883.3.989.2.1.3.2" extension="PT-PTY-011-20211104-3207503-1_icsr2"/>
+                    <code code="PAT_ADV_EVNT" codeSystem="2.16.840.1.113883.5.4"/>
+                    <text>This case was detected in the medical literature by the EMA MLM Service from Furtado MT</text>
+                    <statusCode code="active"/>
+                    <effectiveTime>
+                        <low value="20211103"/>
+                    </effectiveTime>
+                    <availabilityTime value="20211103"/>
+                    <reference typeCode="REFR">
+                        <document classCode="DOC" moodCode="EVN">
+                            <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.27" codeSystemVersion="2.0"
+                                  displayName="literatureReference"/>
+                            <bibliographicDesignationText>Furtado MT, Domingues PA, Piedade AD, Goncalves CA, Valerio P.
+                                Irreversible damage from a pandemic outbreak: A rarely described case report. Journal of
+                                the American Society of Nephrology. 2021;32:767-8. DOI: 10.1681/asn.2021020240
+                            </bibliographicDesignationText>
+                        </document>
+                    </reference>
+                    <component typeCode="COMP">
+                        <observationEvent classCode="OBS" moodCode="EVN">
+                            <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0"
+                                  displayName="additionalDocumentsAvailable"/>
+                            <value value="false" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="BL"/>
+                        </observationEvent>
+                    </component>
+                    <component typeCode="COMP">
+                        <observationEvent classCode="OBS" moodCode="EVN">
+                            <code code="23" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0"
+                                  displayName="localCriteriaForExpedited"/>
+                            <value value="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="BL"/>
+                        </observationEvent>
+                    </component>
+                    <component typeCode="COMP">
+                        <adverseEventAssessment classCode="INVSTG" moodCode="EVN">
+                            <subject1 typeCode="SBJ">
+                                <primaryRole classCode="INVSBJ">
+                                    <player1 classCode="PSN" determinerCode="INSTANCE">
+                                        <administrativeGenderCode code="1" codeSystem="1.0.5218"/>
+                                    </player1>
+                                    <subjectOf2 typeCode="SBJ">
+                                        <observation classCode="OBS" moodCode="EVN">
+                                            <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                  codeSystemVersion="2.0" displayName="age"/>
+                                            <value value="20" unit="a"
+                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="PQ"/>
+                                        </observation>
+                                    </subjectOf2>
+                                    <subjectOf2 typeCode="SBJ">
+                                        <organizer classCode="CATEGORY" moodCode="EVN">
+                                            <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.20"
+                                                  codeSystemVersion="2.0"
+                                                  displayName="relevantMedicalHistoryAndConcurrentConditions"/>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10012314" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1" displayName="Dental abscess"/>
+                                                    <inboundRelationship typeCode="REFR">
+                                                        <observation classCode="OBS" moodCode="EVN">
+                                                            <code code="13"
+                                                                  codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                                  codeSystemVersion="2.0" displayName="continuing"/>
+                                                            <value value="true"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="BL"/>
+                                                        </observation>
+                                                    </inboundRelationship>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10044055" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1" displayName="Toothache"/>
+                                                    <outboundRelationship2 typeCode="COMP">
+                                                        <observation classCode="OBS" moodCode="EVN">
+                                                            <code code="10"
+                                                                  codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                                  codeSystemVersion="2.0" displayName="comment"/>
+                                                            <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="ED">severe toothache
+                                                            </value>
+                                                        </observation>
+                                                    </outboundRelationship2>
+                                                    <inboundRelationship typeCode="REFR">
+                                                        <observation classCode="OBS" moodCode="EVN">
+                                                            <code code="13"
+                                                                  codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                                  codeSystemVersion="2.0" displayName="continuing"/>
+                                                            <value value="true"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="BL"/>
+                                                        </observation>
+                                                    </inboundRelationship>
+                                                </observation>
+                                            </component>
+                                        </organizer>
+                                    </subjectOf2>
+                                    <subjectOf2 typeCode="SBJ">
+                                        <organizer classCode="CATEGORY" moodCode="EVN">
+                                            <code code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.20"
+                                                  codeSystemVersion="2.0" displayName="drugInformation"/>
+                                            <component typeCode="COMP">
+                                                <substanceAdministration classCode="SBADM" moodCode="EVN">
+                                                    <id root="a9f6ef6e-b8dd-35e7-8744-f557c77b7617"/>
+                                                    <consumable typeCode="CSM">
+                                                        <instanceOfKind classCode="INST">
+                                                            <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                                                <code code="PIX19265" codeSystem="PIX-code"
+                                                                      codeSystemVersion="1.0" displayName="DISPRIN"/>
+                                                                <name>DISPRIN</name>
+                                                                <ingredient classCode="ACTI">
+                                                                    <ingredientSubstance classCode="MMAT"
+                                                                                         determinerCode="KIND">
+                                                                        <code code="SUB09611MIG" codeSystem="SUB-code"
+                                                                              codeSystemVersion="1.0"
+                                                                              displayName="DISPRIN"/>
+                                                                        <name>DISPRIN</name>
+                                                                    </ingredientSubstance>
+                                                                </ingredient>
+                                                            </kindOfProduct>
+                                                            <subjectOf typeCode="SBJ">
+                                                                <productEvent classCode="ACT" moodCode="EVN">
+                                                                    <code code="1"
+                                                                          codeSystem="2.16.840.1.113883.3.989.2.1.1.18"
+                                                                          codeSystemVersion="2.0"/>
+                                                                    <performer typeCode="PRF">
+                                                                        <assignedEntity classCode="ASSIGNED">
+                                                                            <representedOrganization classCode="ORG"
+                                                                                                     determinerCode="INSTANCE">
+                                                                                <addr>
+                                                                                    <country>US</country>
+                                                                                </addr>
+                                                                            </representedOrganization>
+                                                                        </assignedEntity>
+                                                                    </performer>
+                                                                </productEvent>
+                                                            </subjectOf>
+                                                        </instanceOfKind>
+                                                    </consumable>
+                                                    <outboundRelationship2 typeCode="COMP">
+                                                        <substanceAdministration classCode="SBADM" moodCode="EVN">
+                                                            <routeCode code="048"
+                                                                       codeSystem="2.16.840.1.113883.3.989.2.1.1.14"
+                                                                       codeSystemVersion="2.1" displayName="Oral"/>
+                                                            <consumable typeCode="CSM">
+                                                                <instanceOfKind classCode="INST">
+                                                                    <productInstanceInstance classCode="MMAT"
+                                                                                             determinerCode="INSTANCE">
+                                                                        <lotNumberText nullFlavor="UNK"/>
+                                                                    </productInstanceInstance>
+                                                                </instanceOfKind>
+                                                            </consumable>
+                                                        </substanceAdministration>
+                                                    </outboundRelationship2>
+                                                    <inboundRelationship typeCode="CAUS">
+                                                        <act classCode="ACT" moodCode="EVN">
+                                                            <code code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.15"
+                                                                  codeSystemVersion="2.0" displayName="Unknown"
+                                                                  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                  xsi:type="CE"/>
+                                                        </act>
+                                                    </inboundRelationship>
+                                                    <inboundRelationship typeCode="RSON">
+                                                        <observation classCode="OBS" moodCode="EVN">
+                                                            <code code="19"
+                                                                  codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                                  codeSystemVersion="2.0" displayName="indication"/>
+                                                            <value code="10044055" codeSystem="2.16.840.1.113883.6.163"
+                                                                   codeSystemVersion="24.1" displayName="Toothache"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="CE">
+                                                                <originalText>Severe toothache</originalText>
+                                                            </value>
+                                                            <performer typeCode="PRF">
+                                                                <assignedEntity classCode="ASSIGNED">
+                                                                    <code code="3"
+                                                                          codeSystem="2.16.840.1.113883.3.989.2.1.1.21"
+                                                                          codeSystemVersion="2.0"
+                                                                          displayName="sourceReporter"/>
+                                                                </assignedEntity>
+                                                            </performer>
+                                                        </observation>
+                                                    </inboundRelationship>
+                                                </substanceAdministration>
+                                            </component>
+                                        </organizer>
+                                    </subjectOf2>
+                                    <subjectOf2 typeCode="SBJ">
+                                        <observation classCode="OBS" moodCode="EVN">
+                                            <id root="37951aa8-23c0-3059-a746-c6ab31a6a69d"/>
+                                            <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                  codeSystemVersion="2.0" displayName="reaction"/>
+                                            <value code="10013714" codeSystem="2.16.840.1.113883.6.163"
+                                                   codeSystemVersion="24.1" displayName="Drug intoxication"
+                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CE">
+                                                <originalText language="eng">Renal cortical necrosis probably secondary
+                                                    to NSAIDs intoxication
+                                                </originalText>
+                                            </value>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="34" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="resultsInDeath"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="21" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="isLifeThreatening"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="33" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="requiresInpatientHospitalization"/>
+                                                    <value value="true"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="35" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="resultsInPersistentOrSignificantDisability"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="12" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="congenitalAnomalyBirthDefect"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="26" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="otherMedicallyImportantCondition"/>
+                                                    <value value="true"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="27" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="outcome"/>
+                                                    <value code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.11"
+                                                           codeSystemVersion="2.0"
+                                                           displayName="not recovered/not resolved"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="CE"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                        </observation>
+                                    </subjectOf2>
+                                    <subjectOf2 typeCode="SBJ">
+                                        <observation classCode="OBS" moodCode="EVN">
+                                            <id root="c537afeb-0998-3bb3-afc9-0965c6e7f1be"/>
+                                            <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                  codeSystemVersion="2.0" displayName="reaction"/>
+                                            <value code="10002847" codeSystem="2.16.840.1.113883.6.163"
+                                                   codeSystemVersion="24.1" displayName="Anuria"
+                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CE">
+                                                <originalText language="eng">Anuria</originalText>
+                                            </value>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="34" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="resultsInDeath"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="21" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="isLifeThreatening"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="33" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="requiresInpatientHospitalization"/>
+                                                    <value value="true"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="35" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="resultsInPersistentOrSignificantDisability"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="12" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="congenitalAnomalyBirthDefect"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="26" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="otherMedicallyImportantCondition"/>
+                                                    <value value="true"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="27" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="outcome"/>
+                                                    <value code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.11"
+                                                           codeSystemVersion="2.0"
+                                                           displayName="not recovered/not resolved"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="CE"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                        </observation>
+                                    </subjectOf2>
+                                    <subjectOf2 typeCode="SBJ">
+                                        <observation classCode="OBS" moodCode="EVN">
+                                            <id root="7743723f-bbbe-3273-a89c-99dee010138d"/>
+                                            <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                  codeSystemVersion="2.0" displayName="reaction"/>
+                                            <value code="10044258" codeSystem="2.16.840.1.113883.6.163"
+                                                   codeSystemVersion="24.1" displayName="Toxicity renal"
+                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CE">
+                                                <originalText language="eng">Renal toxicity</originalText>
+                                            </value>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="34" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="resultsInDeath"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="21" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="isLifeThreatening"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="33" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="requiresInpatientHospitalization"/>
+                                                    <value value="true"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="35" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="resultsInPersistentOrSignificantDisability"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="12" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="congenitalAnomalyBirthDefect"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="26" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="otherMedicallyImportantCondition"/>
+                                                    <value value="true"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="27" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="outcome"/>
+                                                    <value code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.11"
+                                                           codeSystemVersion="2.0"
+                                                           displayName="not recovered/not resolved"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="CE"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                        </observation>
+                                    </subjectOf2>
+                                    <subjectOf2 typeCode="SBJ">
+                                        <observation classCode="OBS" moodCode="EVN">
+                                            <id root="0ea5e3fb-1511-3847-be9d-1b6d8e2d9850"/>
+                                            <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                  codeSystemVersion="2.0" displayName="reaction"/>
+                                            <value code="10002272" codeSystem="2.16.840.1.113883.6.163"
+                                                   codeSystemVersion="24.1" displayName="Anemia"
+                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CE">
+                                                <originalText language="eng">Anemia</originalText>
+                                            </value>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="34" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="resultsInDeath"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="21" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="isLifeThreatening"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="33" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="requiresInpatientHospitalization"/>
+                                                    <value value="true"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="35" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="resultsInPersistentOrSignificantDisability"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="12" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="congenitalAnomalyBirthDefect"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="26" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="otherMedicallyImportantCondition"/>
+                                                    <value value="true"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="27" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="outcome"/>
+                                                    <value code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.11"
+                                                           codeSystemVersion="2.0" displayName="unknown"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="CE"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                        </observation>
+                                    </subjectOf2>
+                                    <subjectOf2 typeCode="SBJ">
+                                        <observation classCode="OBS" moodCode="EVN">
+                                            <id root="3993881d-56fd-36cc-93f1-647e4ff82528"/>
+                                            <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                  codeSystemVersion="2.0" displayName="reaction"/>
+                                            <value code="10038422" codeSystem="2.16.840.1.113883.6.163"
+                                                   codeSystemVersion="24.1" displayName="Renal cortical necrosis"
+                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CE">
+                                                <originalText language="eng">Renal cortical necrosis probably secondary
+                                                    to NSAIDs intoxication
+                                                </originalText>
+                                            </value>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="34" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="resultsInDeath"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="21" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="isLifeThreatening"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="33" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="requiresInpatientHospitalization"/>
+                                                    <value value="true"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="35" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="resultsInPersistentOrSignificantDisability"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="12" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="congenitalAnomalyBirthDefect"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="26" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="otherMedicallyImportantCondition"/>
+                                                    <value value="true"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="27" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="outcome"/>
+                                                    <value code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.11"
+                                                           codeSystemVersion="2.0"
+                                                           displayName="not recovered/not resolved"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="CE"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                        </observation>
+                                    </subjectOf2>
+                                    <subjectOf2 typeCode="SBJ">
+                                        <observation classCode="OBS" moodCode="EVN">
+                                            <id root="1004db1c-d3a0-3a83-8f2f-0cdf647369c6"/>
+                                            <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                  codeSystemVersion="2.0" displayName="reaction"/>
+                                            <value code="10001041" codeSystem="2.16.840.1.113883.6.163"
+                                                   codeSystemVersion="24.1" displayName="Acute renal failure"
+                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CE">
+                                                <originalText language="eng">Acute renal failure/irreversible renal
+                                                    failure
+                                                </originalText>
+                                            </value>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="34" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="resultsInDeath"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="21" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="isLifeThreatening"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="33" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="requiresInpatientHospitalization"/>
+                                                    <value value="true"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="35" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="resultsInPersistentOrSignificantDisability"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="12" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="congenitalAnomalyBirthDefect"/>
+                                                    <value nullFlavor="NI"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="26" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="otherMedicallyImportantCondition"/>
+                                                    <value value="true"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="BL"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                            <outboundRelationship2 typeCode="PERT">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="27" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                                          codeSystemVersion="2.0" displayName="outcome"/>
+                                                    <value code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.11"
+                                                           codeSystemVersion="2.0"
+                                                           displayName="not recovered/not resolved"
+                                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="CE"/>
+                                                </observation>
+                                            </outboundRelationship2>
+                                        </observation>
+                                    </subjectOf2>
+                                    <subjectOf2 typeCode="SBJ">
+                                        <organizer classCode="CATEGORY" moodCode="EVN">
+                                            <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.20"
+                                                  codeSystemVersion="2.0"
+                                                  displayName="testsAndProceduresRelevantToTheInvestigation"/>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10040230" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1" displayName="Serum creatinine">
+                                                        <originalText>sCreatinine</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="IVL_PQ">
+                                                        <center value="12.7" unit="mg/dL"/>
+                                                    </value>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10070435" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1"
+                                                          displayName="Unevaluable investigation">
+                                                        <originalText>clonal gammopathies</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="ED">clonal gammopathies were excluded
+                                                    </value>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10019481" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1" displayName="Hemoglobin">
+                                                        <originalText>Hb</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="IVL_PQ">
+                                                        <center value="11" unit="g/dL"/>
+                                                    </value>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10077423" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1" displayName="Abdomen CT">
+                                                        <originalText>Abdominal CT scan</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="ED">showed no positive findings
+                                                    </value>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10046622" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1" displayName="Urine culture">
+                                                        <originalText>Urinary cultures</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <interpretationCode code="2"
+                                                                        codeSystem="2.16.840.1.113883.3.989.2.1.1.12"
+                                                                        codeSystemVersion="2.0" displayName="Negative"/>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10040426" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1" displayName="Serum urea">
+                                                        <originalText>sUrea</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="IVL_PQ">
+                                                        <center value="109" unit="mg/dL"/>
+                                                    </value>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10062163" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1" displayName="Serology test">
+                                                        <originalText>Viral serologies</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <interpretationCode code="2"
+                                                                        codeSystem="2.16.840.1.113883.3.989.2.1.1.12"
+                                                                        codeSystemVersion="2.0" displayName="Negative"/>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10045421" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1" displayName="Ultrasound kidney">
+                                                        <originalText>Renal ultrasound</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="ED">excluded obstruction
+                                                    </value>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10053537" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1"
+                                                          displayName="Urine protein/creatinine ratio">
+                                                        <originalText>urine protein-to-creatinine ratio</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="IVL_PQ">
+                                                        <center value="1.8" unit="g/g"/>
+                                                    </value>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10075023" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1"
+                                                          displayName="Computerised tomogram pelvis">
+                                                        <originalText>Pelvic CT scan</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="ED">showed no positive findings
+                                                    </value>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10061055" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1" displayName="Complement factor">
+                                                        <originalText>Serum complement levels</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="ED">were normal
+                                                    </value>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10005485" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1" displayName="Blood culture">
+                                                        <originalText>Blood culture</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <interpretationCode code="2"
+                                                                        codeSystem="2.16.840.1.113883.3.989.2.1.1.12"
+                                                                        codeSystemVersion="2.0" displayName="Negative"/>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10070435" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1"
+                                                          displayName="Unevaluable investigation">
+                                                        <originalText>Autoimmune study</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="ED">were normal
+                                                    </value>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10074736" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1"
+                                                          displayName="Inflammatory marker test">
+                                                        <originalText>Inflammatory parameters</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="ED">slight increase in inflammatory parameters
+                                                    </value>
+                                                </observation>
+                                            </component>
+                                            <component typeCode="COMP">
+                                                <observation classCode="OBS" moodCode="EVN">
+                                                    <code code="10038382" codeSystem="2.16.840.1.113883.6.163"
+                                                          codeSystemVersion="24.1" displayName="Renal biopsy">
+                                                        <originalText>Renal biopsy</originalText>
+                                                    </code>
+                                                    <effectiveTime nullFlavor="UNK"
+                                                                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                                   xsi:type="IVL_TS"/>
+                                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                                           xsi:type="ED">showing extensive cortical necrosis
+                                                    </value>
+                                                </observation>
+                                            </component>
+                                        </organizer>
+                                    </subjectOf2>
+                                </primaryRole>
+                            </subject1>
+                            <component typeCode="COMP">
+                                <causalityAssessment classCode="OBS" moodCode="EVN">
+                                    <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                          codeSystemVersion="2.0" displayName="interventionCharacterization"/>
+                                    <value code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.13"
+                                           codeSystemVersion="2.0" displayName="Concomitant"
+                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CE"/>
+                                    <subject2 typeCode="SUBJ">
+                                        <productUseReference classCode="SBADM" moodCode="EVN">
+                                            <id root="a9f6ef6e-b8dd-35e7-8744-f557c77b7617"/>
+                                        </productUseReference>
+                                    </subject2>
+                                </causalityAssessment>
+                            </component>
+                            <component typeCode="COMP">
+                                <causalityAssessment classCode="OBS" moodCode="EVN">
+                                    <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                          codeSystemVersion="2.0" displayName="interventionCharacterization"/>
+                                    <value code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.13"
+                                           codeSystemVersion="2.0" displayName="Suspect"
+                                           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="CE"/>
+                                    <subject2 typeCode="SUBJ">
+                                        <productUseReference classCode="SBADM" moodCode="EVN">
+                                            <id root="71cc81a4-cc44-3077-a96c-41e7b6747362"/>
+                                        </productUseReference>
+                                    </subject2>
+                                </causalityAssessment>
+                            </component>
+                            <component typeCode="COMP">
+                                <causalityAssessment classCode="OBS" moodCode="EVN">
+                                    <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                          codeSystemVersion="2.0" displayName="causality"/>
+                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ST">
+                                        Possible
+                                    </value>
+                                    <methodCode>
+                                        <originalText>Global Introspection</originalText>
+                                    </methodCode>
+                                    <author typeCode="AUT">
+                                        <assignedEntity classCode="ASSIGNED">
+                                            <code>
+                                                <originalText>Author</originalText>
+                                            </code>
+                                        </assignedEntity>
+                                    </author>
+                                    <subject1 typeCode="SUBJ">
+                                        <adverseEffectReference classCode="OBS" moodCode="EVN">
+                                            <id root="1004db1c-d3a0-3a83-8f2f-0cdf647369c6"/>
+                                        </adverseEffectReference>
+                                    </subject1>
+                                    <subject2 typeCode="SUBJ">
+                                        <productUseReference classCode="SBADM" moodCode="EVN">
+                                            <id root="71cc81a4-cc44-3077-a96c-41e7b6747362"/>
+                                        </productUseReference>
+                                    </subject2>
+                                </causalityAssessment>
+                            </component>
+                            <component typeCode="COMP">
+                                <causalityAssessment classCode="OBS" moodCode="EVN">
+                                    <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                          codeSystemVersion="2.0" displayName="causality"/>
+                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ST">
+                                        Possible
+                                    </value>
+                                    <methodCode>
+                                        <originalText>Global Introspection</originalText>
+                                    </methodCode>
+                                    <author typeCode="AUT">
+                                        <assignedEntity classCode="ASSIGNED">
+                                            <code>
+                                                <originalText>Author</originalText>
+                                            </code>
+                                        </assignedEntity>
+                                    </author>
+                                    <subject1 typeCode="SUBJ">
+                                        <adverseEffectReference classCode="OBS" moodCode="EVN">
+                                            <id root="37951aa8-23c0-3059-a746-c6ab31a6a69d"/>
+                                        </adverseEffectReference>
+                                    </subject1>
+                                    <subject2 typeCode="SUBJ">
+                                        <productUseReference classCode="SBADM" moodCode="EVN">
+                                            <id root="71cc81a4-cc44-3077-a96c-41e7b6747362"/>
+                                        </productUseReference>
+                                    </subject2>
+                                </causalityAssessment>
+                            </component>
+                            <component typeCode="COMP">
+                                <causalityAssessment classCode="OBS" moodCode="EVN">
+                                    <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                          codeSystemVersion="2.0" displayName="causality"/>
+                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ST">
+                                        Possible
+                                    </value>
+                                    <methodCode>
+                                        <originalText>Global Introspection</originalText>
+                                    </methodCode>
+                                    <author typeCode="AUT">
+                                        <assignedEntity classCode="ASSIGNED">
+                                            <code>
+                                                <originalText>Author</originalText>
+                                            </code>
+                                        </assignedEntity>
+                                    </author>
+                                    <subject1 typeCode="SUBJ">
+                                        <adverseEffectReference classCode="OBS" moodCode="EVN">
+                                            <id root="3993881d-56fd-36cc-93f1-647e4ff82528"/>
+                                        </adverseEffectReference>
+                                    </subject1>
+                                    <subject2 typeCode="SUBJ">
+                                        <productUseReference classCode="SBADM" moodCode="EVN">
+                                            <id root="71cc81a4-cc44-3077-a96c-41e7b6747362"/>
+                                        </productUseReference>
+                                    </subject2>
+                                </causalityAssessment>
+                            </component>
+                            <component typeCode="COMP">
+                                <causalityAssessment classCode="OBS" moodCode="EVN">
+                                    <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                          codeSystemVersion="2.0" displayName="causality"/>
+                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ST">
+                                        Possible
+                                    </value>
+                                    <methodCode>
+                                        <originalText>Global Introspection</originalText>
+                                    </methodCode>
+                                    <author typeCode="AUT">
+                                        <assignedEntity classCode="ASSIGNED">
+                                            <code>
+                                                <originalText>Author</originalText>
+                                            </code>
+                                        </assignedEntity>
+                                    </author>
+                                    <subject1 typeCode="SUBJ">
+                                        <adverseEffectReference classCode="OBS" moodCode="EVN">
+                                            <id root="7743723f-bbbe-3273-a89c-99dee010138d"/>
+                                        </adverseEffectReference>
+                                    </subject1>
+                                    <subject2 typeCode="SUBJ">
+                                        <productUseReference classCode="SBADM" moodCode="EVN">
+                                            <id root="71cc81a4-cc44-3077-a96c-41e7b6747362"/>
+                                        </productUseReference>
+                                    </subject2>
+                                </causalityAssessment>
+                            </component>
+                            <component typeCode="COMP">
+                                <causalityAssessment classCode="OBS" moodCode="EVN">
+                                    <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                          codeSystemVersion="2.0" displayName="causality"/>
+                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ST">
+                                        Possible
+                                    </value>
+                                    <methodCode>
+                                        <originalText>Global Introspection</originalText>
+                                    </methodCode>
+                                    <author typeCode="AUT">
+                                        <assignedEntity classCode="ASSIGNED">
+                                            <code>
+                                                <originalText>Author</originalText>
+                                            </code>
+                                        </assignedEntity>
+                                    </author>
+                                    <subject1 typeCode="SUBJ">
+                                        <adverseEffectReference classCode="OBS" moodCode="EVN">
+                                            <id root="c537afeb-0998-3bb3-afc9-0965c6e7f1be"/>
+                                        </adverseEffectReference>
+                                    </subject1>
+                                    <subject2 typeCode="SUBJ">
+                                        <productUseReference classCode="SBADM" moodCode="EVN">
+                                            <id root="71cc81a4-cc44-3077-a96c-41e7b6747362"/>
+                                        </productUseReference>
+                                    </subject2>
+                                </causalityAssessment>
+                            </component>
+                            <component typeCode="COMP">
+                                <causalityAssessment classCode="OBS" moodCode="EVN">
+                                    <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"
+                                          codeSystemVersion="2.0" displayName="causality"/>
+                                    <value xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="ST">
+                                        Possible
+                                    </value>
+                                    <methodCode>
+                                        <originalText>Global Introspection</originalText>
+                                    </methodCode>
+                                    <author typeCode="AUT">
+                                        <assignedEntity classCode="ASSIGNED">
+                                            <code>
+                                                <originalText>Author</originalText>
+                                            </code>
+                                        </assignedEntity>
+                                    </author>
+                                    <subject1 typeCode="SUBJ">
+                                        <adverseEffectReference classCode="OBS" moodCode="EVN">
+                                            <id root="0ea5e3fb-1511-3847-be9d-1b6d8e2d9850"/>
+                                        </adverseEffectReference>
+                                    </subject1>
+                                    <subject2 typeCode="SUBJ">
+                                        <productUseReference classCode="SBADM" moodCode="EVN">
+                                            <id root="71cc81a4-cc44-3077-a96c-41e7b6747362"/>
+                                        </productUseReference>
+                                    </subject2>
+                                </causalityAssessment>
+                            </component>
+                        </adverseEventAssessment>
+                    </component>
+                    <outboundRelationship typeCode="SPRT">
+                        <priorityNumber value="1"/>
+                        <relatedInvestigation classCode="INVSTG" moodCode="EVN">
+                            <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.22" codeSystemVersion="2.0"
+                                  displayName="sourceReport"/>
+                            <subjectOf2 typeCode="SUBJ">
+                                <controlActEvent classCode="CACT" moodCode="EVN">
+                                    <author typeCode="AUT">
+                                        <assignedEntity classCode="ASSIGNED">
+                                            <addr>
+                                                <city>Setubal</city>
+                                            </addr>
+                                            <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+                                                <name>
+                                                    <given>M</given>
+                                                    <given>T</given>
+                                                    <family>Furtado</family>
+                                                </name>
+                                                <asQualifiedEntity classCode="QUAL">
+                                                    <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.6"
+                                                          codeSystemVersion="2.0"
+                                                          displayName="Other health professional"/>
+                                                </asQualifiedEntity>
+                                                <asLocatedEntity classCode="LOCE">
+                                                    <location classCode="COUNTRY" determinerCode="INSTANCE">
+                                                        <code code="US" codeSystem="1.0.3166.1.2.2"
+                                                              displayName="United States"/>
+                                                    </location>
+                                                </asLocatedEntity>
+                                            </assignedPerson>
+                                            <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                                <assignedEntity classCode="ASSIGNED">
+                                                    <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                                        <name>Hospital de Sao Bernardo</name>
+                                                    </representedOrganization>
+                                                </assignedEntity>
+                                            </representedOrganization>
+                                        </assignedEntity>
+                                    </author>
+                                </controlActEvent>
+                            </subjectOf2>
+                        </relatedInvestigation>
+                    </outboundRelationship>
+                    <outboundRelationship typeCode="SPRT">
+                        <relatedInvestigation classCode="INVSTG" moodCode="EVN">
+                            <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.22" codeSystemVersion="2.0"
+                                  displayName="initialReport"/>
+                            <subjectOf2 typeCode="SUBJ">
+                                <controlActEvent classCode="CACT" moodCode="EVN">
+                                    <author typeCode="AUT">
+                                        <assignedEntity classCode="ASSIGNED">
+                                            <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.3"
+                                                  codeSystemVersion="2.0" displayName="Other"/>
+                                        </assignedEntity>
+                                    </author>
+                                </controlActEvent>
+                            </subjectOf2>
+                        </relatedInvestigation>
+                    </outboundRelationship>
+                    <subjectOf1 typeCode="SUBJ">
+                        <controlActEvent classCode="CACT" moodCode="EVN">
+                            <author typeCode="AUT">
+                                <assignedEntity classCode="ASSIGNED">
+                                    <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.7" codeSystemVersion="2.0"
+                                          displayName="Pharmaceutical company"/>
+                                    <addr>
+                                        <streetAddressLine>Unknown</streetAddressLine>
+                                        <city>Unknown</city>
+                                        <state>Unknown</state>
+                                        <postalCode>Unknown</postalCode>
+                                    </addr>
+                                    <telecom value="mailto:Senagala.Kullayappa@syneoshealth.com"/>
+                                    <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+                                        <name>
+                                            <given>Kullayappa</given>
+                                            <family>Senagala</family>
+                                        </name>
+                                        <asLocatedEntity classCode="LOCE">
+                                            <location classCode="COUNTRY" determinerCode="INSTANCE">
+                                                <code code="US" codeSystem="1.0.3166.1.2.2" displayName="United States"/>
+                                            </location>
+                                        </asLocatedEntity>
+                                    </assignedPerson>
+                                    <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <assignedEntity classCode="ASSIGNED">
+                                            <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                                <name>PTY-011</name>
+                                            </representedOrganization>
+                                        </assignedEntity>
+                                    </representedOrganization>
+                                </assignedEntity>
+                            </author>
+                        </controlActEvent>
+                    </subjectOf1>
+                    <subjectOf2 typeCode="SUBJ">
+                        <investigationCharacteristic classCode="OBS" moodCode="EVN">
+                            <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.23" codeSystemVersion="2.0"
+                                  displayName="ichReportType"/>
+                            <value code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.2" codeSystemVersion="2.0"
+                                   displayName="Spontaneous" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                                   xsi:type="CE"/>
+                        </investigationCharacteristic>
+                    </subjectOf2>
+                    <subjectOf2 typeCode="SUBJ">
+                        <investigationCharacteristic classCode="OBS" moodCode="EVN">
+                            <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.23" codeSystemVersion="2.0"
+                                  displayName="otherCaseIds"/>
+                            <value value="false" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="BL"/>
+                        </investigationCharacteristic>
+                    </subjectOf2>
+                </investigationEvent>
+            </subject>
+        </controlActProcess>
+    </PORR_IN049016UV>
+
+    <receiver typeCode="RCV">
+        <device classCode="DEV" determinerCode="INSTANCE">
+            <id extension="PTY-000" root="2.16.840.1.113883.3.989.2.1.3.14"/>
+        </device>
+    </receiver>
+    <sender typeCode="SND">
+        <device classCode="DEV" determinerCode="INSTANCE">
+            <id extension="PTY-011" root="2.16.840.1.113883.3.989.2.1.3.13"/>
+        </device>
+    </sender>
+</MCCI_IN200100UV01>

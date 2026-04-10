@@ -1,0 +1,958 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ichicsr lang="en">
+	<ichicsrmessageheader>
+		<messagetype>ichicsr</messagetype>
+		<messageformatversion>2.1</messageformatversion>
+		<messageformatrelease>2.0</messageformatrelease>
+		<messagenumb>235rsdvfdvfd</messagenumb>
+		<messagesenderidentifier>PTY-012</messagesenderidentifier>
+		<messagereceiveridentifier>PTY-000</messagereceiveridentifier>
+		<messagedateformat>204</messagedateformat>
+		<messagedate>20210930154008</messagedate>
+	</ichicsrmessageheader>
+	<safetyreport>
+		<safetyreportversion>1</safetyreportversion>
+		<safetyreportid>US-PFIZER INC-202101196331</safetyreportid>
+		<primarysourcecountry>US</primarysourcecountry>
+		<occurcountry>US</occurcountry>
+		<transmissiondateformat>102</transmissiondateformat>
+		<transmissiondate>20210930</transmissiondate>
+		<reporttype>2</reporttype>
+		<serious>1</serious>
+		<seriousnessdeath>2</seriousnessdeath>
+		<seriousnesslifethreatening>2</seriousnesslifethreatening>
+		<seriousnesshospitalization>1</seriousnesshospitalization>
+		<seriousnessdisabling>2</seriousnessdisabling>
+		<seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+		<seriousnessother>1</seriousnessother>
+		<receivedateformat>102</receivedateformat>
+		<receivedate>20210908</receivedate>
+		<receiptdateformat>102</receiptdateformat>
+		<receiptdate>20210924</receiptdate>
+		<additionaldocument>2</additionaldocument>
+		<documentlist>12b7</documentlist>
+		<fulfillexpeditecriteria>1</fulfillexpeditecriteria>
+		<authoritynumb>GB-MHRA-TPP19184962C7812074YC1637335100774</authoritynumb>
+		<companynumb>US-PTY-000-2021TUS056295</companynumb>
+		<duplicate>1</duplicate>
+
+		<medicallyconfirm>1</medicallyconfirm>
+		
+		<reportduplicate>
+			<duplicatesource>PTY-000</duplicatesource>
+			<duplicatenumb>US-PTY-000-2021TUS056295</duplicatenumb>
+		</reportduplicate>
+		<reportduplicate>
+			<duplicatesource>MLMSERVICE</duplicatesource>
+			<duplicatenumb>US-MLMSERVICE-20210921-3118675-1</duplicatenumb>
+		</reportduplicate>
+		<reportduplicate>
+			<duplicatesource>MLMSERVICE</duplicatesource>
+			<duplicatenumb>3118693</duplicatenumb>
+			</reportduplicate>
+		<linkedreport>
+		<linkreportnumb>CA-ASTRAZENECA- 2018SE94362</linkreportnumb>
+		</linkedreport>
+		
+		
+		
+		<primarysource>
+			<reportergivename>Sanchit</reportergivename>
+			<reportermiddlename>V</reportermiddlename>
+			<reporterfamilyname>Kundal</reporterfamilyname>
+			<reporterorganization>Maimonides Medical Center</reporterorganization>
+			<reporterdepartment>Department of Internal Medicine</reporterdepartment>
+			<reporterstreet>4802, 10th Avenue</reporterstreet>
+			<reportercity>Brooklyn</reportercity>
+			<reporterstate>NY</reporterstate>
+			<reporterpostcode>11219</reporterpostcode>
+			<reportercountry>US</reportercountry>
+			<qualification>3</qualification>
+			<literaturereference>Kundal, S.. Seizure and delirium secondary to carboplatin and pantoprazole therapy-induced hypomagnesemia in a cancer patient.. Clinical Case Reports. 2021;9(8):10.1002/ccr3.4572</literaturereference>
+		</primarysource>
+		<sender>
+			<sendertype>1</sendertype>
+			<senderorganization>PTY-003</senderorganization>
+			<senderdepartment>Global Pharmacovigilance Office</senderdepartment>
+			<sendertitle>Country Sa</sendertitle>
+			<sendergivename>Lin</sendergivename>
+			<senderfamilyname>Cong</senderfamilyname>
+			<senderstreetaddress>Pfizer, Inc. 100 Route 206 North</senderstreetaddress>
+			<sendercity>Peapack</sendercity>
+			<senderstate>NJ</senderstate>
+			<senderpostcode>07977</senderpostcode>
+			<sendercountrycode>US</sendercountrycode>
+			<senderemailaddress>LGMB@Pfizer.com</senderemailaddress>
+		</sender>
+		<receiver>
+			<receivertype>6</receivertype>
+			<receiverorganization>PTY-000</receiverorganization>
+			<receivertitle>Mrs</receivertitle>
+			<receivergivename>Veronique</receivergivename>
+			<receivermiddlename>F.</receivermiddlename>
+			<receiverfamilyname>Kugener, MD</receiverfamilyname>
+			<receiverstreetaddress>40 Landsdowne Street</receiverstreetaddress>
+			<receivercity>Cambridge</receivercity>
+			<receiverstate>MA</receiverstate>
+			<receiverpostcode>02139</receiverpostcode>
+			<receivercountrycode>US</receivercountrycode>
+			<receivertel>6174441529</receivertel>
+			<receiveremailaddress>DSSLicensing@Pfizer.com</receiveremailaddress>
+		</receiver>
+		<patient>
+<patientinitial>miss</patientinitial>
+			<patientgpmedicalrecordnumb>pmrn 102030405060708</patientgpmedicalrecordnumb>
+			<patientspecialistrecordnumb>pslrn 12345678987654</patientspecialistrecordnumb>
+			<patienthospitalrecordnumb>phrn 112233445566778</patienthospitalrecordnumb>
+			<patientinvestigationnumb>pin 988776655443322</patientinvestigationnumb>
+			<patientbirthdateformat>102</patientbirthdateformat>
+			<patientbirthdate>19970303</patientbirthdate>
+			<patientonsetage>23</patientonsetage>
+			<patientonsetageunit>801</patientonsetageunit>
+			<gestationperiod>2</gestationperiod>
+			<gestationperiodunit>810</gestationperiodunit>
+			<patientagegroup>5</patientagegroup>
+			<patientweight>65</patientweight>
+			<patientheight>125</patientheight>
+			<patientsex>2</patientsex>
+			<lastmenstrualdateformat>102</lastmenstrualdateformat>
+			<patientlastmenstrualdate>19970417</patientlastmenstrualdate>
+			<patientmedicalhistorytext>patient has a history of diabetes, heart disease, and asthma.  patient was hospitalized for insulin shock in 1994 for 2 weeks.  despite doctor's warnings, patient continues to smoke and does not exercise regularly.  a proper diet would help tremendously.  patient has a history of mental illness in the family.  patient was institutionalized for mild depression in 1990 for eight months.  depression is being treated with prescription drugs.  patient has never been hospitalized for severe asthma.</patientmedicalhistorytext>
+			<resultstestsprocedures> blood glucose was 227 mg/dl and the glucose tolerance test was consistent with diabetes.  Serum electrolytes indicated that the patient was not hyperosmotic.  Urinalysis was 4+ glucose, 3+protein, with no RBC or WBC.</resultstestsprocedures>
+			<medicalhistoryepisode>
+				<patientepisodenamemeddraversion>24</patientepisodenamemeddraversion>
+				<patientepisodename>dermatitis medicamentosa</patientepisodename>
+				<patientmedicalstartdateformat>102</patientmedicalstartdateformat>
+				<patientmedicalstartdate>19970101</patientmedicalstartdate>
+				<patientmedicalcontinue>3</patientmedicalcontinue>
+				<patientmedicalenddateformat>102</patientmedicalenddateformat>
+				<patientmedicalenddate>19970304</patientmedicalenddate>
+				<patientmedicalcomment>patient's blood pressure medicine reacted adversely with asthma medicine, patient stopped breathing. </patientmedicalcomment>
+				
+			</medicalhistoryepisode>
+			<medicalhistoryepisode>
+				<patientepisodenamemeddraversion>24</patientepisodenamemeddraversion>
+				<patientepisodename>apnea</patientepisodename>
+				<patientmedicalstartdateformat>610</patientmedicalstartdateformat>
+				<patientmedicalstartdate>199703</patientmedicalstartdate>
+				<patientmedicalcontinue>2</patientmedicalcontinue>
+				<patientmedicalenddateformat>610</patientmedicalenddateformat>
+				<patientmedicalenddate>199703</patientmedicalenddate>
+				<patientmedicalcomment>patient's blood pressure medicine reacted adversely with asthma medicine, patient stopped breathing.</patientmedicalcomment>
+				
+			</medicalhistoryepisode>
+						<medicalhistoryepisode>
+				<patientepisodenamemeddraversion>24</patientepisodenamemeddraversion>
+				<patientepisodename>Fever</patientepisodename>
+				<patientmedicalstartdateformat>602</patientmedicalstartdateformat>
+				<patientmedicalstartdate>1997</patientmedicalstartdate>
+				<patientmedicalcontinue>2</patientmedicalcontinue>
+				<patientmedicalenddateformat>602</patientmedicalenddateformat>
+				<patientmedicalenddate>1997</patientmedicalenddate>
+				<patientmedicalcomment>patient's blood pressure medicine reacted adversely with asthma medicine, patient stopped breathing.</patientmedicalcomment>
+				
+			</medicalhistoryepisode>
+			<patientpastdrugtherapy>
+				<patientdrugname>Wonder Drug CA</patientdrugname>
+				<patientdrugstartdateformat>102</patientdrugstartdateformat>
+				<patientdrugstartdate>19970103</patientdrugstartdate>
+				<patientdrugenddateformat>102</patientdrugenddateformat>
+				<patientdrugenddate>19970313</patientdrugenddate>
+				<patientindicationmeddraversion>24</patientindicationmeddraversion>
+				<patientdrugindication>suffered an asthma attack due to an allergic reaction to blood pressure medicine. breathing stopped.</patientdrugindication>
+				<patientdrgreactionmeddraversion>24</patientdrgreactionmeddraversion>
+				<patientdrugreaction>asthma nos</patientdrugreaction>
+			</patientpastdrugtherapy>
+			<patientpastdrugtherapy>
+				<patientdrugname>anti-coagulant, anti-inflammatory.  name: cardiophalopitustracin, ampm.</patientdrugname>
+				<patientdrugstartdateformat>610</patientdrugstartdateformat>
+				<patientdrugstartdate>199710</patientdrugstartdate>
+				<patientdrugenddateformat>610</patientdrugenddateformat>
+				<patientdrugenddate>199710</patientdrugenddate>
+				<patientindicationmeddraversion>24</patientindicationmeddraversion>
+				<patientdrugindication>hypertension nos</patientdrugindication>
+				<patientdrgreactionmeddraversion>24</patientdrgreactionmeddraversion>
+				<patientdrugreaction>asthma aggravated</patientdrugreaction>
+			</patientpastdrugtherapy>
+						<patientpastdrugtherapy>
+				<patientdrugname>NINLARO</patientdrugname>
+				<patientdrugstartdateformat>602</patientdrugstartdateformat>
+				<patientdrugstartdate>1997</patientdrugstartdate>
+				<patientdrugenddateformat>602</patientdrugenddateformat>
+				<patientdrugenddate>1997</patientdrugenddate>
+				<patientindicationmeddraversion>24</patientindicationmeddraversion>
+				<patientdrugindication>Headache</patientdrugindication>
+				<patientdrgreactionmeddraversion>24</patientdrgreactionmeddraversion>
+				<patientdrugreaction>asthma aggravated</patientdrugreaction>
+			</patientpastdrugtherapy>
+			<patientdeath>
+				<patientdeathdateformat>102</patientdeathdateformat>
+				<patientdeathdate>19970305</patientdeathdate>
+				<patientautopsyyesno>1</patientautopsyyesno>
+				<patientdeathcause>
+					<patientdeathreportmeddraversion>24</patientdeathreportmeddraversion>
+					<patientdeathreport>ventricular fibrillation</patientdeathreport>
+				</patientdeathcause>
+				<patientdeathcause>
+					<patientdeathreportmeddraversion>24</patientdeathreportmeddraversion>
+					<patientdeathreport>cardiomyopathy acute</patientdeathreport>
+				</patientdeathcause>
+				<patientautopsy>
+					<patientdetermautopsmeddraversion>24</patientdetermautopsmeddraversion>
+					<patientdetermineautopsy>Hypersensitivity nos</patientdetermineautopsy>
+				</patientautopsy>
+				<patientautopsy>
+					<patientdetermautopsmeddraversion>24</patientdetermautopsmeddraversion>
+					<patientdetermineautopsy>respiratory arrest (exc neonatal)</patientdetermineautopsy>
+				</patientautopsy>
+			</patientdeath>
+			<parent>
+				<parentidentification>rac</parentidentification>
+				<parentbirthdateformat>102</parentbirthdateformat>
+				<parentbirthdate>19700323</parentbirthdate>
+				<parentage>53</parentage>
+				<parentageunit>801</parentageunit>
+				<parentlastmenstrualdateformat>102</parentlastmenstrualdateformat>
+				<parentlastmenstrualdate>19970301</parentlastmenstrualdate>
+				<parentweight>57</parentweight>
+				<parentheight>130</parentheight>
+				<parentsex>2</parentsex>
+				<parentmedicalrelevanttext>parents have a history of asthma and heart disease.  mother has been hospitalized numerous times for allergic reactions to medication. parents have a history of asthma and heart disease.  mother has been hospitalized numerous times for allergic reactions to medication. parents have a history of asthma and heart disease.  mother has been father died of heart failure at age 45.  history.</parentmedicalrelevanttext>
+				<parentmedicalhistoryepisode>
+					<parentmdepisodemeddraversion>24.0</parentmdepisodemeddraversion>
+					<parentmedicalepisodename>myocardial infarction</parentmedicalepisodename>
+					<parentmedicalstartdateformat>102</parentmedicalstartdateformat>
+					<parentmedicalstartdate>19960102</parentmedicalstartdate>
+					<parentmedicalcontinue>3</parentmedicalcontinue>
+					<parentmedicalenddateformat>102</parentmedicalenddateformat>
+					<parentmedicalenddate>19960404</parentmedicalenddate>
+					<parentmedicalcomment>patient's blood pressure medicine reacted adversely with asthma medicine, patient stopped breathing.</parentmedicalcomment>
+				</parentmedicalhistoryepisode>
+				<parentmedicalhistoryepisode>
+					<parentmdepisodemeddraversion>24.0</parentmdepisodemeddraversion>
+					<parentmedicalepisodename>sudden death unexplained</parentmedicalepisodename>
+					<parentmedicalstartdateformat>610</parentmedicalstartdateformat>
+					<parentmedicalstartdate>199501</parentmedicalstartdate>
+					<parentmedicalcontinue>2</parentmedicalcontinue>
+					<parentmedicalenddateformat>610</parentmedicalenddateformat>
+					<parentmedicalenddate>199501</parentmedicalenddate>
+					<parentmedicalcomment>patient's blood pressure medicine reacted adversely with asthma medicine, patient stopped breathing.</parentmedicalcomment>
+				</parentmedicalhistoryepisode>
+				<parentmedicalhistoryepisode>
+					<parentmdepisodemeddraversion>24.0</parentmdepisodemeddraversion>
+					<parentmedicalepisodename>sudden death unexplained</parentmedicalepisodename>
+					<parentmedicalstartdateformat>602</parentmedicalstartdateformat>
+					<parentmedicalstartdate>1995</parentmedicalstartdate>
+					<parentmedicalcontinue>1</parentmedicalcontinue>
+					<parentmedicalenddateformat>610</parentmedicalenddateformat>
+					<parentmedicalenddate>1995</parentmedicalenddate>
+					<parentmedicalcomment>patient's blood pressure medicine reacted adversely with asthma medicine, patient stopped breathing.</parentmedicalcomment>
+				</parentmedicalhistoryepisode>
+				<parentpastdrugtherapy>
+					<parentdrugname>Minty Toothpaste US</parentdrugname>
+					<parentdrugstartdateformat>102</parentdrugstartdateformat>
+					<parentdrugstartdate>19960411</parentdrugstartdate>
+					<parentdrugenddateformat>102</parentdrugenddateformat>
+					<parentdrugenddate>19961019</parentdrugenddate>
+					<parentdrgindicationmeddraversion>24.0</parentdrgindicationmeddraversion>
+					<parentdrugindication>glomerulonephritis membranous</parentdrugindication>
+					<parentdrgreactionmeddraversion>24.0</parentdrgreactionmeddraversion>
+					<parentdrugreaction>hypersensitivity nos</parentdrugreaction>
+				</parentpastdrugtherapy>
+				<parentpastdrugtherapy>
+					<parentdrugname>NINLARO</parentdrugname>
+					<parentdrugstartdateformat>610</parentdrugstartdateformat>
+					<parentdrugstartdate>199511</parentdrugstartdate>
+					<parentdrugenddateformat>610</parentdrugenddateformat>
+					<parentdrugenddate>199602</parentdrugenddate>
+					<parentdrgindicationmeddraversion>24.0</parentdrgindicationmeddraversion>
+					<parentdrugindication>Henoch-Shonlein Purpura</parentdrugindication>
+					<parentdrgreactionmeddraversion>24.0</parentdrgreactionmeddraversion>
+					<parentdrugreaction>asthma attack, bronchial tubes constricted, cut off breathing. reacted with blood pressure medicine.</parentdrugreaction>
+				</parentpastdrugtherapy>
+				<parentpastdrugtherapy>
+					<parentdrugname>Wonder Drug CA</parentdrugname>
+					<parentdrugstartdateformat>602</parentdrugstartdateformat>
+					<parentdrugstartdate>1995</parentdrugstartdate>
+					<parentdrugenddateformat>602</parentdrugenddateformat>
+					<parentdrugenddate>1996</parentdrugenddate>
+					<parentdrgindicationmeddraversion>24.0</parentdrgindicationmeddraversion>
+					<parentdrugindication>Henoch-Shonlein Purpura</parentdrugindication>
+					<parentdrgreactionmeddraversion>24.0</parentdrgreactionmeddraversion>
+					<parentdrugreaction>asthma attack, bronchial tubes constricted, cut off breathing. reacted with blood pressure medicine.</parentdrugreaction>
+				</parentpastdrugtherapy>
+			</parent>
+			<reaction>
+				<primarysourcereaction>Hypomagnesemia</primarysourcereaction>
+				<reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+				<reactionmeddrallt>10021028</reactionmeddrallt>
+				<reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+				<reactionmeddrapt>Hypomagnesaemia</reactionmeddrapt>
+				<termhighlighted>3</termhighlighted>
+				<reactionoutcome>6</reactionoutcome>
+			</reaction>
+			<reaction>
+				<primarysourcereaction>Seizure</primarysourcereaction>
+				<reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+				<reactionmeddrallt>10039906</reactionmeddrallt>
+				<reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+				<reactionmeddrapt>Seizure</reactionmeddrapt>
+				<reactionoutcome>1</reactionoutcome>
+			</reaction>
+			<reaction>
+				<primarysourcereaction>hypocalcemia</primarysourcereaction>
+				<reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+				<reactionmeddrallt>10020949</reactionmeddrallt>
+				<reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+				<reactionmeddrapt>Hypocalcaemia</reactionmeddrapt>
+				<reactionoutcome>6</reactionoutcome>
+			</reaction>
+			<reaction>
+				<primarysourcereaction>hypokalemia</primarysourcereaction>
+				<reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+				<reactionmeddrallt>10021018</reactionmeddrallt>
+				<reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+				<reactionmeddrapt>Hypokalaemia</reactionmeddrapt>
+				<reactionoutcome>6</reactionoutcome>
+			</reaction>
+			<test>
+				<testname>Alanine aminotransferase</testname>
+				<testresult>31</testresult>
+				<testunit>[iU]/L</testunit>
+				<lowtestrange>6</lowtestrange>
+				<hightestrange>47</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Anion gap</testname>
+				<testresult>19</testresult>
+				<testunit>mmol/L</testunit>
+				<lowtestrange>3</lowtestrange>
+				<hightestrange>11</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Aspartate aminotransferase</testname>
+				<testresult>28</testresult>
+				<testunit>[iU]/L</testunit>
+				<lowtestrange>10</lowtestrange>
+				<hightestrange>33</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Alk phos</testname>
+				<testresult>71</testresult>
+				<testunit>[iU]/L</testunit>
+				<lowtestrange>36</lowtestrange>
+				<hightestrange>112</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Bicarbonate</testname>
+				<testresult>19</testresult>
+				<testunit>mmol/L</testunit>
+				<lowtestrange>23</lowtestrange>
+				<hightestrange>32</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Bilirubin total</testname>
+				<testresult>0.2</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>0.2</lowtestrange>
+				<hightestrange>1.4</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Calcium</testname>
+				<testresult>6.1</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>8.2</lowtestrange>
+				<hightestrange>10.1</hightestrange>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Calcium</testname>
+				<testresult>6.82</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>8.2</lowtestrange>
+				<hightestrange>10.1</hightestrange>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Chloride</testname>
+				<testresult>106</testresult>
+				<testunit>mmol/L</testunit>
+				<lowtestrange>93</lowtestrange>
+				<hightestrange>105</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Creatinine</testname>
+				<testresult>0.9</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>0.3</lowtestrange>
+				<hightestrange>1.1</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Blood culture</testname>
+				<testresult>sepsis screen was unremarkable</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Lactic acid</testname>
+				<testresult>5.9</testresult>
+				<testunit>mmol/L</testunit>
+				<lowtestrange>0.5</lowtestrange>
+				<hightestrange>1.4</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Serum magnesium</testname>
+				<testresult>0.7</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>1.6</lowtestrange>
+				<hightestrange>2.2</hightestrange>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Serum magnesium</testname>
+				<testresult>1.0</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>1.6</lowtestrange>
+				<hightestrange>2.2</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Serum magnesium</testname>
+				<testresult>1.3</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>1.6</lowtestrange>
+				<hightestrange>2.2</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Serum magnesium</testname>
+				<testresult>1.4</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>1.6</lowtestrange>
+				<hightestrange>2.2</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Phosphorus</testname>
+				<testresult>2.6</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>2.2</lowtestrange>
+				<hightestrange>5.5</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Potassium</testname>
+				<testresult>3.5</testresult>
+				<testunit>mmol/L</testunit>
+				<lowtestrange>3.4</lowtestrange>
+				<hightestrange>4.8</hightestrange>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Sodium</testname>
+				<testresult>138</testresult>
+				<testunit>mmol/L</testunit>
+				<lowtestrange>135</lowtestrange>
+				<hightestrange>149</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Blood test</testname>
+				<testresult>significant for pancytopenia</testresult>
+				<testunit>mg/dL</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>BUN</testname>
+				<testresult>9</testresult>
+				<testunit>mg/dL</testunit>
+				<lowtestrange>7</lowtestrange>
+				<hightestrange>21</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Body temperature</testname>
+				<testresult>afebrile</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Chest X-ray</testname>
+				<testresult>sepsis screen was unremarkable</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Computerised tomogram head</testname>
+				<testresult>unremarkable</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Electroencephalogram</testname>
+				<testresult>mild-to- moderate diffuse cerebral dysfunction</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Electroencephalogram</testname>
+				<testresult>unknown results</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>General physical condition</testname>
+				<testresult>within normal limits</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Investigation NOS</testname>
+				<testresult>drowsy but oriented to time, place, and person.</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Investigation NOS</testname>
+				<testresult>patient had been confused right after the seizure</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Investigation NOS</testname>
+				<testresult>did not have any sensory or motor neurodeficits</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Investigation</testname>
+				<testresult>mild-to- moderate diffuse cerebral dysfunction th</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Investigation</testname>
+				<testresult>significant for hypocalcemia and borderline hypoka</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Magnetic resonance imaging head</testname>
+				<testresult>unremarkable</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Mini mental status examination</testname>
+				<testresult>began to improve significantly</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Neurological examination</testname>
+				<testresult>unremarkable with no focal sensory or motor</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Neurological examination</testname>
+				<testresult>did not change</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Neurological examination</testname>
+				<testresult>did not reveal any neck rigidity or positive</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Physical examination</testname>
+				<testresult>generalized weakness with 3/5 strength in all four</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Urinalysis</testname>
+				<testresult>his sepsis screen was unremarkable</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>2</moreinformation>
+			</test>
+			<test>
+				<testname>Urine electrolytes</testname>
+				<testresult>Urinary electrolytes revealed high</testresult>
+				<testunit>[iU]/L</testunit>
+				<moreinformation>1</moreinformation>
+			</test>
+			<test>
+				<testname>Urine magnesium</testname>
+				<testresult>24.93</testresult>
+				<testunit>%</testunit>
+				<hightestrange>3</hightestrange>
+				<moreinformation>2</moreinformation>
+			</test>
+			<drug>
+				<drugcharacterization>1</drugcharacterization>
+				<obtaindrugcountry>US</obtaindrugcountry>
+				<drugauthorizationcountry>US</drugauthorizationcountry>
+				<drugauthorizationholder>Pfizer, Inc.</drugauthorizationholder>
+				<drugdosagetext>UNK</drugdosagetext>
+				<drugadministrationroute>048</drugadministrationroute>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10066874</drugindication>
+				<actiondrug>1</actiondrug>
+				<activesubstance>
+					<activesubstancename>PANTOPRAZOLE</activesubstancename>
+				</activesubstance>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+			</drug>
+			<drug>
+				<drugcharacterization>1</drugcharacterization>
+				<obtaindrugcountry>US</obtaindrugcountry>
+				<drugauthorizationcountry>US</drugauthorizationcountry>
+				<drugauthorizationholder>Pfizer, Inc.</drugauthorizationholder>
+				<drugdosagetext>UNK</drugdosagetext>
+				<drugadministrationroute>065</drugadministrationroute>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10061758</drugindication>
+				<actiondrug>5</actiondrug>
+				<activesubstance>
+					<activesubstancename>CARBOPLATIN</activesubstancename>
+				</activesubstance>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+			</drug>
+			<drug>
+				<drugcharacterization>1</drugcharacterization>
+				<obtaindrugcountry>US</obtaindrugcountry>
+				<drugauthorizationcountry>US</drugauthorizationcountry>
+				<drugauthorizationholder>Pfizer, Inc.</drugauthorizationholder>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10041849</drugindication>
+				<actiondrug>5</actiondrug>
+				<activesubstance>
+					<activesubstancename>CARBOPLATIN</activesubstancename>
+				</activesubstance>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+			</drug>
+			<drug>
+				<drugcharacterization>1</drugcharacterization>
+				<obtaindrugcountry>US</obtaindrugcountry>
+				<drugauthorizationcountry>US</drugauthorizationcountry>
+				<drugauthorizationholder>Pfizer, Inc.</drugauthorizationholder>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10041865</drugindication>
+				<actiondrug>5</actiondrug>
+				<activesubstance>
+					<activesubstancename>CARBOPLATIN</activesubstancename>
+				</activesubstance>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PRIMARY SOURCE REPORTER</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021018</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10039906</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10020949</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+				<drugreactionrelatedness>
+					<drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+					<drugreactionasses>10021028</drugreactionasses>
+					<drugassessmentsource>PHARMACEUTICAL COMPANY</drugassessmentsource>
+					<drugassessmentmethod>Global Introspection</drugassessmentmethod>
+					<drugresult>N/A</drugresult>
+				</drugreactionrelatedness>
+			</drug>
+			<drug>
+				<drugcharacterization>2</drugcharacterization>
+				<medicinalproduct>ABRAXANE</medicinalproduct>
+				<drugdosagetext>UNK</drugdosagetext>
+				<drugadministrationroute>065</drugadministrationroute>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10061758</drugindication>
+				<activesubstance>
+					<activesubstancename>PACLITAXEL ALBUMIN</activesubstancename>
+				</activesubstance>
+			</drug>
+			<drug>
+				<drugcharacterization>2</drugcharacterization>
+				<medicinalproduct>ABRAXANE</medicinalproduct>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10041865</drugindication>
+				<activesubstance>
+					<activesubstancename>PACLITAXEL ALBUMIN</activesubstancename>
+				</activesubstance>
+			</drug>
+			<drug>
+				<drugcharacterization>2</drugcharacterization>
+				<medicinalproduct>ABRAXANE</medicinalproduct>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10041849</drugindication>
+				<activesubstance>
+					<activesubstancename>PACLITAXEL ALBUMIN</activesubstancename>
+				</activesubstance>
+			</drug>
+			<drug>
+				<drugcharacterization>2</drugcharacterization>
+				<drugdosagetext>UNK</drugdosagetext>
+				<drugadministrationroute>065</drugadministrationroute>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10061758</drugindication>
+				<activesubstance>
+					<activesubstancename>PEMBROLIZUMAB</activesubstancename>
+				</activesubstance>
+			</drug>
+			<drug>
+				<drugcharacterization>2</drugcharacterization>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10041849</drugindication>
+				<activesubstance>
+					<activesubstancename>PEMBROLIZUMAB</activesubstancename>
+				</activesubstance>
+			</drug>
+			<drug>
+				<drugcharacterization>2</drugcharacterization>
+				<drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+				<drugindication>10041865</drugindication>
+				<activesubstance>
+					<activesubstancename>PEMBROLIZUMAB</activesubstancename>
+				</activesubstance>
+			</drug>
+			<summary>
+				<narrativeincludeclinical>This is a literature report from Clinical Case Reports, 2021,9(8); e04572 based on information received by Pfizer from PTY-000 (manufacturer control number: US-PTY-000-2021TUS056295), license party for Pantoprazole. The full publication has been requested. This literature - spontaneous case was reported in a literature article and describes the occurrence of HYPOMAGNESAEMIA (Hypomagnesemia) in a 62-year-old male who received Pantoprazole unk for Gastroesophageal reflux disease. LITERATURE REFERENCE: Kundal SV, Shum JL, Emeasoba EU, Marcelin M, Shetty VS, Huang T.. Seizure and delirium secondary to carboplatin and pantoprazole therapy-induced hypomagnesemia in a cancer patient. Clinical Case Reports. 2021;9(8):e04572. Co-suspect product included non-company product Carboplatin unk for Chemotherapy. Past medical history included Seizure (had been seizure free for seven years on levetiracetam). Concurrent medical conditions included Squamous cell carcinoma of the tongue, Squamous cell carcinoma of the hypopharynx and Gastroesophageal reflux disease. Concomitant products included Paclitaxel albumin (Abraxane) and Pembrolizumab for Chemotherapy. On Unknown date, pt started Pantoprazole (Oral), at unspecified dose, frequency and Carboplatin (unk route), at unspecified dose, frequency. Onunknown date, pt experienced HYPOMAGNESAEMIA s(seriousness criterion hospitalization). At the time of the report, HYPOMAGNESAEMIA resolved. Initial common lab reports were significant for hypocalcemia (6.1 mg/dL) and borderline hypokalemia (3.5 mg/dL). At this point, due to the pt's recent exposure to platinum-based chemotherapy agent, serum magnesium level was obtained which was low, at 0.7 mg/dL. This hypomagnesemia with existing hypocalcemia and borderline hypokalemia pointed toward severe symptomatic magnesium deficiency. Despite aggressive electrolyte replacement, serum magnesium levels remained close to 1 Meq/L. At this point, it was realized that pt's chronic use of oral pantoprazole was a likely contributor. Urinary electrolytes revealed high magnesium losses and calculated fractional excretion of magnesium in urine was around 25 percent in presence of normal creatinine, blood urea nitrogen, and estimated glomerular filtration rate. This confirmed suspicion for renal wasting of magnesium secondary to recent carboplatin exposure since the pt was not taking any other medication which would cause loss of magnesium in urine. On day one of the admission pt was treated with I.V levetiracetam along with aggressive repletion of electrolytes. Two grams of magnesium sulfate (MgSo4) was administered I.V. immediately after discovering pt's hypomagnesemia. However, next day repeat serum levels of Mg were still low (1.0 mg/dL) and pt was administered additional 4 g of MgSo4 I.V. along with 800 mg of magnesium oxide via nasogastric tube. By the third day (after 48 h of initial presentation), Mg level improved to 1.3 mg/dL and mental state also began to improve significantly after which the nasogastric tube was discontinued. Apart from magnesium, pt's potassium and calcium were also repleted accordingly. On discharge pt's Mg levels were 1.4 mg/dL and was prescribed 200 mg of magnesium oxide oral supplements to be taken thrice daily per oral and PPI was switched to an H-2 blocker. Pt was also advised to follow-up closely with physician. Pantoprazole (Oral) was withdrawn on an unknown date. For Pantoprazole (Oral), the reporter considered HYPOMAGNESAEMIA (Hypomagnesemia) related. Reporter comment: The reporter's causality assessment was provided as related for the event with pantoprazole and carboplatin therapy. PTY-000 comment: The company assessed the reported serious event of Hypomagnesaemia as possibly related to the company product pantoprazole considering the drug's known safety profile and occurrence of the event during the course of treatment with the drug. Causality is confounded by the co-medication carboplatin.
+
+Pfizer is a marketing authorization holder (MAH)of carboplatin in the country of incidence or the country where the product was purchased (if different). This may be a duplicate report if another MAH of carboplatin has submitted the same report to the regulatory authorities.
+
+Follow-up (21Sep2021): This is a follow-up Literature report from Clinical Case Reports, 2021, vol 9 (8), DOI: 10.1002/ccr3.4572, entitle "Seizure and delirium secondary to carboplatin and pantoprazole therapy-induced hypomagnesemia in a cancer patient".
+
+Here, we shed light on hypomagnesemia which, although commonly seen with cisplatin, is a less common consequence of carboplatin. Deficiency of magnesium, which is involved as a co-factor in more than 300 enzymatic reactions, has wide-ranging effects on the human body and use of platinum-based agents may cause its wasting for up to 6 years after treatment. This derangement can be further aggravated if the patient (pt) is exposed to other agents which cause hypomagnesemia such as proton pump inhibitors. A 62 year old male with recently diagnosed squamous cell carcinoma of the tongue and hypopharynx presented to hospital for a breakthrough seizure at home. The seizure was generalized tonic-clonic type and spontaneously resolved after 1 min. Pt had a known history of seizure disorder and had been seizure free for 7 years on Levetiracetam. Pt had recently started a chemotherapy regimen with carboplatin, abraxane, and pembrolizumab and his first and only session of chemotherapy was 18 days prior to presentation. Apart from seizure disorder, pt also had a history of gastroesophageal reflux disease for which he was taking oral pantoprazole. On initial encounter, pt was drowsy but oriented to time, place, and person. Pt was able to follow simple commands, but had an attention and memory deficit with good registration but poor recall. Also was observed, generalized weakness with 3/5 strength in all four extremities with preserved deep tendon reflexes. Rest of his neurological examination was unremarkable with no focal sensory or motor deficits. Pt was afebrile and other vitals were also within normal limits. As per pt's sister at bedside, pt had been confused right after the seizure for a short interval but was now back to baseline. However, over the next few hours pt developed gradual worsening confusion and agitation which persisted for over 48 h. During this period apart from cognitive faculties, the pt's neurological examination did not change. On presentation, pt's routine laboratory tests were significant for pancytopenia, serum lactic acid of 5.9 mmol/L, serum Bicarbonate of 19 mmol/L, an anion gap of 19, serum calcium of 6.1 mg/dL, (calcium corrected for albumin was 6.82 mg/dL), serum potassium of 3.5 mmol/L, and serum magnesium level of 0.7 mEq/L. Computed tomography of head and magnetic resonance imaging of the brain were unremarkable. Pt was also evaluated with video electroencephalogram (vEEG) for 24 h from presentation which revealed 'mild-to- moderate diffuse cerebral dysfunction that is nonspecific in etiology, but may be seen in the context of toxic-metabolic encephalopathies'. At presentation, the pt was afebrile, without elevated white blood cell count and his sepsis screen was unremarkable which included a urinalysis, a chest X-ray, and blood cultures. Additionally, his neurological examination did not reveal any neck rigidity or positive kerning's sign and at this point, infectious causes were deemed less likely. The fact that he did not have any sensory or motor neurodeficits with unremarkable imaging of the brain helped move the differential away from vascular or structural causes such as cerebrovascular accident or metastasis. Continuous vEEG was laboratory reports were significant for hypocalcemia and borderline hypokalemia. At this point, due to the pt's recent exposure to platinum-based chemotherapy agent, serum magnesium level was obtained which was low, at 0.7 mg/dL. This hypomagnesemia with existing hypocalcemia and borderline hypokalemia pointed toward severe symptomatic magnesium deficiency. Despite aggressive electrolyte replacement, his serum magnesium levels remained close to 1 Meq/L. The next challenge was confirming the etiology of hypomagnesemia, this required investigating for known offending drugs in addition to recent carboplatin exposure. At this point, it was realized that pt's chronic use of oral pantoprazole was a likely contributor. Urinary electrolytes revealed high magnesium losses and calculated fractional excretion of magnesium in urine was around 25% in presence of normal creatinine, blood urea nitrogen, and estimated glomerular filtration rate. This confirmed our suspicion for renal wasting of magnesium secondary to recent carboplatin exposure since the pt was not taking any other medication (such as diuretics or antifungals) which would cause loss of magnesium in urine. On day 1 of the admission pt was treated with I.V levetiracetam along with aggressive repletion of electrolytes. Two grams of Magnesium sulfate (MgSo4) was administered i.v. immediately after discovering pt's hypomagnesemia. However, next day repeat serum levels of Mg were still low (1.0 mg/dL) and pt was administered additional 4 g of MgSo4 i.v along with 800 mg of magnesium oxide via nasogastric tube. By the third day (after 48 h of initial presentation), his Mg level improved to 1.3 mg/dL and his mental state also began to improve significantly after which the nasogastric tube was discontinued. Apart from magnesium, pt's potassium and calcium were also repleted accordingly. On discharge pt's Mg levels were 1.4 mg/dL and he was prescribed 200 mg of magnesium oxide oral supplements to be taken thrice daily per oral and his PPI was switched to an H-2 blocker. Pt was also advised to follow-up closely with his physician. On speaking to the pt 2 months after discharge, we learnt that he was status post his third round of carboplatin-containing chemotherapy and had been seizure free. He was consistently taking his magnesium supplementation and his H-2 blocker. On presentation, our pt had a serum Mg level of 0.7 Meq/L and symptoms are believed to usually manifest when levels fall below 1.2 mg/dL (Approximately equal to 1 Meq/L). However, it is noteworthy that serum Mg levels poorly correlate with actual Mg content of the body and profound intracellular Mg deficit has been seen even with normal serum Mg levels Our pt was also exposed to chronic use of proton pump inhibitors (PPIs) which is another class of drugs known to cause hypomagnesemia. It seems apparent that concurrent exposure to carboplatin and pantoprazole predisposed our pt to severe hypomagnesemia. In fact, concurrent use of cisplatin or carboplatin with a PPI is an independent risk factor for PPI-induced hypomagnesemia. Our pt, who needed acid suppression for his gastroesophageal reflux would have tolerated histamine receptor-2 (H-2) blocker agents better since studies have found no correlation of these agents with hypomagnesemia. Apart from co-administration of two offending agents, the pt was also evaluated for other etiologies of hypomagnesemia which may be classified under 2 major categories: renal or gastrointestinal and no other contributor could be identified. Promptly after discovery of hypomagnesemia, in addition to repletion of magnesium, pt's PPI therapy was halted and instead changed to a H-2 blocker since identification and cessation of offending drugs is an essential component of treating hypomagnesemia. CONCLUSION/HIGHLIGHTS: 1. Magnesium depletion can cause a wide range of serious clinical consequences 2. Carboplatin can cause long lasting, severe symptomatic hypomagnesemia 3. Pts exposed to carboplatin need close follow-up for electrolyte disturbances 4. Concurrent therapy with other offending agents like PPIs can worsen hypomagnesemia 5. Pt may have profound magnesium depletion despite normal serum levels, where low potassium and calcium levels can be important clinical clues.  
+Laboratory values included: hemoglobin (Hb); 8.9; 12.0-16.0 g/dl; White blood cell count (WBC); 3.4; 4.8-10.8 K/ul, Platelet count (Plt); 43; 150-400 k/ul, Lactic acid; 5.9; 0.5-1.4 mmol/L, Sodium; 138; 135-149 mmol/L, Potassium; 3.5; 3.4-4.8 mmol/L, Chloride; 106; 93-105 mmol/L, Bicarbonate; 19; 23-32 mmol/L, Creatinine; 0.9; 0.3-1.1 mg/dL, Blood urea nitrogen (BUN); 9; 7-21 mg/dL, Calcium; 6.1; 8.2-10.1 mg/dL, Magnesium; 0.7; 1.6-2.2 mg/dL, Phosphorus; 2.6; 2.2-5.5 mg/dL, Anion gap; 19; 3-11 mmol/L, Fractional Excretion of Magnesium in urine (FeMg); 24.93% ;&lt;3%, Albumin; 3.1; 3.5-5.2 g/dl, Bilirubin total; 0.2; 0.2-1.4  mg/dL, Aspartate transaminase (AST); 28; 10-33 [iU]/L, Alanine transaminase (ALT); 31; 6-47 [iU]/L, Alkaline phosphatase (Alk Phos); 71; 36-112 [iU]/L and Total serum protein; 5.7; 5.6-7.6 g/dl
+
+Pfizer is a marketing authorization holder of pantoprazole and carboplatin in the country of incidence or the country where the product was purchased (if different). This may be a duplicate report if another MAH of pantoprazole and carboplatin has submitted the same report to the regulatory authorities.
+
+Follow-up (24Sep2021): This is a follow-up literature report received from the European Medicines Agency (EMA) Medical Literature Monitoring (MLM). The MLM number is US-MLMSERVICE-20210921-3118675-1.This case was also detected by Macleods Pharma on 06Sep2021 and transmitted to Eudravigilance on 17Sep2021 with case number US-MACLEODS PHARMA UK LTD-MAC2021032660.  
+
+This case was detected in the medical literature by the EMA MLM Service from Kundal SV, Shum JL, Emeasoba EU, Marcelin M, Shetty VS, Huang T. Seizure and delirium secondary to carboplatin and pantoprazole therapy-induced hypomagnesemia in a cancer patient (pt). Clinical Case Reports. 2021;9:e04572 on 17 Sep 2021.This case was also detected by Macleods Pharma on 06/09/2021 and transmitted to Eudravigilance on 17/09/2021 with case number US-MACLEODS PHARMA UK LTD-MAC2021032660. In accordance with the MLM service duplicate management process, this case is based on that first E2B transmission. This spontaneous case was reported in the medical literature by a physician from the United States and concerns a 62-year-old male pt who experienced serious adverse reactions of hypomagnesemia, hypokalemia, hypocalcemia, generalized tonic-clonic seizure and delirium associated with carboplatin and pantoprazole. The pt, with recently diagnosed squamous cell carcinoma of the tongue and hypopharynx presented to the hospital for a breakthrough seizure at home. The seizure was generalized tonic-clonic type and spontaneously resolved after 1 min. Pt had a known history of seizure disorder and had been seizure free for 7 years on levetiracetam. Pt had recently started a chemotherapy regimen with carboplatin, abraxane, and pembrolizumab and his first and only session of chemotherapy was 18 days prior to presentation. Apart from seizure disorder, pt also had a history of gastroesophageal reflux disease for which he was taking oral pantoprazole. On initial encounter, pt was drowsy but oriented to time, place, and person. Pt was able to follow simple commands, but had an attention and memory deficit with good registration but poor recall. Ggeneralized weakness with 3/5 strength in all four extremities with preserved deep tendon reflexes was also observed. Rest of his neurological examination was unremarkable with no focal sensory or motor deficits. Pt was afebrile and other vitals were also within normal limits. As per pt's sister at bedside, pt had been confused right after the seizure for a short interval but was now back to baseline. However, over the next few hours pt developed gradual worsening confusion and agitation which persisted for over 48 h. During this period apart from cognitive faculties, pt's neurological examination did not change. Investigations On presentation, pt's routine laboratory tests were significant for pancytopenia, serum lactic acid of 5.9 mmol/L, serum Bicarbonate of 19 mmol/L, an anion gap of 19, serum calcium of 6.1 mg/dL, (calcium corrected for albumin was 6.82 mg/dL), serum potassium of 3.5 mmol/L, and serum magnesium level of 0.7 mEq/L. Computed tomography of head and magnetic resonance imaging of the brain were unremarkable. Pt was also evaluated with video electro encephalogram (vEEG) for 24 h from presentation, which revealed 'mild-to-moderate diffuse cerebral dysfunction that is nonspecific in etiology, but may be seen in the context of toxic-metabolic encephalopathies'. Differential diagnoses At presentation, pt was afebrile, without elevated white blood cell count and his sepsis screen was unremarkable which included a urinalysis, a chest X-ray, and blood cultures. Additionally, his neurological examination did not reveal any neck rigidity or positive kerning's sign and at this point, infectious causes were deemed less likely. The fact that he did not have any sensory or motor neurodeficits with unremarkable imaging of the brain helped move the differential away from vascular or structural causes such as cerebrovascular accident or metastasis. Continuous vEEG was utilized to rule out non-convulsive seizures. Initial common laboratory reports were significant for hypocalcemia and borderline hypokalemia. At this point, due to the pt's recent exposure to platinum-based chemotherapy agent, serum magnesium level was obtained which was low, at 0.7 mg/dL. This hypomagnesemia with existing hypocalcemia and borderline hypokalemia pointed toward severe symptomatic magnesium deficiency. Despite aggressive electrolyte replacement, his serum magnesium levels remained close to 1 meq/L. The next challenge was confirming the etiology of hypomagnesemia, this required investigating for known offending drugs in addition to recent carboplatin exposure. At this point, it was realized that pt's chronic use of oral pantoprazole was a likely contributor. Urinary electrolytes revealed high magnesium losses and calculated fractional excretion of magnesium in urine was around 25% in presence of normal creatinine, blood urea nitrogen, and estimated glomerular filtration rate. This confirmed the suspicion for renal wasting of magnesium secondary to recent carboplatin exposure since the pt was not taking any other medication (such as diuretics or antifungals) which would cause loss of magnesium in urine. Treatment and follow-up On day 1 of the admission pt was treated with I.V levetiracetam along with aggressive repletion of electrolytes. Two grams of Magnesium sulfate (MgSo4) was administered i.v. immediately after discovering pt's hypomagnesemia. However, next day repeat serum levels of Mg were still low (1.0 mg/dL) and pt was administered additional 4 g of MgSo4 i.v along with 800 mg of magnesium oxide via nasogastric tube. By the third day (after 48 h of initial presentation), his Mg level improved to 1.3 mg/dL and his mental state also began to improve significantly after which the nasogastric tube was discontinued. Apart from magnesium, pt's potassium and calcium were also repleted accordingly. On discharge pt's Mg levels were 1.4 mg/dL and he was prescribed 200 mg of magnesium oxide oral supplements to be taken thrice daily per oral and his PPI was switched to an H-2 blocker. Pt was also advised to follow-up closely with his physician. On speaking to the pt 2 months after discharge, they learnt that he was status post his third round of carboplatin-containing chemotherapy and had been seizure free. He was consistently taking his magnesium supplementation and his H-2 blocker. 
+
+Pfizer is a marketing authorization holder of pantoprazole, carboplatin in the country of incidence or the country where the product was purchased (if different). This may be a duplicate report if another marketing authorization holder of pantoprazole, carboplatin has submitted the same report to the regulatory authorities.
+
+Receipt Date: 24-SEP-2021 - Safety Receipt Date: 27-SEP-2021</narrativeincludeclinical>
+				<reportercomment>The reporter's causality assessment was provided as related for the event with pantoprazole and carboplatin therapy.</reportercomment>
+				<sendercomment>Based on the information currently available, a possible contributory role of the suspect drugs in the reported serious events cannot be completely ruled out given the known suspect drug profile and/or implied temporal association.  The impact of this report on the benefit/risk profile of the Pfizer product is evaluated as part of Pfizer procedures for safety evaluation, including the review and analysis of aggregate data for adverse events. Any safety concern identified as part of this review, as well as any appropriate action in response, will be promptly notified to Regulatory Authorities, Ethics Committees and Investigators, as appropriate.</sendercomment>
+			</summary>
+		</patient>
+	</safetyreport>
+</ichicsr>

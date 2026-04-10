@@ -1,0 +1,10 @@
+<Question ID="Q1">This inner text ...
+    <Criteria Type="Normal" Source="OEM">
+        <Value Type="0">45.7</Value>
+        <Value Type="100">42.7</Value>
+    </Criteria>
+    <Criteria Type="Impact" Source="OEM">
+        <Value Type="0">45.7</Value>
+        <Value Type="100">42.7</Value>
+    </Criteria>
+</Question>

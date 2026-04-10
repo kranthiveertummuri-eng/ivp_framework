@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="ITriage Suite" parallel="classes" thread-count="3">
+    <test name="ITriage">
+        <groups>
+            <run>
+                <include name="Regression"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.caseintake.inboxitems.ELEM_121554.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_121550.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_121552.*"/>
+        </packages>
+    </test>
+</suite>

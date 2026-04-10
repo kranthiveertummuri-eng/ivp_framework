@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="V7 Smoke" parallel="classes" thread-count="4">
+    <test name="Smoke Test">
+        <groups>
+            <run>
+                <include name="SmokeV7"/>
+                <include name="Smoke"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.*"/>
+        </packages>
+    </test>
+</suite>

@@ -1,0 +1,325 @@
+<ichicsr lang="en">
+  <ichicsrmessageheader>
+    <messagetype>ichicsr</messagetype>
+    <messageformatversion>2.1</messageformatversion>
+    <messageformatrelease>2.0</messageformatrelease>
+    <messagenumb>123243</messagenumb>
+    <messagesenderidentifier>PTY-012</messagesenderidentifier>
+    <messagereceiveridentifier>PTY-000</messagereceiveridentifier>
+    <messagedateformat>204</messagedateformat>
+    <messagedate>20231109055514</messagedate>
+  </ichicsrmessageheader>
+  <safetyreport>
+    <safetyreportversion>1</safetyreportversion>
+    <safetyreportid>US-IQVIA_VAL-20-23-USA-IQVIA-0034795</safetyreportid>
+    <primarysourcecountry>US</primarysourcecountry>
+    <occurcountry>CA</occurcountry>
+    <transmissiondateformat>102</transmissiondateformat>
+    <transmissiondate>20231109</transmissiondate>
+    <reporttype>2</reporttype>
+    <serious>1</serious>
+    <seriousnessdeath>2</seriousnessdeath>
+    <seriousnesslifethreatening>2</seriousnesslifethreatening>
+    <seriousnesshospitalization>2</seriousnesshospitalization>
+    <seriousnessdisabling>2</seriousnessdisabling>
+    <seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+    <seriousnessother>1</seriousnessother>
+    <receivedateformat>102</receivedateformat>
+    <receivedate>20231109</receivedate>
+    <receiptdateformat>102</receiptdateformat>
+    <receiptdate>20231109</receiptdate>
+    <additionaldocument>2</additionaldocument>
+    <documentlist/>
+    <fulfillexpeditecriteria>1</fulfillexpeditecriteria>
+    <companynumb>US-IQVIA_VAL-20-23-USA-IQVIA-0034795</companynumb>
+    <medicallyconfirm>2</medicallyconfirm>
+    <reportduplicate/>
+    <primarysource>
+      <reportertitle>Dr.</reportertitle>
+      <reportergivename>Aryan</reportergivename>
+      <reporterfamilyname>Khan</reporterfamilyname>
+      <reportercountry>FR</reportercountry>
+      <qualification>1</qualification>
+      <studyname>A phase I open label study for IVP Product 1</studyname>
+      <sponsorstudynumb>IVP001</sponsorstudynumb>
+      <observestudytype>3</observestudytype>
+    </primarysource>
+    <sender>
+      <sendertype>6</sendertype>
+      <senderorganization>IVP FDA Test Center</senderorganization>
+      <senderdepartment>Pharma</senderdepartment>
+      <sendertitle>Mr</sendertitle>
+      <sendergivename>Fname</sendergivename>
+      <sendermiddlename>M</sendermiddlename>
+      <senderfamilyname>Laname</senderfamilyname>
+      <senderstreetaddress>Address</senderstreetaddress>
+      <sendercity>BNG</sendercity>
+      <senderstate>Alaska</senderstate>
+      <senderpostcode>12347</senderpostcode>
+      <sendercountrycode>US</sendercountrycode>
+      <sendertel>+1(240)276-0001</sendertel>
+      <sendertelextension>123</sendertelextension>
+      <sendertelcountrycode>91</sendertelcountrycode>
+      <senderfax>1234560000</senderfax>
+      <senderfaxextension>111</senderfaxextension>
+      <senderfaxcountrycode>91</senderfaxcountrycode>
+      <senderemailaddress>party.sm@iqvia.com</senderemailaddress>
+    </sender>
+    <receiver>
+      <receivertype>6</receivertype>
+      <receiverorganization>FDA TEST CENTER NEW</receiverorganization>
+      <receiverdepartment>Pharma</receiverdepartment>
+      <receivertitle>Mr</receivertitle>
+      <receivergivename>Fname</receivergivename>
+      <receivermiddlename>M</receivermiddlename>
+      <receiverfamilyname>Laname</receiverfamilyname>
+      <receiverstreetaddress>Address</receiverstreetaddress>
+      <receivercity>BNG</receivercity>
+      <receiverstate>Alaska</receiverstate>
+      <receiverpostcode>12347</receiverpostcode>
+      <receivercountrycode>US</receivercountrycode>
+      <receivertel>1234567890</receivertel>
+      <receivertelextension>123</receivertelextension>
+      <receivertelcountrycode>91</receivertelcountrycode>
+      <receiverfax>1234560000</receiverfax>
+      <receiverfaxextension>111</receiverfaxextension>
+      <receiverfaxcountrycode>91</receiverfaxcountrycode>
+      <receiveremailaddress>party.sm@iqvia.com</receiveremailaddress>
+    </receiver>
+    <patient>
+      <patientinitial>AR</patientinitial>
+      <patientonsetage>25</patientonsetage>
+      <patientonsetageunit>801</patientonsetageunit>
+      <patientdeath/>
+      <reaction>
+        <primarysourcereaction>Hyperglycemia</primarysourcereaction>
+        <reactionmeddraversionllt>25.0</reactionmeddraversionllt>
+        <reactionmeddrallt>10020639</reactionmeddrallt>
+        <reactionmeddraversionpt>25.0</reactionmeddraversionpt>
+        <reactionmeddrapt>10020635</reactionmeddrapt>
+        <reactionstartdateformat>203</reactionstartdateformat>
+        <reactionstartdate>202311010000</reactionstartdate>
+        <reactionenddateformat>203</reactionenddateformat>
+        <reactionenddate>202311050000</reactionenddate>
+        <reactionduration>5</reactionduration>
+        <reactiondurationunit>804</reactiondurationunit>
+        <reactionoutcome>6</reactionoutcome>
+      </reaction>
+      <drug>
+        <drugcharacterization>1</drugcharacterization>
+        <medicinalproduct>Covishield</medicinalproduct>
+	<obtaindrugcountry>US</obtaindrugcountry>
+        <drugauthorizationnumb></drugauthorizationnumb>
+	<drugauthorizationcountry>US</drugauthorizationcountry>
+        <drugauthorizationholder></drugauthorizationholder>
+        <drugstructuredosagenumb>10</drugstructuredosagenumb>
+        <drugstructuredosageunit>012</drugstructuredosageunit>
+        <drugdosagetext></drugdosagetext>
+	<drugdosageform>Injection (PFT)</drugdosageform>
+        <activesubstance>
+          <activesubstancename></activesubstancename>
+        </activesubstance>
+        <activesubstance>
+          <activesubstancename></activesubstancename>
+        </activesubstance>
+        <activesubstance>
+          <activesubstancename></activesubstancename>
+        </activesubstance>
+        <activesubstance>
+          <activesubstancename></activesubstancename>
+        </activesubstance>
+        <activesubstance>
+          <activesubstancename></activesubstancename>
+        </activesubstance>
+        <activesubstance>
+          <activesubstancename></activesubstancename>
+        </activesubstance>
+        <drugrecurrence>
+          <drugrecuractionmeddraversion>25.0</drugrecuractionmeddraversion>
+          <drugrecuraction>10020639</drugrecuraction>
+        </drugrecurrence>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>25.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020639</drugreactionasses>
+          <drugassessmentsource>Reporter</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Related</drugresult>
+        </drugreactionrelatedness>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>25.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020639</drugreactionasses>
+          <drugassessmentsource>Company</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Certain</drugresult>
+        </drugreactionrelatedness>
+      </drug>
+      <drug>
+        <drugcharacterization>1</drugcharacterization>
+        <medicinalproduct>Vaxzevria</medicinalproduct>
+        <obtaindrugcountry>FR</obtaindrugcountry>
+        <drugauthorizationnumb></drugauthorizationnumb>
+        <drugauthorizationcountry></drugauthorizationcountry>
+        <drugauthorizationholder></drugauthorizationholder>
+	<drugstructuredosagenumb>10</drugstructuredosagenumb>
+        <drugstructuredosageunit>012</drugstructuredosageunit>
+        <drugdosagetext></drugdosagetext>
+        <drugdosageform>Injection (PFT)</drugdosageform>
+        <activesubstance>
+          <activesubstancename>AZ Covid19 Vaccine</activesubstancename>
+        </activesubstance>
+        <drugrecurrence>
+          <drugrecuractionmeddraversion>25.0</drugrecuractionmeddraversion>
+          <drugrecuraction>10020639</drugrecuraction>
+        </drugrecurrence>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>25.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020639</drugreactionasses>
+          <drugassessmentsource>Reporter</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Certain</drugresult>
+        </drugreactionrelatedness>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>25.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020639</drugreactionasses>
+          <drugassessmentsource>Company</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Related</drugresult>
+        </drugreactionrelatedness>
+      </drug>
+      <drug>
+        <drugcharacterization>1</drugcharacterization>
+        <medicinalproduct>IVP Generic 1</medicinalproduct>
+	<obtaindrugcountry>US</obtaindrugcountry>
+        <drugauthorizationnumb></drugauthorizationnumb>
+        <drugauthorizationholder></drugauthorizationholder>
+	<drugstructuredosagenumb>75</drugstructuredosagenumb>
+        <drugstructuredosageunit>002</drugstructuredosageunit>
+        <drugdosagetext></drugdosagetext>
+        <drugdosageform>Tablet</drugdosageform>
+        <activesubstance>
+          <activesubstancename>Agar jelly</activesubstancename>
+        </activesubstance>
+        <activesubstance>
+          <activesubstancename>Balsamic vinegar</activesubstancename>
+        </activesubstance>
+        <activesubstance>
+          <activesubstancename>IVP Ingredient 1</activesubstancename>
+        </activesubstance>
+        <activesubstance>
+          <activesubstancename></activesubstancename>
+        </activesubstance>
+        <activesubstance>
+          <activesubstancename></activesubstancename>
+        </activesubstance>
+        <activesubstance>
+          <activesubstancename></activesubstancename>
+        </activesubstance>
+        <drugrecurrence>
+          <drugrecuractionmeddraversion>25.0</drugrecuractionmeddraversion>
+          <drugrecuraction>10020639</drugrecuraction>
+        </drugrecurrence>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>25.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020639</drugreactionasses>
+          <drugassessmentsource>Reporter</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Related</drugresult>
+        </drugreactionrelatedness>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>25.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020639</drugreactionasses>
+          <drugassessmentsource>Company</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Related</drugresult>
+        </drugreactionrelatedness>
+      </drug>
+      <drug>
+        <drugcharacterization>1</drugcharacterization>
+        <medicinalproduct>Wonder Drug - IT</medicinalproduct>
+        <obtaindrugcountry>IT</obtaindrugcountry>
+        <drugauthorizationnumb></drugauthorizationnumb>
+        <drugauthorizationcountry>IT</drugauthorizationcountry>
+        <drugauthorizationholder></drugauthorizationholder>
+	<drugstructuredosagenumb></drugstructuredosagenumb>
+        <drugstructuredosageunit></drugstructuredosageunit>
+        <drugdosagetext></drugdosagetext>
+	<drugdosageform>Tablet</drugdosageform>
+	<activesubstance>
+          <activesubstancename></activesubstancename>
+        </activesubstance>
+        <drugrecurrence>
+          <drugrecuractionmeddraversion>25.0</drugrecuractionmeddraversion>
+          <drugrecuraction>10020639</drugrecuraction>
+        </drugrecurrence>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>25.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020639</drugreactionasses>
+          <drugassessmentsource>Reporter</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Related</drugresult>
+        </drugreactionrelatedness>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>25.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020639</drugreactionasses>
+          <drugassessmentsource>Company</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Related</drugresult>
+        </drugreactionrelatedness>
+      </drug>
+      <drug>
+        <drugcharacterization>1</drugcharacterization>
+        <medicinalproduct></medicinalproduct>
+        <obtaindrugcountry></obtaindrugcountry>
+        <drugauthorizationnumb></drugauthorizationnumb>
+        <drugauthorizationcountry></drugauthorizationcountry>
+        <drugauthorizationholder></drugauthorizationholder>
+	<drugstructuredosagenumb></drugstructuredosagenumb>
+        <drugstructuredosageunit></drugstructuredosageunit>
+        <drugdosagetext></drugdosagetext>
+	<drugdosageform>Chew</drugdosageform>
+	<activesubstance>
+          <activesubstancename>Flossing Syrup</activesubstancename>
+        </activesubstance>
+        <drugrecurrence>
+          <drugrecuractionmeddraversion>25.0</drugrecuractionmeddraversion>
+          <drugrecuraction>10020639</drugrecuraction>
+        </drugrecurrence>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>25.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020639</drugreactionasses>
+          <drugassessmentsource>Reporter</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Related</drugresult>
+        </drugreactionrelatedness>
+        <drugreactionrelatedness>
+          <drugreactionassesmeddraversion>25.0</drugreactionassesmeddraversion>
+          <drugreactionasses>10020639</drugreactionasses>
+          <drugassessmentsource>Company</drugassessmentsource>
+          <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+          <drugresult>Related</drugresult>
+        </drugreactionrelatedness>
+      </drug>
+      <summary>
+        <narrativeincludeclinical>This post marketing survillance case (20-23-USA-IQVIA-0034776) received on 08-NOV-2023 was reported by a physician, and concerned a patient in United States.
+
+The case describes the occurrence of Hyperglycaemia.
+
+The case concerned a 25 years old patient of unknown gender.
+
+. The product was indicated for {indication}.
+The last dose administered was on an unknown date,. The product was indicated for {indication}.
+The last dose administered was on an unknown date,. The product was indicated for {indication}.
+The last dose administered was on an unknown date,. The product was indicated for {indication}.
+The last dose administered was on an unknown date and. The product was indicated for {indication}.
+The last dose administered was on an unknown date
+
+On 01-NOV-2023 12:00 AM, the patient experienced Hyperglycaemia (described as Hyperglycemia).
+Hyperglycaemia was considered Medically Significant
+
+The event Hyperglycaemia reported for product IVP Product 1, The event Hyperglycaemia reported for product Wonder Drug, The event Hyperglycaemia reported for product IVP Product 1, The event Hyperglycaemia reported for product Cream and The event Hyperglycaemia reported for product PdM UAT MKT Drug 1 had an unknown dechallenge and an unknown rechallenge.
+
+The case was deemed as serious due to it being medically significant.</narrativeincludeclinical>
+      </summary>
+    </patient>
+  </safetyreport>
+</ichicsr>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Intake_Part2" parallel="classes" thread-count="4">
+    <test name="Intake Part 2">
+        <packages>
+            <package name="web.caseintake.intakeitems.archive.*"/>
+            <package name="web.caseintake.intakeitems.buttonavailability.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_8446.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_34681.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_35002.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_40504.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_41603.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_42219.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_42220.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_43643.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_47136.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_49122.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_50459.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_57390.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_59054.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_60812.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_60884.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_64185.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_64204.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_64819.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_65048.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_104710.*"/>
+            <package name="web.caseintake.smoke.as2intake.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_117226.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_123671.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_145590.*"/>
+        </packages>
+    </test>
+</suite>

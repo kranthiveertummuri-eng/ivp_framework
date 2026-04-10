@@ -1,0 +1,20 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="CustomMethodExecution" parallel="classes" thread-count="3">
+    <test name="PickedTestByNames">
+        <method-selectors>
+            <method-selector>
+                <script language="beanshell">
+                    <![CDATA[
+                        String methodRegexp = System.getProperty("methodPattern", ".*");
+                        java.util.regex.Pattern pattern = java.util.regex.Pattern.compile(methodRegexp);
+                        java.util.regex.Matcher matcher = pattern.matcher(method.getName());
+                        return matcher.find();
+                    ]]>
+                </script>
+            </method-selector>
+        </method-selectors>
+        <packages>
+            <package name="web.*"/>
+        </packages>
+    </test>
+</suite>

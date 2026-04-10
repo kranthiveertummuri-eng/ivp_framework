@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Case Intake" parallel="classes" thread-count="3">
+
+    <test name="Regression Test Failures">
+        <packages>
+                        <package name="web.Technetium.CI.DVR.V_8_2.*"/>
+        </packages>
+        <classes>
+<!--            <class name="web.caseintake.intakeitems.ELEM_151695.ManualIntakeDVCTest"></class>-->
+<!--            <class name="web.caseintake.intakeitems.ELEM_150653.VerifyColumnHeadersOnDuplicateSearchTest"></class>-->
+<!--            <class name="web.caseintake.intakeitems.ELEM_153414.VerifyCPAttachmentGridSpecificationsTest"></class>-->
+<!--            <class name="web.caseintake.intakeitems.ELEM_154029.VerifyE2BReprocessForInternalCaseErrorTest"></class>-->
+<!--            <class name="web.caseintake.intakeitems.ELEM_153402.VerifyIntakeColumnsInWorkListsTest"></class>-->
+<!--            <class name="web.caseintake.intakeitems.ELEM_142433.MarkE2BIntakeAsValidTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForPVIDuplicateInboxTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR2EMADuplicateInboxTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR2PlusDuplicateInboxTest"></class>-->
+
+<!--            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2PlusDuplicateInboxAndVerifyACKAndMDNReceivedStatusTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_122590.EMDRNackGenerationDuplicateInboxTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR2FDAMultipleICSRDuplicateTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerPVIMultipleICSRNewCaseTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR2EMAMultipleICSRNewCaseTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR2FDAMultipleICSRNewCaseTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR2PlusMultipleICSRNewCaseTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR3MultipleICSRNewCaseTest"></class>-->
+<!--            <class name="web.caseintake.intakeitems.ELEM_101673.R2FDAMultipleICSRCaseCreationTest"></class>-->
+
+
+<!--            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerPVIMultipleICSRInvalidIntakeTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR2FDAMultipleICSRIntakeInvalidTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR3MultipleICSRIntakeInvalidTest"></class>-->
+<!--            <class name="web.caseintake.intakeitems.ELEM_100089.MarkingR2FDAMultipleIcsrAsSuspectedFollowUpTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_127300.VerifyBPCanadaM1MappingTest"></class>-->
+<!--                        <class name="web.caseintake.inboxitems.ELEM_119878.DateFormatSupportMdyyyyTest"></class>-->
+<!--                        <class name="web.caseintake.inboxitems.ELEM_121554.VerifyITriageForMultipleICSRELEM126132Test"></class>-->
+<!--                        <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR3MultipleICSRDataValidationFailedTest"></class>-->
+<!--                        <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR3MultipleICSRDTDExceptionTest"></class>-->
+<!--                        <class name="web.caseintake.inboxitems.ELEM_118936.NewAckDecodedViewerR2FDAMultipleICSRIntakeInvalidTest"></class>-->
+<!--                        <class name="web.caseintake.inboxitems.ELEM_102150.E2BPartyIDForR3EMACaseFollowUpCreationTest"></class>-->
+<!--                        <class name="web.caseintake.inboxitems.ELEM_141809.VerifyEmailE2BInboxTest"></class>-->
+<!--                        <class name="web.caseintake.inboxitems.ELEM_91681.VerifyACKAndMDNStatusTest"></class>-->
+
+<!--            <class name="web.caseintake.inboxitems.ELEM_143494.VerifyITriageForMultipleICSRDateTimeTest"></class>-->
+<!--            <class name="web.caseintake.intakeitems.ELEM_151695.VerifySimplificationOfIntakeCreationScreenTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_156195.E2BFlowNonPIIUserTest"></class>-->
+
+<!--            <class name="web.caseintake.inboxitems.ELEM_154786.EmailFlowNonPIIUserTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_154775.EmailE2BFlowNonPIIUserTest"></class>-->
+<!--            <class name="web.caseintake.inboxitems.ELEM_154775.EmailE2BFlowPIIUserTest"></class>-->
+        </classes>
+    </test>
+
+</suite>

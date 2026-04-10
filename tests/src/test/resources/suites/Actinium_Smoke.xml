@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Actinium V8 Smoke" parallel="classes" thread-count="4">
+
+
+    <test name="V8 | CI |Verify new fields available in Patient Product History">
+        <classes>
+            <class name="web.actinium.v8.ELEM_153083_Verify_New_Fields_Available_In_Patient_Product_History"></class>
+        </classes>
+    </test>
+
+    <test name="V8 | CI | Validate the presence of fields Dropout Reason and Dose Sequence">
+        <classes>
+            <class name="web.actinium.v8.ELEM_152856_Validate_the_presence_of_fields_Dropout_Reason_and_Dose_Sequence"></class>
+        </classes>
+    </test>
+
+
+    <test name="v8 | CI| Changes to CSR form when event present in Always serious list is encoded">
+        <classes>
+            <class name="web.caseintake.intakeitems.ELEM_158589.ELEM_152516_CI"/>
+        </classes>
+    </test>
+
+    <test name="V8 | CI | Verify New fields are available in Initial  Follow Up section - Initial and Latest Partner Receipt Date ">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158643_Verify_New_Fields_Initial_And_Latest_Partner_Receipt_Date_In_Initial_Follow_Up_Section"/>
+        </classes>
+    </test>
+
+
+    <test name="To verify newly added picklist values in Type of Reportable Event field ">
+        <classes>
+            <class name="web.actinium.v8.ELEM_157797_Validate_the_presence_of_field_Type_of_Reportable_Event"/>
+        </classes>
+    </test>
+
+    <test name="V8 | CI | Verify UI Label changes for fields related to vaccine product">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158454_Verify_UI_Label_Changes_For_Fields_Related_To_Vaccine_Product"/>
+        </classes>
+    </test>
+
+
+    <test name="Verify Non-company suspect products encoded via CPD browser">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158704_Verify_Non_company_suspect_products_encoded_via_CPD_browser"/>
+        </classes>
+    </test>
+
+
+    <test name="Verify new sub-sections - Substance information added on Vaccine CSR form">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158371_Verify_New_sub_sections_Substance_information_added_on_Vaccine_CSR_form"/>
+        </classes>
+    </test>
+
+    <test name="Verify the new fields Vaccination Facility, Vaccination Facility Type, Military Flag under Physician Details">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158489_Verify_New_fields_under_Vaccine_Physician_Details_sub_section"/>
+        </classes>
+    </test>
+
+
+    <test name="V8 | CI |  Vaccines | Very New sub-sections Fields - Product Indication">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158606_Verify_New_sub_sections_Product_Indication_for_Vaccine"/>
+        </classes>
+    </test>
+
+
+    <test name="V8 | CI |  Vaccines | Very New sub-sections Fields - Dosage Information">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158464_Verify_New_sub_sections_Dosage_Information_for_Vaccine"/>
+        </classes>
+    </test>
+    <test name="CI | Verify Fields for New CSR Section | Intermediary Reporter">
+        <classes>
+            <class name="web.actinium.v8.ELEM_157735_Verify_Fields_For_Intermediary_Reporter_Section"/>
+        </classes>
+    </test>
+
+    <test name="CI | Vaccine | Verify UI fields updates for Vaccination details section">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158332_Verify_Fields_Updates_For_Vaccination_Details_Section"/>
+        </classes>
+    </test>
+
+    <test name="CI | Vaccine | Verify new sub section Batch Information">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158372_Verify_New_Sub_Section_Batch_Information"/>
+        </classes>
+    </test>
+
+    <test name="V8 | CI | Verify the presence of field Gender Identification ">
+        <classes>
+            <class name="web.actinium.v8.ELEM_166708_Validate_the_presence_of_field_Gender_Identification_Patient"></class>
+        </classes>
+    </test>
+
+    <test name="Null flavor automation | Case Intake - Trigger point when NF Field values are Blank">
+        <classes>
+            <class name="web.actinium.nullflavor.v8.ELEM_158677_Auto_NF_CI_Trigger_point_when_NF_Field_values_are_Blank"></class>
+        </classes>
+    </test>
+
+
+</suite>

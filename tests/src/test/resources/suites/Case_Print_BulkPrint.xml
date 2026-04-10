@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Case_Print_BulkPrint" parallel="classes" thread-count="3">
+    <test name="Case Print">
+        <packages>
+            <package name="web.caseprocessing.print.*"/>
+            <package name="web.caseprocessing.bulkprint.*"/>
+        </packages>
+    </test>
+</suite>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="TestSuiteMariia" parallel="classes" thread-count="4">
+
+
+    <test name="BERYLLIUM - TestRun">
+        <groups>
+            <run>
+                <include name="ELEM-178350"/>
+             </run>
+        </groups>
+        <packages>
+            <package name="web.*"/>
+        </packages>
+    </test>
+</suite>

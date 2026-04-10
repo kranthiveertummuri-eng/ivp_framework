@@ -1,0 +1,1987 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<PORR_IN040001UV01 xmlns="urn:hl7-org:v3" ITSVersion="XML_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 ..\coreschemas\Con170227.xsd">
+  <id assigningAuthorityName="MessageSender" extension="2080953-234edxcde4233224334sd335" root="1.1"/>
+  <creationTime value="20200605"/>
+  <responseModeCode/>
+  <versionCode code="V3NORMED_2016"/>
+  <interactionId/>
+  <batchTotalNumber value="1"/>
+  <receiver>
+    <telecom/>
+    <device>
+      <id nullFlavor="NA"/>
+      <asAgent>
+        <representedOrganization>
+          <id nullFlavor="NA"/>
+          <name>IQVIA_E2B_TEST</name>
+        </representedOrganization>
+      </asAgent>
+    </device>
+  </receiver>
+  <sender>
+    <telecom/>
+    <device>
+      <id nullFlavor="NA"/>
+      <softwareName>emdr_esub</softwareName>
+      <asAgent>
+        <representedOrganization>
+          <id nullFlavor="NA"/>
+          <name>BP-FDA-MDR</name>
+        </representedOrganization>
+      </asAgent>
+    </device>
+  </sender>
+  <message>
+    <id extension="1"/>
+    <creationTime nullFlavor="NA"/>
+    <interactionId root="2.16.840.1.113883.1.6" extension="PORR_IN04001" assigningAuthorityName="HL7"/>
+    <processingCode nullFlavor="NA"/>
+    <processingModeCode nullFlavor="NA"/>
+    <acceptAckCode nullFlavor="NA"/>
+    <receiver>
+      <telecom/>
+      <device>
+        <id nullFlavor="NA"/>
+      </device>
+    </receiver>
+    <sender>
+      <telecom/>
+      <device>
+        <id nullFlavor="NA"/>
+      </device>
+    </sender>
+    <attachment>
+      <id nullFlavor="NA"/>
+      <text representation="B64" mediaType="text/plain">
+        <reference value="eSubmitter Quick Guide.pdf"/>
+      </text>
+    </attachment>
+    <controlActProcess moodCode="EVN">
+      <code code="PORR_TE040001UV01" codeSystem="HL7" codeSystemName="HL7 Trigger Event Id"/>
+      <effectiveTime value="20200510"/>
+      <authorOrPerformer typeCode="AUT">
+        <assignedPerson>
+          <code code="C53616" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Reporter"/>
+        </assignedPerson>
+      </authorOrPerformer>
+      <subject>
+        <id assigningAuthorityName="FDA" extension="2080953-2020-44600" root="2.16.840.1.113883.3.24"/>
+        <investigationEvent>
+        
+          <code code="C41331" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Adverse_Event_Or_Product_Problem_Report"/>
+          <code code="C53054" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Adverse_Event_Or_Product_Problem_Report"/>
+          <text mediaType="text/plain">Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10</text>
+          <statusCode/>
+          <activityTime/>
+          <availabilityTime/>
+          <authorOrPerformer typeCode="AUT">
+            <assignedEntity/>
+          </authorOrPerformer>
+          <trigger>
+            <reaction>
+              <text mediaType="text/plain">injury [Injury], fever [Pyrexia], pain [Pain NOS] 
+ 	Case Narrative: This is Device Case Narrative</text>
+              <term mediaType="text/plain">Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7</term>
+              <effectiveTime value="20200510"/>
+              <subject>
+                <investigativeSubject>
+                  <subjectAffectedPerson>
+                    <name>A564446</name>
+                    <administrativeGenderCode code="C45908" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Sex"/>
+                    <birthTime value="19870619"/>
+                    <deceasedTime value="20200510"/>
+                    <raceCode code="C16352" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Race"/>
+                    <ethnicGroupCode code="C41222" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Ethnicity"/>
+                  </subjectAffectedPerson>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C25150" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Age"/>
+                      <value xsi:type="PQ" value="33" unit="YR"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C25208" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Weight"/>
+                      <value xsi:type="PQ" value="120" unit="KG"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C36292" codeSystem="NCI" codeSystemName="Test_Result"/>
+                      <value mediaType="text/plain" xsi:type="ED">Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6</value>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53263" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Other_Personal_Medical_History"/>
+                      <value mediaType="text/plain" xsi:type="ED">Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7</value>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="2688" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="1926" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="2111" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="2112" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="2113" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="2114" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="2115" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C122929" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Impact_Code"/>
+                      <value xsi:type="CE" code="403" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C122929" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Impact_Code"/>
+                      <value xsi:type="CE" code="404" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C122929" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Impact_Code"/>
+                      <value xsi:type="CE" code="4221" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C122929" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Impact_Code"/>
+                      <value xsi:type="CE" code="W405" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C122929" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Impact_Code"/>
+                      <value xsi:type="CE" code="W552" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C122929" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Impact_Code"/>
+                      <value xsi:type="CE" code="W407" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                </investigativeSubject>
+              </subject>
+              <location>
+                <locatedEntity>
+                  <location>
+                    <code code="C53549" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Location">
+                      <originalText/>
+                    </code>
+                  </location>
+                </locatedEntity>
+              </location>
+              <pertinentInformation>
+                <primarySourceReport>
+                  <id nullFlavor="ASKU"/>
+                  <code nullFlavor="ASKU"/>
+                  <receiver negationInd="true">
+                    <assignedEntity>
+                      <assignedOrganization>
+                        <name>FDA</name>
+                      </assignedOrganization>
+                    </assignedEntity>
+                  </receiver>
+                  <author>
+                    <assignedEntity>
+                      <code code="C85488" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Occupation">
+                        <originalText mediaType="text/plain"/>
+                      </code>
+                      <assignedPerson>
+                        <name>
+                          <prefix>Ms.</prefix>
+                          <given>Dhivya</given>
+                          <given/>
+                          <family>Swaminathan</family>
+                        </name>
+                        <telecom value="tel:+1(321)346-5465"/>
+                        <telecom value="mailto:dhivya.swaminathan@hotmail.com"/>
+                        <telecom value="fax:+1(123)987-9878"/>
+                        <addr>
+                          <streetAddressLine>Address 1 E1</streetAddressLine>
+                          <streetAddressLine>Address 1 E1</streetAddressLine>
+                          <city>City E1</city>
+                          <state>Alabama</state>
+                          <postalCode>20871-3221</postalCode>
+                          <country>USA</country>
+                        </addr>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>Company E1</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </author>
+                </primarySourceReport>
+              </pertinentInformation>
+            </reaction>
+          </trigger>
+          <pertinentInformation1>
+            <sequenceNumber nullFlavor="NI"/>
+            <secondaryCaseNotification>
+              <id assigningAuthorityName="FDA" extension="NI" root="2.16.840.1.113883.3.24"/>
+              <code code="C53620" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Report"/>
+              <effectiveTime value="20191222"/>
+              <receiver negationInd="false">
+                <time value="20200510"/>
+                <assignedEntity>
+                  <assignedOrganization>
+                    <code code="C17237" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Report_Receiver"/>
+                  </assignedOrganization>
+                </assignedEntity>
+              </receiver>
+              <author>
+                <assignedEntity>
+                  <code codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Reporter"/>
+                  <assignedOrganization>
+                    <name nullFlavor="NA"/>
+                    <addr>
+                      <additionalLocator/>
+                      <streetAddressLine>Address 1 F35</streetAddressLine>
+                      <streetAddressLine>Address 2 F35</streetAddressLine>
+                      <city>City F35, State F35</city>
+                      <state/>
+                      <postalCode>0466876545</postalCode>
+                      <country>DJI</country>
+                    </addr>
+                    <contactParty>
+                      <contactPerson>
+                        <name>
+                          <prefix>Ms.</prefix>
+                          <given>Dhivya</given>
+                          <given/>
+                          <family>Swaminathan</family>
+                        </name>
+                        <telecom value="tel:+213(987)9876546546"/>
+                        <telecom value="fax:+3221232398789799"/>
+                        <telecom value="mailto:dhivya.swaminathan@gmail.com"/>
+                      </contactPerson>
+                    </contactParty>
+                  </assignedOrganization>
+                </assignedEntity>
+              </author>
+            </secondaryCaseNotification>
+          </pertinentInformation1>
+          <pertinentInformation1>
+            <secondaryCaseNotification>
+              <id nullFlavor="NA"/>
+              <code nullFlavor="NI"/>
+              <receiver negationInd="false">
+                <time>
+                  <low value="20200511"/>
+                  <high value="20200510"/>
+                </time>
+                <assignedEntity>
+                  <assignedOrganization>
+                    <code code="C53616" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Report_Receiver"/>
+                    <name>Company F14</name>
+                    <telecom value="fax:+1(345)646-7879"/>
+                    <telecom value="mailto:dhivya.swaminathan@instagram.com"/>
+                    <addr>
+                      <streetAddressLine>Address1 F14</streetAddressLine>
+                      <streetAddressLine>Address 2 F14</streetAddressLine>
+                      <city>Button</city>
+                      <state>KY</state>
+                      <postalCode>56464-6545</postalCode>
+                      <country>USA</country>
+                    </addr>
+                  </assignedOrganization>
+                </assignedEntity>
+              </receiver>
+            </secondaryCaseNotification>
+          </pertinentInformation1>
+          <pertinentInformation2>
+            <caseSeriousness>
+              <code code="C49489" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Adverse_Event_Outcome"/>
+              <value code="C28554" codeSystem="2.16.840.1.113883.3.26.1.1" xsi:type="CE"/>
+            </caseSeriousness>
+          </pertinentInformation2>
+          <pertinentInformation2>
+            <caseSeriousness>
+              <code code="C49489" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Adverse_Event_Outcome"/>
+              <value code="C25179" codeSystem="2.16.840.1.113883.3.26.1.1" xsi:type="CE"/>
+            </caseSeriousness>
+          </pertinentInformation2>
+          <pertinentInformation2>
+            <caseSeriousness>
+              <code code="C49489" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Adverse_Event_Outcome"/>
+              <value code="C21007" codeSystem="2.16.840.1.113883.3.26.1.1" xsi:type="CE"/>
+            </caseSeriousness>
+          </pertinentInformation2>
+          <pertainsTo>
+            <procedureEvent>
+              <code nullFlavor="ASKU"/>
+              <device>
+                <identifiedDevice>
+                  <id nullFlavor="NI"/>
+                  <identifiedDevice>
+                    <id extension="87687"/>
+                    <existenceTime value="20100401"/>
+                    <lotNumberText mediaType="text/plain">78897</lotNumberText>
+                    <expirationTime value="20480512"/>
+                    <asManufacturedProduct>
+                      <id extension="786876"/>
+                      <code code="91465465465462"/>
+                      <manufacturerOrReprocessor>
+                        <code code="C53616" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Manufacturer"/>
+                        <name>Company D3</name>
+                        <telecom value="fax:+12257897875454"/>
+                        <telecom value="dhivya.swaminathan@fda.hhs.gov"/>
+                        <addr>
+                          <streetAddressLine>Test D3 Address 1</streetAddressLine>
+                          <streetAddressLine>Test D3 Address 2</streetAddressLine>
+                          <city>City D3, State D3</city>
+                          <state/>
+                          <postalCode>4546546546</postalCode>
+                          <country>XQZ</country>
+                        </addr>
+                        <asRole>
+                          <performance>
+                            <investigationEvent>
+                              <component1>
+                                <evaluationResult>
+                                  <code code="C53985" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Result_Code"/>
+                                  <value xsi:type="CE" code="401" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationResult>
+                              </component1>
+                              <component1>
+                                <evaluationResult>
+                                  <code code="C53985" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Result_Code"/>
+                                  <value xsi:type="CE" code="548" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationResult>
+                              </component1>
+                              <component1>
+                                <evaluationResult>
+                                  <code code="C53985" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Result_Code"/>
+                                  <value xsi:type="CE" code="402" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationResult>
+                              </component1>
+                              <component1>
+                                <evaluationResult>
+                                  <code code="C53985" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Result_Code"/>
+                                  <value xsi:type="CE" code="431" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationResult>
+                              </component1>
+                              <component1>
+                                <evaluationResult>
+                                  <code code="C53985" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Result_Code"/>
+                                  <value xsi:type="CE" code="3028" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationResult>
+                              </component1>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="50" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="4316" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="12" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="19" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="4311" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="4312" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="25" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="24" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="3331" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="4112" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="4113" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="4114" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="4117" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="4109" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="4116" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                            </investigationEvent>
+                          </performance>
+                        </asRole>
+                        <contactParty>
+                          <addr>
+                            <additionalLocator>LALA</additionalLocator>
+                            <streetAddressLine>4747 Lala Avenue</streetAddressLine>
+                            <streetAddressLine/>
+                            <city>Lala</city>
+                            <state>AR</state>
+                            <postalCode>20849-2121</postalCode>
+                            <country>USA</country>
+                          </addr>
+                          <telecom value="fax:+1(545)456-4646"/>
+                          <telecom value="dhivya.swaminathan@lala.com"/>
+                          <telecom value="tel:+1(159)753-8624x5546"/>
+                          <contactManufacturerContact>
+                            <name>
+                              <prefix>Ms.</prefix>
+                              <given>Dhivya</given>
+                              <given/>
+                              <family>Swaminathan</family>
+                            </name>
+                          </contactManufacturerContact>
+                        </contactParty>
+                        <contactParty>
+                          <addr>
+                            <additionalLocator>Company ContG1</additionalLocator>
+                            <streetAddressLine>Address 1 Cont G1</streetAddressLine>
+                            <streetAddressLine>Address 2 Cont G1</streetAddressLine>
+                            <city>G1 City 1</city>
+                            <state>NV</state>
+                            <postalCode>21324-5564</postalCode>
+                            <country>USA</country>
+                          </addr>
+                          <telecom value="fax:+1(231)296-8779"/>
+                          <telecom value="dhivya@fda.gov"/>
+                          <contactManufacturerContact/>
+                        </contactParty>
+                      </manufacturerOrReprocessor>
+                    </asManufacturedProduct>
+                    <asManufacturedProduct>
+                      <manufacturerOrReprocessor>
+                        <code code="C53614" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Manufacturer"/>
+                        <name>Company D7b</name>
+                        <telecom value="fax:+3210897987072116"/>
+                        <telecom value="tel:+231(479)8798798746"/>
+                        <telecom value="mailto:dhivya.swaminathan@fda.gov"/>
+                        <addr>
+                          <streetAddressLine>Address D7B 1</streetAddressLine>
+                          <streetAddressLine>Address D7B 2</streetAddressLine>
+                          <city>City D7B, State D7B</city>
+                          <state/>
+                          <postalCode>1239798765</postalCode>
+                          <country>CUW</country>
+                        </addr>
+                      </manufacturerOrReprocessor>
+                    </asManufacturedProduct>
+                    <inventoryItem>
+                      <manufacturedDeviceModel>
+                        <id extension="Model223"/>
+                        <code code="MQP" codeSystemName="Type_of_Device" codeSystem="2.16.840.1.113883.3.26.1.1">
+                          <originalText mediaType="text/plain">Device Name 123</originalText>
+                        </code>
+                        <manufacturerModelName mediaType="text/plain">Brand ABC</manufacturerModelName>
+                        <asRegulatedProduct>
+                          <id nullFlavor="NI"/>
+                        </asRegulatedProduct>
+                        <asRegulatedProduct>
+                          <id nullFlavor="NI" extension="BL465464"/>
+                        </asRegulatedProduct>
+                      </manufacturedDeviceModel>
+                    </inventoryItem>
+                  </identifiedDevice>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53449" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_available_for_evaluation"/>
+                      <effectiveTime value="20200513"/>
+                      <value xsi:type="BL" value="true"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53451" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Approximate_Age_of_Device"/>
+                      <value xsi:type="PQ" value="54" unit="MO"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="4010" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="4009" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="1384" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="4001" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="1112" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="3022" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="4030" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C54577" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Component_Code"/>
+                      <value xsi:type="CE" code="3049" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C54577" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Component_Code"/>
+                      <value xsi:type="CE" code="419" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53629" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Evaluated_By_Manufacturer"/>
+                      <value xsi:type="BL" value="false"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53591" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Returned_To_Manufacturer_For_Evaluation"/>
+                      <value xsi:type="BL" value="false"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53592" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Summary_Status"/>
+                      <value xsi:type="BL" value="true"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53593" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Reason_for_Non-Evaluation"/>
+                      <value xsi:type="CE" code="C53601" codeSystem="2.16.840.1.113883.3.26.1.1">
+                        <originalText/>
+                      </value>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53602" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Labeled_for_single_use"/>
+                      <value xsi:type="BL" value="false"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53603" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Remedial_Action"/>
+                      <value xsi:type="CE" code="C53610" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53603" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Remedial_Action"/>
+                      <value xsi:type="CE" code="C53607" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53645" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Usage_of_Device"/>
+                      <value xsi:type="CE" code="C53612" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53619" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Corrective_Action_Number"/>
+                      <value xsi:type="ED" mediaType="text/plain">13232121</value>
+                    </deviceObservation>
+                  </subjectOf>
+                </identifiedDevice>
+              </device>
+              <authorOrPerformer typeCode="AUT">
+                <assignedEntity>
+                  <code code="C16960" codeSystemName="Operator_of_Medical_Device" codeSystem="2.16.840.1.113883.3.26.1.1">
+                    <originalText mediaType="text/plain"/>
+                  </code>
+                </assignedEntity>
+              </authorOrPerformer>
+              <pertinentInformation1>
+                <observation moodCode="EVN">
+                  <code code="C53563" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Single-Use_Device_Reprocessed_and_Reused_on_Patient"/>
+                  <value xsi:type="BL" value="true"/>
+                </observation>
+              </pertinentInformation1>
+              <pertinentInformation1>
+                <observation moodCode="EVN">
+                  <code code="C85488" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Serviced_By_Third_Party"/>
+                  <value xsi:type="BL" value="false"/>
+                </observation>
+              </pertinentInformation1>
+              <pertinentInformation1>
+                <observation moodCode="EVN">
+                  <code code="C53630" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Concomitant_Therapy"/>
+                  <effectiveTime value="20200510"/>
+                  <value xsi:type="ED" mediaType="text/plain">D10 Test</value>
+                </observation>
+              </pertinentInformation1>
+              <component1>
+                <implantation>
+                  <effectiveTime value="20200514"/>
+                </implantation>
+              </component1>
+              <component2>
+                <explantation>
+                  <effectiveTime value="20200514"/>
+                </explantation>
+              </component2>
+            </procedureEvent>
+          </pertainsTo>
+          <component>
+            <adverseEventAssessment>
+              <subject1>
+                <primaryRole>
+                  <subjectOf2 drugSeqNo="1">
+                    <organizer>
+                      <component>
+                        <substanceAdministration>
+                          <routeCode code="006"/>
+                          <doseQuantity value="45" unit="005"/>
+                          <consumable>
+                            <instanceOfKind>
+                              <productInstance>
+                                <lotNumberText>654</lotNumberText>
+                                <expirationTime value="20800522"/>
+                              </productInstance>
+                              <kindOfProduct>
+                                <code>45</code>
+                                <name>Wonder Drug US</name>
+                                <asManufacturedProduct>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C94031" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_Compounded"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C54068" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_OTC"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C151960" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_Generic"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C156644" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_Biosimilar"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C73584" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="PreANDA"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C93630" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Pre1938"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <approval>
+                                    <id extension="NDA56465"/>
+                                    <code code="NDA"/>
+                                    <text>IND54564564</text>
+                                  </approval>
+                                  <manufacturerOrganization>
+                                    <name>45</name>
+                                  </manufacturerOrganization>
+                                </asManufacturedProduct>
+                              </kindOfProduct>
+                            </instanceOfKind>
+                          </consumable>
+                          <outboundRelationship2>
+                            <observation moodCode="EVN">
+                              <code code="C54055" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Event_Reappeared"/>
+                              <value xsi:type="BL" value="false"/>
+                            </observation>
+                            <observation moodCode="EVN">
+                              <code code="C86045" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Event_Abated"/>
+                              <value xsi:type="BL" nullFlavor="NA"/>
+                            </observation>
+                            <substanceAdministration>
+                              <numDosage value="654"/>
+                              <effectiveTime>
+                                <period value="545" unit="802"/>
+                              </effectiveTime>
+                              <effectiveTime>
+                                <phase>
+                                  <low value="20200510"/>
+                                  <high value="20200520"/>
+                                </phase>
+                              </effectiveTime>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <inboundRelationship>
+                            <observation moodCode="EVN">
+                              <code code="C41184" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Indication"/>
+                              <value mediaType="text/plain" xsi:type="ED">Test C5</value>
+                            </observation>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                  <subjectOf2 drugSeqNo="2">
+                    <organizer>
+                      <component>
+                        <substanceAdministration>
+                          <routeCode code="004"/>
+                          <doseQuantity value="54" unit="028"/>
+                          <consumable>
+                            <instanceOfKind>
+                              <productInstance>
+                                <lotNumberText>5732837</lotNumberText>
+                                <expirationTime value="20810522"/>
+                              </productInstance>
+                              <kindOfProduct>
+                                <code>7928578</code>
+                                <name>Wonder Flosser US</name>
+                                <asManufacturedProduct>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C94031" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_Compounded"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C54068" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_OTC"/>
+                                      <value xsi:type="BL" value="false"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C151960" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_Generic"/>
+                                      <value xsi:type="BL" value="false"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C156644" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_Biosimilar"/>
+                                      <value xsi:type="BL" value="false"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C73584" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="PreANDA"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C93630" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Pre1938"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <approval>
+                                    <id extension="ANDA9798797"/>
+                                    <code code="ANDA"/>
+                                    <text>PRE969696</text>
+                                  </approval>
+                                  <manufacturerOrganization>
+                                    <name>3759837</name>
+                                  </manufacturerOrganization>
+                                </asManufacturedProduct>
+                              </kindOfProduct>
+                            </instanceOfKind>
+                          </consumable>
+                          <outboundRelationship2>
+                            <observation moodCode="EVN">
+                              <code code="C54055" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Event_Reappeared"/>
+                              <value xsi:type="BL" value="true"/>
+                            </observation>
+                            <observation moodCode="EVN">
+                              <code code="C86045" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Event_Abated"/>
+                              <value xsi:type="BL" value="false"/>
+                            </observation>
+                            <substanceAdministration>
+                              <numDosage value="159"/>
+                              <effectiveTime>
+                                <period value="532" unit="802"/>
+                              </effectiveTime>
+                              <effectiveTime>
+                                <phase>
+                                  <low value="20200501"/>
+                                  <high value="20200520"/>
+                                </phase>
+                              </effectiveTime>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <inboundRelationship>
+                            <observation moodCode="EVN">
+                              <code code="C41184" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Indication"/>
+                              <value mediaType="text/plain" xsi:type="ED">Test 2 C5</value>
+                            </observation>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                </primaryRole>
+              </subject1>
+            </adverseEventAssessment>
+          </component>
+        </investigationEvent>
+      </subject>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53566" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Report_Source"/>
+          <value xsi:type="CE" code="C48471" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53566" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Report_Source"/>
+          <value xsi:type="CE" code="C48289" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53571" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Report"/>
+          <value xsi:type="CE" code="C54696" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53571" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Report"/>
+          <value xsi:type="CE" code="C53577" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53571" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Report"/>
+          <value xsi:type="CE" code="C53620" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53570" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Reportable_Event"/>
+          <value xsi:type="CE" code="C53569" codeSystem="2.16.840.1.113883.3.26.1.1">
+            <originalText/>
+          </value>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53584" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Follow-up"/>
+          <value xsi:type="CE" code="C53587" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53584" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Follow-up"/>
+          <value xsi:type="CE" code="C53588" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="F77770" codeSystem="2.16.840.1.113883.3.24" codeSystemName="Form_Source"/>
+          <value xsi:type="CE" code="564564" codeSystem="2.16.840.1.113883.3.24"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="F77776" codeSystem="2.16.840.1.113883.3.24" codeSystemName="Exemption_No"/>
+          <value xsi:type="CE" code="5645646" codeSystem="2.16.840.1.113883.3.24"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53570" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Reportable_Event"/>
+          <value xsi:type="CE" code="C84831" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53570" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Reportable_Event"/>
+          <text mediaType="text/plain">123</text>
+          <value xsi:type="CE" code="C84831" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+    </controlActProcess>
+  </message>
+  <message>
+    <id extension="2"/>
+    <creationTime nullFlavor="NA"/>
+    <interactionId root="2.16.840.1.113883.1.6" extension="PORR_IN04001" assigningAuthorityName="HL7"/>
+    <processingCode nullFlavor="NA"/>
+    <processingModeCode nullFlavor="NA"/>
+    <acceptAckCode nullFlavor="NA"/>
+    <receiver>
+      <telecom/>
+      <device>
+        <id nullFlavor="NA"/>
+      </device>
+    </receiver>
+    <sender>
+      <telecom/>
+      <device>
+        <id nullFlavor="NA"/>
+      </device>
+    </sender>
+    <attachment>
+      <id nullFlavor="NA"/>
+      <text representation="B64" mediaType="text/plain">
+        <reference value="eSubmitter Quick Guide.pdf"/>
+      </text>
+    </attachment>
+    <controlActProcess moodCode="EVN">
+      <code code="PORR_TE040001UV01" codeSystem="HL7" codeSystemName="HL7 Trigger Event Id"/>
+      <effectiveTime value="20200510"/>
+      <authorOrPerformer typeCode="AUT">
+        <assignedPerson>
+          <code code="C53616" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Reporter"/>
+        </assignedPerson>
+      </authorOrPerformer>
+      <subject>
+        <investigationEvent>
+          <id assigningAuthorityName="FDA" extension="2080953-2020-44600" root="2.16.840.1.113883.3.24"/>
+          <code code="C41331" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Adverse_Event_Or_Product_Problem_Report"/>
+          <code code="C53054" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Adverse_Event_Or_Product_Problem_Report"/>
+          <text mediaType="text/plain">Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10 Test H10</text>
+          <statusCode/>
+          <activityTime/>
+          <availabilityTime/>
+          <authorOrPerformer typeCode="AUT">
+            <assignedEntity/>
+          </authorOrPerformer>
+          <trigger>
+            <reaction>
+              <text mediaType="text/plain">injury [Injury], fever [Pyrexia], pain [Pain NOS] 
+ 	Case Narrative: This is Device Case Narrative</text>
+              <term mediaType="text/plain">Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7 Test G7</term>
+              <effectiveTime value="20200510"/>
+              <subject>
+                <investigativeSubject>
+                  <subjectAffectedPerson>
+                    <name>A564446</name>
+                    <administrativeGenderCode code="C45908" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Sex"/>
+                    <birthTime value="19870619"/>
+                    <deceasedTime value="20200510"/>
+                    <raceCode code="C16352" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Race"/>
+                    <ethnicGroupCode code="C41222" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Ethnicity"/>
+                  </subjectAffectedPerson>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C25150" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Age"/>
+                      <value xsi:type="PQ" value="33" unit="YR"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C25208" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Weight"/>
+                      <value xsi:type="PQ" value="120" unit="KG"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C36292" codeSystem="NCI" codeSystemName="Test_Result"/>
+                      <value mediaType="text/plain" xsi:type="ED">Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6 Test B6</value>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53263" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Other_Personal_Medical_History"/>
+                      <value mediaType="text/plain" xsi:type="ED">Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7 Test B7</value>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="2688" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="1926" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="2111" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="2112" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="2113" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="2114" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C53983" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Problem_Code"/>
+                      <value xsi:type="CE" code="2115" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C122929" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Impact_Code"/>
+                      <value xsi:type="CE" code="403" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C122929" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Impact_Code"/>
+                      <value xsi:type="CE" code="404" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C122929" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Impact_Code"/>
+                      <value xsi:type="CE" code="4221" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C122929" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Impact_Code"/>
+                      <value xsi:type="CE" code="W405" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C122929" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Impact_Code"/>
+                      <value xsi:type="CE" code="W552" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                  <subjectOf>
+                    <observation moodCode="EVN">
+                      <code code="C122929" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Patient_Impact_Code"/>
+                      <value xsi:type="CE" code="W407" codeSystem="2.16.840.1.113883.3.24"/>
+                    </observation>
+                  </subjectOf>
+                </investigativeSubject>
+              </subject>
+              <location>
+                <locatedEntity>
+                  <location>
+                    <code code="C53549" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Location">
+                      <originalText/>
+                    </code>
+                  </location>
+                </locatedEntity>
+              </location>
+              <pertinentInformation>
+                <primarySourceReport>
+                  <id nullFlavor="ASKU"/>
+                  <code nullFlavor="ASKU"/>
+                  <receiver negationInd="true">
+                    <assignedEntity>
+                      <assignedOrganization>
+                        <name>FDA</name>
+                      </assignedOrganization>
+                    </assignedEntity>
+                  </receiver>
+                  <author>
+                    <assignedEntity>
+                      <code code="C85488" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Occupation">
+                        <originalText mediaType="text/plain"/>
+                      </code>
+                      <assignedPerson>
+                        <name>
+                          <prefix>Ms.</prefix>
+                          <given>Dhivya</given>
+                          <given/>
+                          <family>Swaminathan</family>
+                        </name>
+                        <telecom value="tel:+1(321)346-5465"/>
+                        <telecom value="mailto:dhivya.swaminathan@hotmail.com"/>
+                        <telecom value="fax:+1(123)987-9878"/>
+                        <addr>
+                          <streetAddressLine>Address 1 E1</streetAddressLine>
+                          <streetAddressLine>Address 1 E1</streetAddressLine>
+                          <city>City E1</city>
+                          <state>Alabama</state>
+                          <postalCode>20871-3221</postalCode>
+                          <country>USA</country>
+                        </addr>
+                      </assignedPerson>
+                      <representedOrganization>
+                        <name>Company E1</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </author>
+                </primarySourceReport>
+              </pertinentInformation>
+            </reaction>
+          </trigger>
+          <pertinentInformation1>
+            <sequenceNumber nullFlavor="NI"/>
+            <secondaryCaseNotification>
+              <id assigningAuthorityName="FDA" extension="NI" root="2.16.840.1.113883.3.24"/>
+              <code code="C53620" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Report"/>
+              <effectiveTime value="20191222"/>
+              <receiver negationInd="false">
+                <time value="20200510"/>
+                <assignedEntity>
+                  <assignedOrganization>
+                    <code code="C17237" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Report_Receiver"/>
+                  </assignedOrganization>
+                </assignedEntity>
+              </receiver>
+              <author>
+                <assignedEntity>
+                  <code codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Reporter"/>
+                  <assignedOrganization>
+                    <name nullFlavor="NA"/>
+                    <addr>
+                      <additionalLocator/>
+                      <streetAddressLine>Address 1 F35</streetAddressLine>
+                      <streetAddressLine>Address 2 F35</streetAddressLine>
+                      <city>City F35, State F35</city>
+                      <state/>
+                      <postalCode>0466876545</postalCode>
+                      <country>DJI</country>
+                    </addr>
+                    <contactParty>
+                      <contactPerson>
+                        <name>
+                          <prefix>Ms.</prefix>
+                          <given>Dhivya</given>
+                          <given/>
+                          <family>Swaminathan</family>
+                        </name>
+                        <telecom value="tel:+213(987)9876546546"/>
+                        <telecom value="fax:+3221232398789799"/>
+                        <telecom value="mailto:dhivya.swaminathan@gmail.com"/>
+                      </contactPerson>
+                    </contactParty>
+                  </assignedOrganization>
+                </assignedEntity>
+              </author>
+            </secondaryCaseNotification>
+          </pertinentInformation1>
+          <pertinentInformation1>
+            <secondaryCaseNotification>
+              <id nullFlavor="NA"/>
+              <code nullFlavor="NI"/>
+              <receiver negationInd="false">
+                <time>
+                  <low value="20200511"/>
+                  <high value="20200510"/>
+                </time>
+                <assignedEntity>
+                  <assignedOrganization>
+                    <code code="C53616" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Report_Receiver"/>
+                    <name>Company F14</name>
+                    <telecom value="fax:+1(345)646-7879"/>
+                    <telecom value="mailto:dhivya.swaminathan@instagram.com"/>
+                    <addr>
+                      <streetAddressLine>Address1 F14</streetAddressLine>
+                      <streetAddressLine>Address 2 F14</streetAddressLine>
+                      <city>Button</city>
+                      <state>KY</state>
+                      <postalCode>56464-6545</postalCode>
+                      <country>USA</country>
+                    </addr>
+                  </assignedOrganization>
+                </assignedEntity>
+              </receiver>
+            </secondaryCaseNotification>
+          </pertinentInformation1>
+          <pertinentInformation2>
+            <caseSeriousness>
+              <code code="C49489" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Adverse_Event_Outcome"/>
+              <value code="C28554" codeSystem="2.16.840.1.113883.3.26.1.1" xsi:type="CE"/>
+            </caseSeriousness>
+          </pertinentInformation2>
+          <pertinentInformation2>
+            <caseSeriousness>
+              <code code="C49489" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Adverse_Event_Outcome"/>
+              <value code="C25179" codeSystem="2.16.840.1.113883.3.26.1.1" xsi:type="CE"/>
+            </caseSeriousness>
+          </pertinentInformation2>
+          <pertinentInformation2>
+            <caseSeriousness>
+              <code code="C49489" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Adverse_Event_Outcome"/>
+              <value code="C21007" codeSystem="2.16.840.1.113883.3.26.1.1" xsi:type="CE"/>
+            </caseSeriousness>
+          </pertinentInformation2>
+          <pertainsTo>
+            <procedureEvent>
+              <code nullFlavor="ASKU"/>
+              <device>
+                <identifiedDevice>
+                  <id nullFlavor="NI"/>
+                  <identifiedDevice>
+                    <id extension="87687"/>
+                    <existenceTime value="20100401"/>
+                    <lotNumberText mediaType="text/plain">78897</lotNumberText>
+                    <expirationTime value="20480512"/>
+                    <asManufacturedProduct>
+                      <id extension="786876"/>
+                      <code code="91465465465462"/>
+                      <manufacturerOrReprocessor>
+                        <code code="C53616" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Manufacturer"/>
+                        <name>Company D3</name>
+                        <telecom value="fax:+12257897875454"/>
+                        <telecom value="dhivya.swaminathan@fda.hhs.gov"/>
+                        <addr>
+                          <streetAddressLine>Test D3 Address 1</streetAddressLine>
+                          <streetAddressLine>Test D3 Address 2</streetAddressLine>
+                          <city>City D3, State D3</city>
+                          <state/>
+                          <postalCode>4546546546</postalCode>
+                          <country>XQZ</country>
+                        </addr>
+                        <asRole>
+                          <performance>
+                            <investigationEvent>
+                              <component1>
+                                <evaluationResult>
+                                  <code code="C53985" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Result_Code"/>
+                                  <value xsi:type="CE" code="401" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationResult>
+                              </component1>
+                              <component1>
+                                <evaluationResult>
+                                  <code code="C53985" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Result_Code"/>
+                                  <value xsi:type="CE" code="548" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationResult>
+                              </component1>
+                              <component1>
+                                <evaluationResult>
+                                  <code code="C53985" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Result_Code"/>
+                                  <value xsi:type="CE" code="402" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationResult>
+                              </component1>
+                              <component1>
+                                <evaluationResult>
+                                  <code code="C53985" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Result_Code"/>
+                                  <value xsi:type="CE" code="431" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationResult>
+                              </component1>
+                              <component1>
+                                <evaluationResult>
+                                  <code code="C53985" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Result_Code"/>
+                                  <value xsi:type="CE" code="3028" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationResult>
+                              </component1>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="50" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="4316" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="12" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="19" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="4311" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="4312" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="25" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component2>
+                                <evaluationConclusion>
+                                  <code code="C53986" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Conclusion_Code"/>
+                                  <value xsi:type="CE" code="24" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationConclusion>
+                              </component2>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="3331" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="4112" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="4113" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="4114" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="4117" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="4109" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                              <component3>
+                                <evaluationMethod>
+                                  <code code="C53984" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Method_Code"/>
+                                  <value xsi:type="CE" code="4116" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                                </evaluationMethod>
+                              </component3>
+                            </investigationEvent>
+                          </performance>
+                        </asRole>
+                        <contactParty>
+                          <addr>
+                            <additionalLocator>LALA</additionalLocator>
+                            <streetAddressLine>4747 Lala Avenue</streetAddressLine>
+                            <streetAddressLine/>
+                            <city>Lala</city>
+                            <state>AR</state>
+                            <postalCode>20849-2121</postalCode>
+                            <country>USA</country>
+                          </addr>
+                          <telecom value="fax:+1(545)456-4646"/>
+                          <telecom value="dhivya.swaminathan@lala.com"/>
+                          <telecom value="tel:+1(159)753-8624x5546"/>
+                          <contactManufacturerContact>
+                            <name>
+                              <prefix>Ms.</prefix>
+                              <given>Dhivya</given>
+                              <given/>
+                              <family>Swaminathan</family>
+                            </name>
+                          </contactManufacturerContact>
+                        </contactParty>
+                        <contactParty>
+                          <addr>
+                            <additionalLocator>Company ContG1</additionalLocator>
+                            <streetAddressLine>Address 1 Cont G1</streetAddressLine>
+                            <streetAddressLine>Address 2 Cont G1</streetAddressLine>
+                            <city>G1 City 1</city>
+                            <state>NV</state>
+                            <postalCode>21324-5564</postalCode>
+                            <country>USA</country>
+                          </addr>
+                          <telecom value="fax:+1(231)296-8779"/>
+                          <telecom value="dhivya@fda.gov"/>
+                          <contactManufacturerContact/>
+                        </contactParty>
+                      </manufacturerOrReprocessor>
+                    </asManufacturedProduct>
+                    <asManufacturedProduct>
+                      <manufacturerOrReprocessor>
+                        <code code="C53614" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Manufacturer"/>
+                        <name>Company D7b</name>
+                        <telecom value="fax:+3210897987072116"/>
+                        <telecom value="tel:+231(479)8798798746"/>
+                        <telecom value="mailto:dhivya.swaminathan@fda.gov"/>
+                        <addr>
+                          <streetAddressLine>Address D7B 1</streetAddressLine>
+                          <streetAddressLine>Address D7B 2</streetAddressLine>
+                          <city>City D7B, State D7B</city>
+                          <state/>
+                          <postalCode>1239798765</postalCode>
+                          <country>CUW</country>
+                        </addr>
+                      </manufacturerOrReprocessor>
+                    </asManufacturedProduct>
+                    <inventoryItem>
+                      <manufacturedDeviceModel>
+                        <id extension="Model223"/>
+                        <code code="MQP" codeSystemName="Type_of_Device" codeSystem="2.16.840.1.113883.3.26.1.1">
+                          <originalText mediaType="text/plain">Device Name 123</originalText>
+                        </code>
+                        <manufacturerModelName mediaType="text/plain">Brand ABC</manufacturerModelName>
+                        <asRegulatedProduct>
+                          <id nullFlavor="NI"/>
+                        </asRegulatedProduct>
+                        <asRegulatedProduct>
+                          <id nullFlavor="NI" extension="BL465464"/>
+                        </asRegulatedProduct>
+                      </manufacturedDeviceModel>
+                    </inventoryItem>
+                  </identifiedDevice>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53449" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_available_for_evaluation"/>
+                      <effectiveTime value="20200513"/>
+                      <value xsi:type="BL" value="true"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53451" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Approximate_Age_of_Device"/>
+                      <value xsi:type="PQ" value="54" unit="MO"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="4010" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="4009" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="1384" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="4001" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="1112" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="3022" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53982" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Problem_Code"/>
+                      <value xsi:type="CE" code="4030" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C54577" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Component_Code"/>
+                      <value xsi:type="CE" code="3049" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C54577" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Component_Code"/>
+                      <value xsi:type="CE" code="419" codeSystem="2.16.840.1.113883.3.24"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53629" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Evaluated_By_Manufacturer"/>
+                      <value xsi:type="BL" value="false"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53591" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Returned_To_Manufacturer_For_Evaluation"/>
+                      <value xsi:type="BL" value="false"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53592" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Evaluation_Summary_Status"/>
+                      <value xsi:type="BL" value="true"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53593" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Reason_for_Non-Evaluation"/>
+                      <value xsi:type="CE" code="C53601" codeSystem="2.16.840.1.113883.3.26.1.1">
+                        <originalText/>
+                      </value>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53602" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Labeled_for_single_use"/>
+                      <value xsi:type="BL" value="false"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53603" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Remedial_Action"/>
+                      <value xsi:type="CE" code="C53610" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53603" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Remedial_Action"/>
+                      <value xsi:type="CE" code="C53607" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53645" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Usage_of_Device"/>
+                      <value xsi:type="CE" code="C53612" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+                    </deviceObservation>
+                  </subjectOf>
+                  <subjectOf>
+                    <deviceObservation>
+                      <code code="C53619" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Corrective_Action_Number"/>
+                      <value xsi:type="ED" mediaType="text/plain">13232121</value>
+                    </deviceObservation>
+                  </subjectOf>
+                </identifiedDevice>
+              </device>
+              <authorOrPerformer typeCode="AUT">
+                <assignedEntity>
+                  <code code="C16960" codeSystemName="Operator_of_Medical_Device" codeSystem="2.16.840.1.113883.3.26.1.1">
+                    <originalText mediaType="text/plain"/>
+                  </code>
+                </assignedEntity>
+              </authorOrPerformer>
+              <pertinentInformation1>
+                <observation moodCode="EVN">
+                  <code code="C53563" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Single-Use_Device_Reprocessed_and_Reused_on_Patient"/>
+                  <value xsi:type="BL" value="true"/>
+                </observation>
+              </pertinentInformation1>
+              <pertinentInformation1>
+                <observation moodCode="EVN">
+                  <code code="C85488" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Device_Serviced_By_Third_Party"/>
+                  <value xsi:type="BL" value="false"/>
+                </observation>
+              </pertinentInformation1>
+              <pertinentInformation1>
+                <observation moodCode="EVN">
+                  <code code="C53630" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Concomitant_Therapy"/>
+                  <effectiveTime value="20200510"/>
+                  <value xsi:type="ED" mediaType="text/plain">D10 Test</value>
+                </observation>
+              </pertinentInformation1>
+              <component1>
+                <implantation>
+                  <effectiveTime value="20200514"/>
+                </implantation>
+              </component1>
+              <component2>
+                <explantation>
+                  <effectiveTime value="20200514"/>
+                </explantation>
+              </component2>
+            </procedureEvent>
+          </pertainsTo>
+          <component>
+            <adverseEventAssessment>
+              <subject1>
+                <primaryRole>
+                  <subjectOf2 drugSeqNo="1">
+                    <organizer>
+                      <component>
+                        <substanceAdministration>
+                          <routeCode code="006"/>
+                          <doseQuantity value="45" unit="005"/>
+                          <consumable>
+                            <instanceOfKind>
+                              <productInstance>
+                                <lotNumberText>654</lotNumberText>
+                                <expirationTime value="20800522"/>
+                              </productInstance>
+                              <kindOfProduct>
+                                <code>45</code>
+                                <name>Wonder Drug US</name>
+                                <asManufacturedProduct>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C94031" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_Compounded"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C54068" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_OTC"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C151960" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_Generic"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C156644" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_Biosimilar"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C73584" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="PreANDA"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C93630" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Pre1938"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <approval>
+                                    <id extension="NDA56465"/>
+                                    <code code="NDA"/>
+                                    <text>IND54564564</text>
+                                  </approval>
+                                  <manufacturerOrganization>
+                                    <name>45</name>
+                                  </manufacturerOrganization>
+                                </asManufacturedProduct>
+                              </kindOfProduct>
+                            </instanceOfKind>
+                          </consumable>
+                          <outboundRelationship2>
+                            <observation moodCode="EVN">
+                              <code code="C54055" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Event_Reappeared"/>
+                              <value xsi:type="BL" value="false"/>
+                            </observation>
+                            <observation moodCode="EVN">
+                              <code code="C86045" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Event_Abated"/>
+                              <value xsi:type="BL" nullFlavor="NA"/>
+                            </observation>
+                            <substanceAdministration>
+                              <numDosage value="654"/>
+                              <effectiveTime>
+                                <period value="545" unit="802"/>
+                              </effectiveTime>
+                              <effectiveTime>
+                                <phase>
+                                  <low value="20200510"/>
+                                  <high value="20200520"/>
+                                </phase>
+                              </effectiveTime>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <inboundRelationship>
+                            <observation moodCode="EVN">
+                              <code code="C41184" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Indication"/>
+                              <value mediaType="text/plain" xsi:type="ED">Test C5</value>
+                            </observation>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                  <subjectOf2 drugSeqNo="2">
+                    <organizer>
+                      <component>
+                        <substanceAdministration>
+                          <routeCode code="004"/>
+                          <doseQuantity value="54" unit="028"/>
+                          <consumable>
+                            <instanceOfKind>
+                              <productInstance>
+                                <lotNumberText>5732837</lotNumberText>
+                                <expirationTime value="20810522"/>
+                              </productInstance>
+                              <kindOfProduct>
+                                <code>7928578</code>
+                                <name>Wonder Flosser US</name>
+                                <asManufacturedProduct>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C94031" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_Compounded"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C54068" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_OTC"/>
+                                      <value xsi:type="BL" value="false"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C151960" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_Generic"/>
+                                      <value xsi:type="BL" value="false"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C156644" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Product_Biosimilar"/>
+                                      <value xsi:type="BL" value="false"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C73584" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="PreANDA"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <subjectOf>
+                                    <characteristic>
+                                      <code code="C93630" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Pre1938"/>
+                                      <value xsi:type="BL" value="true"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                  <approval>
+                                    <id extension="ANDA9798797"/>
+                                    <code code="ANDA"/>
+                                    <text>PRE969696</text>
+                                  </approval>
+                                  <manufacturerOrganization>
+                                    <name>3759837</name>
+                                  </manufacturerOrganization>
+                                </asManufacturedProduct>
+                              </kindOfProduct>
+                            </instanceOfKind>
+                          </consumable>
+                          <outboundRelationship2>
+                            <observation moodCode="EVN">
+                              <code code="C54055" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Event_Reappeared"/>
+                              <value xsi:type="BL" value="true"/>
+                            </observation>
+                            <observation moodCode="EVN">
+                              <code code="C86045" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Event_Abated"/>
+                              <value xsi:type="BL" value="false"/>
+                            </observation>
+                            <substanceAdministration>
+                              <numDosage value="159"/>
+                              <effectiveTime>
+                                <period value="532" unit="802"/>
+                              </effectiveTime>
+                              <effectiveTime>
+                                <phase>
+                                  <low value="20200501"/>
+                                  <high value="20200520"/>
+                                </phase>
+                              </effectiveTime>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <inboundRelationship>
+                            <observation moodCode="EVN">
+                              <code code="C41184" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Indication"/>
+                              <value mediaType="text/plain" xsi:type="ED">Test 2 C5</value>
+                            </observation>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                </primaryRole>
+              </subject1>
+            </adverseEventAssessment>
+          </component>
+        </investigationEvent>
+      </subject>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53566" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Report_Source"/>
+          <value xsi:type="CE" code="C48471" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53566" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Report_Source"/>
+          <value xsi:type="CE" code="C48289" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53571" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Report"/>
+          <value xsi:type="CE" code="C54696" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53571" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Report"/>
+          <value xsi:type="CE" code="C53577" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53571" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Report"/>
+          <value xsi:type="CE" code="C53620" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53570" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Reportable_Event"/>
+          <value xsi:type="CE" code="C53569" codeSystem="2.16.840.1.113883.3.26.1.1">
+            <originalText/>
+          </value>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53584" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Follow-up"/>
+          <value xsi:type="CE" code="C53587" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53584" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Follow-up"/>
+          <value xsi:type="CE" code="C53588" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="F77770" codeSystem="2.16.840.1.113883.3.24" codeSystemName="Form_Source"/>
+          <value xsi:type="CE" code="564564" codeSystem="2.16.840.1.113883.3.24"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="F77776" codeSystem="2.16.840.1.113883.3.24" codeSystemName="Exemption_No"/>
+          <value xsi:type="CE" code="5645646" codeSystem="2.16.840.1.113883.3.24"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53570" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Reportable_Event"/>
+          <value xsi:type="CE" code="C84831" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+      <reasonOf>
+        <detectedIssueEvent>
+          <code code="C53570" codeSystem="2.16.840.1.113883.3.26.1.1" codeSystemName="Type_of_Reportable_Event"/>
+          <text mediaType="text/plain">123</text>
+          <value xsi:type="CE" code="C84831" codeSystem="2.16.840.1.113883.3.26.1.1"/>
+        </detectedIssueEvent>
+      </reasonOf>
+    </controlActProcess>
+  </message>
+</PORR_IN040001UV01>

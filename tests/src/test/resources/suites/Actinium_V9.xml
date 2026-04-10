@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Actinium V8 Smoke" parallel="classes" thread-count="4">
+
+    <test name="CI | Reporter | Verify null flavor toggle button on the UI">
+        <classes>
+            <class name="web.actinium.nullflavor.v9.ELEM_169318_CI_Verify_NF_Toggle_button_Reporter_UI"></class>
+        </classes>
+    </test>
+
+    <test name="CP | Reporter | Verify null flavor toggle button on the UI">
+        <classes>
+            <class name="web.actinium.nullflavor.v9.ELEM_169320_CP_Verify_NF_Toggle_button_Reporter_UI"></class>
+        </classes>
+    </test>
+
+    <test name="CI | Vaccine| Verify null flavor toggle button on the UI">
+        <classes>
+            <class name="web.actinium.nullflavor.v9.ELEM_169330_CI_Verify_NF_Toggle_button_Vaccine_UI"></class>
+        </classes>
+    </test>
+
+    <test name="CP | Vaccine| Verify null flavor toggle button on the UI">
+        <classes>
+            <class name="web.actinium.nullflavor.v9.ELEM_169331_CP_Verify_NF_Toggle_button_Vaccine_UI"></class>
+        </classes>
+    </test>
+
+
+
+    <test name="CI | Event | Event Hospitalization | Verify null flavor toggle button on the UI">
+        <classes>
+            <class name="web.actinium.nullflavor.v9.ELEM_169264_CI_Verify_NF_Toggle_button_Event_Hospitalization_UI"></class>
+        </classes>
+    </test>
+
+    <test name="CP |  Event | Event Hospitalization | Verify null flavor toggle button on the UI">
+        <classes>
+            <class name="web.actinium.nullflavor.v9.ELEM_169315_CP_Verify_NF_Toggle_button_Event_Hospitalization_UI"></class>
+        </classes>
+    </test>
+    <test name="CI | JP | Reporter | Verify null flavor toggle button on the UI">
+        <classes>
+            <class name="web.actinium.nullflavor.v9.ELEM_169322_CI_JP_Verify_Reporter_NF_Toggle"></class>
+        </classes>
+    </test>
+
+    <test name="CP | JP | Reporter | Verify null flavor toggle button on the UI">
+        <classes>
+            <class name="web.actinium.nullflavor.v9.ELEM_169325_CP_JP_Verify_Reporter_NF_Toggle"></class>
+        </classes>
+    </test>
+
+    <!--                                                                                           -->
+
+    <test name="CI | JP | Event | Hospitalization | Verify null flavor toggle button on the UI">
+        <classes>
+            <class name="web.actinium.nullflavor.v9.ELEM_169329_CI_JP_Verify_NF_Toggle_button_Event_Hospitalization"></class>
+        </classes>
+    </test>
+
+    <test name="CP | JP | Event | Hospitalization | Verify null flavor toggle button on the UI">
+        <classes>
+            <class name="web.actinium.nullflavor.v9.ELEM_169326_CP_JP_Verify_NF_Toggle_button_Event_Hospitalization_UI"></class>
+        </classes>
+    </test>
+
+    
+    
+    
+</suite>

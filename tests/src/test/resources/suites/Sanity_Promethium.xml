@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Promethium Smoke Suite" parallel="classes" thread-count="1">
+    <suite-files>
+        <suite-file path="Promethium_Sanity_Single_Thread.xml"/>
+    </suite-files>
+    <test name="Promethium - Sanity">
+        <groups>
+            <run>
+                <include name="Promethium_Sanity"/>
+                <include name="SanityV8"/>
+                <include name="Sanity"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.promethium.*"/>
+        </packages>
+    </test>
+</suite>

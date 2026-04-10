@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ichicsr lang="en">
+    <ichicsrmessageheader>
+        <messagetype>ichicsr</messagetype>
+        <messageformatversion>2.1</messageformatversion>
+        <messageformatrelease>2.0</messageformatrelease>
+        <messagenumb>b87dff28f6364d8f7f00a519bd6c9076_E2B_R2_FDA_737373dhjdjd838</messagenumb>
+        <messagesenderidentifier>BP-SNFI</messagesenderidentifier>
+        <messagereceiveridentifier>IQVIA_E2B_DEV</messagereceiveridentifier>
+        <messagedateformat>204</messagedateformat>
+        <messagedate>20240508055853</messagedate>
+    </ichicsrmessageheader>
+    <safetyreport>
+        <safetyreportversion>1</safetyreportversion>
+        <safetyreportid>US-IQVIA_E2B_TEST-20-24-USA-IQVIA-0001846</safetyreportid>
+        <primarysourcecountry>US</primarysourcecountry>
+        <occurcountry>US</occurcountry>
+        <transmissiondateformat>102</transmissiondateformat>
+        <transmissiondate>20240508</transmissiondate>
+        <reporttype>2</reporttype>
+        <serious>2</serious>
+        <seriousnessdeath>2</seriousnessdeath>
+        <seriousnesslifethreatening>2</seriousnesslifethreatening>
+        <seriousnesshospitalization>2</seriousnesshospitalization>
+        <seriousnessdisabling>2</seriousnessdisabling>
+        <seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+        <seriousnessother>2</seriousnessother>
+        <receivedateformat>102</receivedateformat>
+        <receivedate>20240507</receivedate>
+        <receiptdateformat>102</receiptdateformat>
+        <receiptdate>20240507</receiptdate>
+        <additionaldocument>2</additionaldocument>
+        <documentlist/>
+        <fulfillexpeditecriteria>2</fulfillexpeditecriteria>
+        <companynumb>US-IQVIA_E2B_TEST-20-24-USA-IQVIA-0001846</companynumb>
+        <medicallyconfirm>2</medicallyconfirm>
+        <primarysource>
+            <reportertitle>Mr</reportertitle>
+            <reportergivename>Test</reportergivename>
+            <reporterstate>Alaska</reporterstate>
+            <reporterpostcode>99501</reporterpostcode>
+            <reportercountry>US</reportercountry>
+            <qualification>1</qualification>
+            <studyname>A phase III double-blinded study into the efffects of Wonder Drug versus Placebo on curing liver
+                [.]
+            </studyname>
+            <sponsorstudynumb>WNDG002</sponsorstudynumb>
+            <observestudytype>1</observestudytype>
+        </primarysource>
+        <sender>
+            <sendertype>1</sendertype>
+            <senderorganization>IQVIA</senderorganization>
+            <senderdepartment>Pharma</senderdepartment>
+            <sendertitle>Mr</sendertitle>
+            <sendergivename>Fname</sendergivename>
+            <sendermiddlename>M</sendermiddlename>
+            <senderfamilyname>Laname</senderfamilyname>
+            <senderstreetaddress>Address</senderstreetaddress>
+            <sendercity>BNG</sendercity>
+            <senderstate>Alaska</senderstate>
+            <senderpostcode>12345</senderpostcode>
+            <sendertel>1234567890</sendertel>
+            <sendertelextension>123</sendertelextension>
+            <sendertelcountrycode>91</sendertelcountrycode>
+            <senderfax>1234560000</senderfax>
+            <senderfaxextension>111</senderfaxextension>
+            <senderfaxcountrycode>91</senderfaxcountrycode>
+            <senderemailaddress>party.sm@iqvia.com</senderemailaddress>
+        </sender>
+        <receiver>
+            <receivertype>6</receivertype>
+            <receiverorganization>Sanofi TEST CENTER</receiverorganization>
+            <receiverdepartment>Pharma</receiverdepartment>
+            <receivertitle>Mr</receivertitle>
+            <receivergivename>Fname</receivergivename>
+            <receivermiddlename>M</receivermiddlename>
+            <receiverfamilyname>Laname</receiverfamilyname>
+            <receiverstreetaddress>Address</receiverstreetaddress>
+            <receivercity>BNG</receivercity>
+            <receiverstate>Alaska</receiverstate>
+            <receiverpostcode>12347</receiverpostcode>
+            <receivercountrycode>US</receivercountrycode>
+            <receivertel>1234567890</receivertel>
+            <receivertelextension>123</receivertelextension>
+            <receivertelcountrycode>91</receivertelcountrycode>
+            <receiverfax>1234560000</receiverfax>
+            <receiverfaxextension>111</receiverfaxextension>
+            <receiverfaxcountrycode>91</receiverfaxcountrycode>
+            <receiveremailaddress>party.sm@iqvia.com</receiveremailaddress>
+        </receiver>
+        <patient>
+            <patientinitial>Miss</patientinitial>
+            <patientsex>2</patientsex>
+            <patientdeath/>
+            <reaction>
+                <primarysourcereaction>Rash</primarysourcereaction>
+                <reactionmeddraversionllt>27.0</reactionmeddraversionllt>
+                <reactionmeddrallt>10037844</reactionmeddrallt>
+                <reactionmeddraversionpt>27.0</reactionmeddraversionpt>
+                <reactionmeddrapt>10037844</reactionmeddrapt>
+                <reactionoutcome>2</reactionoutcome>
+            </reaction>
+            <drug>
+                <drugcharacterization>1</drugcharacterization>
+                <medicinalproduct>Wonder Drug - US</medicinalproduct>
+                <obtaindrugcountry>US</obtaindrugcountry>
+                <drugauthorizationnumb>PANDA-1234</drugauthorizationnumb>
+                <drugauthorizationcountry>US</drugauthorizationcountry>
+                <drugauthorizationholder>Drugs R Us (France)</drugauthorizationholder>
+                <drugdosageform>Tablet</drugdosageform>
+                <activesubstance>
+                    <activesubstancename>IVP Ingredient 1</activesubstancename>
+                </activesubstance>
+                <activesubstance>
+                    <activesubstancename>Paracetamol</activesubstancename>
+                </activesubstance>
+                <activesubstance>
+                    <activesubstancename>Balsamic vinegar</activesubstancename>
+                </activesubstance>
+                <activesubstance>
+                    <activesubstancename>Agar jelly</activesubstancename>
+                </activesubstance>
+                <activesubstance>
+                    <activesubstancename>Quail eggs</activesubstancename>
+                </activesubstance>
+                <activesubstance>
+                    <activesubstancename>Starch</activesubstancename>
+                </activesubstance>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>27.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10037844</drugreactionasses>
+                    <drugassessmentsource>Reporter</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>27.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10037844</drugreactionasses>
+                    <drugassessmentsource>Company</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+            </drug>
+            <drug>
+                <drugcharacterization>1</drugcharacterization>
+                <medicinalproduct>IVP Product 1</medicinalproduct>
+                <drugauthorizationholder>Drugs R Us (France)</drugauthorizationholder>
+                <drugdosageform>Tablet</drugdosageform>
+                <activesubstance>
+                    <activesubstancename>IVP Ingredient 1</activesubstancename>
+                </activesubstance>
+                <activesubstance>
+                    <activesubstancename>Paracetamol</activesubstancename>
+                </activesubstance>
+                <activesubstance>
+                    <activesubstancename>Quail eggs</activesubstancename>
+                </activesubstance>
+                <activesubstance>
+                    <activesubstancename>Agar jelly</activesubstancename>
+                </activesubstance>
+                <activesubstance>
+                    <activesubstancename>Starch</activesubstancename>
+                </activesubstance>
+                <activesubstance>
+                    <activesubstancename>Balsamic vinegar</activesubstancename>
+                </activesubstance>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>27.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10037844</drugreactionasses>
+                    <drugassessmentsource>Reporter</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>27.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10037844</drugreactionasses>
+                    <drugassessmentsource>Company</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+            </drug>
+            <summary>
+                <narrativeincludeclinical>Testing</narrativeincludeclinical>
+            </summary>
+        </patient>
+    </safetyreport>
+</ichicsr>

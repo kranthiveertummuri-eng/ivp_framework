@@ -1,0 +1,5 @@
+Recipients:
+"aliaksandr.yakubovich@customertimes.com,Balasubrahmanyam_Maruvada@epam.com"
+
+Subject:
+"${TEAM_NAME}: Automation Report"

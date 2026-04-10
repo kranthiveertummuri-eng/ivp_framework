@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Smoke_Chromium_CI_Only" parallel="classes" thread-count="3">
+    <listeners>
+        <listener class-name="reporting.LightningCustomEmailReport"></listener>
+    </listeners>
+
+    <test name="Smoke_Chromium_CI_Only">
+        <groups>
+            <run>
+                <include name="ELEM-167051"/>
+                <include name="ELEM-159139"/>
+                <include name="ELEM-156301"/>
+                <include name="ELEM-156093"/>
+                <include name="ELEM-155690"/>
+                <include name="ELEM-139480"/>
+                <include name="ELEM-159642"/>
+                <include name="ELEM-159640"/>
+                <include name="ELEM-159045"/>
+                <include name="ELEM-158702"/>
+                <include name="ELEM-158701"/>
+                <include name="ELEM-159209"/>
+                <include name="ELEM-158864"/>
+                <include name="ELEM-158695"/>
+                <include name="ELEM-158689"/>
+                <include name="ELEM-158604"/>
+                <include name="ELEM-158299"/>
+                <include name="ELEM-156556"/>
+                <include name="ELEM-156307"/>
+                <include name="ELEM-155176"/>
+                <include name="ELEM-154389"/>
+                <include name="ELEM-154354"/>
+                <include name="ELEM-152255"/>
+                <include name="ELEM-152251"/>
+                <include name="ELEM-152228"/>
+                <include name="ELEM-146526"/>
+                <include name="ELEM-139495"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.*"/>
+        </packages>
+    </test>
+
+</suite>

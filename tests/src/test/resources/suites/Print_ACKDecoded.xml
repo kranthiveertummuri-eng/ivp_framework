@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Print And ACK Decoded" parallel="classes" thread-count="4">
+    <test name="Formal V6 Cases">
+        <classes>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyLocalCasePrintFRCountryTest"/>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyCasePrintPIIReadOnlyUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_88474.VerifyBlindedLabelSponsorUserTest"/>
+            <class name="web.caseprocessing.bulkprint.ELEM_100055.VerifyCPBulkPrintReportGenerationPCCheckTrueAndFalseTest"/>
+            <class name="web.caseprocessing.bulkprint.ELEM_100055.verifyCPBulkPrintSuccessSummaryAndIntakeTest"/>
+            <class name="web.caseprocessing.bulkprint.ELEM_100055.verifyCPBulkPrintBthForDifferentSelectedListViewTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupPviCaseCreationAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2EMACaseCreationAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2FDACaseCreationAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2PlusCaseCreationAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2PlusDuplicateInboxAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR3EMAACaseCreationAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_AcceptAllGroupsR3EMAAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_AcceptGroupR2FDAAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_AS2R2PlusInvalidInboxAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_R3EMADuplicateInboxAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxPVIAndVerifyNACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxR2EMAAndVerifyNACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxR2FDAAndVerifyNACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxR3EMAAndVerifyNACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.intakeitems.bulkprint.ELEM_100461.verifyCaseIntakeBulkPrintMultipleSelectionPopUp1"/>
+            <class name="web.caseintake.intakeitems.bulkprint.ELEM_99284.ELEM_99652.verifyBulkPrintSuccessSummaryAndIntakeTest"/>
+        </classes>
+    </test>
+</suite>

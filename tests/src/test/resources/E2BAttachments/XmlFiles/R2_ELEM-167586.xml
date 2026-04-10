@@ -1,0 +1,174 @@
+<ichicsr lang = "en">
+  <ichicsrmessageheader>
+   <messagetype>ichicsr</messagetype>
+   <messageformatversion>2.1</messageformatversion>
+   <messageformatrelease>2.0</messageformatrelease>
+   <messagenumb>TEST_4TESTrun222aa0787_T</messagenumb>
+   <messagesenderidentifier>PTY-012</messagesenderidentifier>
+   <messagereceiveridentifier>PTY-000</messagereceiveridentifier>
+   <messagedateformat>204</messagedateformat>
+   <messagedate>20211117000041</messagedate>
+  </ichicsrmessageheader>
+
+    <safetyreport>
+     <safetyreportversion>1</safetyreportversion>
+     <safetyreportid>AM-PHARMA-PHR-20224-4TESTrun222aa0787</safetyreportid>
+     <primarysourcecountry>US</primarysourcecountry>
+     <occurcountry>US</occurcountry>
+     <transmissiondateformat>102</transmissiondateformat>
+     <transmissiondate>20210408</transmissiondate>
+     <reporttype>2</reporttype>
+     <serious>2</serious>
+     <seriousnessdeath>2</seriousnessdeath>
+     <seriousnesslifethreatening>2</seriousnesslifethreatening>
+     <seriousnesshospitalization>2</seriousnesshospitalization>
+     <seriousnessdisabling>2</seriousnessdisabling>
+     <seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+     <seriousnessother>2</seriousnessother>
+     <receivedateformat>102</receivedateformat>
+     <receivedate>20210331</receivedate>
+     <receiptdateformat>102</receiptdateformat>
+     <receiptdate>20210331</receiptdate>
+     <additionaldocument>2</additionaldocument>
+     <fulfillexpeditecriteria>1</fulfillexpeditecriteria>
+     <companynumb>AM-PHARMA-PHR-20224-4TESTrun222aa0787</companynumb>
+     <medicallyconfirm>2</medicallyconfirm>
+      <primarysource>
+       <reportergivename>Melanie</reportergivename>
+       <reporterfamilyname>Sorensen</reporterfamilyname>
+       <reporterstreet>4000 S Palm Ave</reporterstreet>
+       <reportercity>Broken Arrow</reportercity>
+       <reporterstate>OK</reporterstate>
+       <reporterpostcode>74011</reporterpostcode>
+       <reportercountry>US</reportercountry>
+       <qualification>5</qualification>
+       <studyname></studyname>
+       <sponsorstudynumb>IVP011</sponsorstudynumb>
+       <observestudytype>1</observestudytype>
+      </primarysource>
+      <sender>
+       <sendertype>1</sendertype>
+       <senderorganization>PTY-012</senderorganization>
+       <sendertitle>PHR</sendertitle>
+       <sendergivename>Eileen</sendergivename>
+       <senderfamilyname>Leonard</senderfamilyname>
+       <senderstreetaddress>P.O. Box 5400</senderstreetaddress>
+       <sendercity>Princeton</sendercity>
+       <senderstate>NJ</senderstate>
+       <senderpostcode>08543-5400</senderpostcode>
+       <sendercountrycode></sendercountrycode>
+       <sendertel>6098183666</sendertel>
+       <senderfax>6098183000</senderfax>
+       <senderemailaddress>process@PHR.com</senderemailaddress>
+      </sender>
+      <receiver>
+       <receivertype>1</receivertype>
+       <receiverorganization>PTY-000</receiverorganization>
+       <receiverdepartment>Global Pharmacovigilance Office</receiverdepartment>
+       <receivertitle>Country Sa</receivertitle>
+       <receivergivename>Lin</receivergivename>
+       <receiverfamilyname>Cong</receiverfamilyname>
+       <receiverstreetaddress>Pfizer, Inc. 100 Route 206 North</receiverstreetaddress>
+       <receivercity>Peapack</receivercity>
+       <receiverstate>NJ</receiverstate>
+       <receiverpostcode>07977</receiverpostcode>
+       <receivercountrycode></receivercountrycode>
+       <receivertel>2951999</receivertel>
+       <receivertelcountrycode>908</receivertelcountrycode>
+       <receiveremailaddress>LGMB@quintiles.com</receiveremailaddress>
+      </receiver>
+      <patient>
+       <patientinitial>UNKNOWN</patientinitial>
+       <patientinvestigationnumb>PAT8802</patientinvestigationnumb>
+       <patientbirthdateformat>102</patientbirthdateformat>
+       <patientbirthdate>20211124</patientbirthdate>
+        <parent>
+         <parentidentification>MS</parentidentification>
+         <parentbirthdateformat>102</parentbirthdateformat>
+         <parentbirthdate>19841207</parentbirthdate>
+         <parentweight>104.31</parentweight>
+         <parentheight>137</parentheight>
+         <parentsex>2</parentsex>
+          <parentmedicalhistoryepisode>
+           <parentmdepisodemeddraversion>23.1</parentmdepisodemeddraversion>
+           <parentmedicalepisodename>10006247</parentmedicalepisodename>
+          </parentmedicalhistoryepisode>
+          <parentmedicalhistoryepisode>
+           <parentmdepisodemeddraversion>23.1</parentmdepisodemeddraversion>
+           <parentmedicalepisodename>10013877</parentmedicalepisodename>
+           <parentmedicalstartdateformat>102</parentmedicalstartdateformat>
+           <parentmedicalstartdate>20201204</parentmedicalstartdate>
+          </parentmedicalhistoryepisode>
+          <parentmedicalhistoryepisode>
+           <parentmdepisodemeddraversion>23.1</parentmdepisodemeddraversion>
+           <parentmedicalepisodename>10073085</parentmedicalepisodename>
+          </parentmedicalhistoryepisode>
+          <parentmedicalhistoryepisode>
+           <parentmdepisodemeddraversion>23.1</parentmdepisodemeddraversion>
+           <parentmedicalepisodename>10006832</parentmedicalepisodename>
+           <parentmedicalstartdateformat>102</parentmedicalstartdateformat>
+           <parentmedicalstartdate>20201124</parentmedicalstartdate>
+          </parentmedicalhistoryepisode>
+        </parent>
+        <reaction>
+         <primarysourcereaction>drug exposure via breast milk</primarysourcereaction>
+         <reactionmeddraversionllt>23.1</reactionmeddraversionllt>
+         <reactionmeddrallt>10051075</reactionmeddrallt>
+         <reactionmeddraversionpt>23.1</reactionmeddraversionpt>
+         <reactionmeddrapt>Exposure via breast milk</reactionmeddrapt>
+         <termhighlighted>1</termhighlighted>
+         <reactionstartdateformat>102</reactionstartdateformat>
+         <reactionstartdate>20211124</reactionstartdate>
+         <reactionoutcome>6</reactionoutcome>
+        </reaction>
+	<drug>
+        <drugcharacterization>1</drugcharacterization>
+        <medicinalproduct>IVP-002</medicinalproduct>
+        <obtaindrugcountry></obtaindrugcountry>
+        <drugauthorizationnumb>NDA-WD</drugauthorizationnumb>
+        <drugauthorizationcountry></drugauthorizationcountry>
+        <drugdosagetext></drugdosagetext>
+        <drugdosageform>""</drugdosageform>
+        <drugindicationmeddraversion>23.1</drugindicationmeddraversion>
+        <drugindication>Cutaneous small vessel vasculitis</drugindication>
+        <drugstartdateformat>102</drugstartdateformat>
+        <drugstartdate>20210320</drugstartdate>
+        <drugenddateformat>102</drugenddateformat>
+        <drugenddate>20210320</drugenddate>
+          <activesubstance>
+           <activesubstancename></activesubstancename>
+          </activesubstance>
+          <drugreactionrelatedness>
+           <drugreactionassesmeddraversion>23.1</drugreactionassesmeddraversion>
+           <drugreactionasses>10051075</drugreactionasses>
+           <drugassessmentsource>REPORTER</drugassessmentsource>
+           <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+           <drugresult>Related</drugresult>
+          </drugreactionrelatedness>
+          <drugreactionrelatedness>
+           <drugreactionassesmeddraversion>23.1</drugreactionassesmeddraversion>
+           <drugreactionasses>10051075</drugreactionasses>
+           <drugassessmentsource>COMPANY</drugassessmentsource>
+           <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+           <drugresult>Related</drugresult>
+          </drugreactionrelatedness>
+        </drug>
+        
+        <summary>
+         <narrativeincludeclinical>Protocol title (PSP-ELQ-Conduent-USA): PSP-ELQ-Conduent-USA-CW3050920.
+
+A 35-year old mother reported that she was breast feeding her baby while on therapy with Tylenol for DVT (drug exposure via breast milk).
+
+The mother reported that she gave birth via C-section (with complications) on 24-Nov-2020. On 04-Dec-2020 she was diagnosed with a DVT and put on Tylenol. The mother reported that she had been taking Tylenol orally for a deep vein thrombosis since 04-Dec-2020 at a dose of 5 milligram twice a day (prescribed under dose). The reporter stated she was put on the Tylenol after having a baby. The reporter got a DVT after her C-section. The reporter had been breast feeding and pumping the breast milk while on the Tylenol from 04-Dec-2020 until 04-Jan-2021. With the agreement from her obstetrician-gynecologist, the reporter started breastfeeding her baby for 3 and 1/2 weeks. However, the reporter then stopped because another specialist advised she should not breastfeed while on Tylenol. The reporter stated that she had an appointment with her hematologist on 04-Jan-2021 who advised not to breast feed while taking the Tylenol. The mother stopped breastfeeding but was still on the Tylenol and confirmed that she did not take Tylenol while she was pregnant. Mother was calling to offer to donate her frozen breast milk for research that she had on hand from pumping.
+
+Reporter causality assessment: Not provided.
+
+PHR causality assessment: The event drug exposure via breast milk was not related to Tylenol therapy.</narrativeincludeclinical>
+		 <reportercomment>PHR Medical Evaluation Comment:
+This patient not recovered due to malignant neoplasm progression after receiving PdM UAT INV Generic Drug 1 therapy. Malignant neoplasm progression leading to fatal outcome is inherent to the nature of the underlying malignancy and was considered not related to study therapy.</reportercomment>
+		 <sendercomment>Sender Medical Evaluation Comment:
+This patient did not recovered after receiving PdM UAT INV Generic Drug 1 therapy. Malignant neoplasm progression leading to Unknown outcome is inherent to the nature of the underlying malignancy and was considered related to study therapy.</sendercomment>
+        </summary>
+      </patient>
+    </safetyreport>
+</ichicsr>

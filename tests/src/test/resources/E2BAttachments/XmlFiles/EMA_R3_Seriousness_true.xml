@@ -1,0 +1,1821 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MCCI_IN200100UV01 xmlns="urn:hl7-org:v3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 http://eudravigilance.ema.europa.eu/XSD/multicacheschemas/MCCI_IN200100UV01.xsd" ITSVersion="XML_1.0">
+  <id root="2.16.840.1.113883.3.989.2.1.3.22" extension="ICHICSR-EVHUMAN-seriousnesstestcase3"/>
+  <creationTime value="20220518012459"/>
+  <responseModeCode code="D"/>
+  <interactionId root="2.16.840.1.113883.1.6" extension="MCCI_IN200100UV01"/>
+  <name codeSystem="2.16.840.1.113883.3.989.2.1.1.1" code="1"/>
+  <PORR_IN049016UV>
+    <id root="2.16.840.1.113883.3.989.2.1.3.1" extension="US-PTY-000-2022IVP0019073"/>
+    <creationTime value="20220518012506"/>
+    <interactionId root="2.16.840.1.113883.1.6" extension="PORR_IN049016UV3"/>
+    <processingCode code="P"/>
+    <processingModeCode code="T"/>
+    <acceptAckCode code="AL"/>
+    <receiver typeCode="RCV">
+      <device classCode="DEV" determinerCode="INSTANCE">
+        <id root="2.16.840.1.113883.3.989.2.1.3.12" extension="PTY-000"/>
+      </device>
+    </receiver>
+    <sender typeCode="SND">
+      <device classCode="DEV" determinerCode="INSTANCE">
+        <id root="2.16.840.1.113883.3.989.2.1.3.11" extension="PTY-011"/>
+      </device>
+    </sender>
+    <controlActProcess classCode="CACT" moodCode="EVN">
+      <code code="PORR_TE049016UV" codeSystem="2.16.840.1.113883.1.18"/>
+      <effectiveTime value="20220518124814"/>
+      <subject typeCode="SUBJ">
+        <investigationEvent classCode="INVSTG" moodCode="EVN">
+          <id extension="US-PTY-000-2022IVP0019073" root="2.16.840.1.113883.3.989.2.1.3.1"/>
+          <id extension="US-PTY-000-2022IVP0019073" root="2.16.840.1.113883.3.989.2.1.3.2"/>
+          <code code="PAT_ADV_EVNT" codeSystem="2.16.840.1.113883.5.4"/>
+          <text>Case Narrative</text>
+          <statusCode code="active"/>
+          <effectiveTime>
+            <low value="20220503124700"/>
+          </effectiveTime>
+          <availabilityTime value="20220504124700"/>
+          <component typeCode="COMP">
+            <adverseEventAssessment classCode="INVSTG" moodCode="EVN">
+              <subject1 typeCode="SBJ">
+                <primaryRole classCode="INVSBJ">
+                  <player1 classCode="PSN" determinerCode="INSTANCE">
+                    <name>MR</name>
+                    <birthTime value="19920501"/>
+                    <asIdentifiedEntity classCode="IDENT">
+                      <id nullFlavor="MSK" root="2.16.840.1.113883.3.989.2.1.3.10"/>
+                      <code code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.4" displayName="Investigation"/>
+                    </asIdentifiedEntity>
+                    <role classCode="PRS">
+                      <code code="PRN" codeSystem="2.16.840.1.113883.5.111"/>
+                      <associatedPerson classCode="PSN" determinerCode="INSTANCE">
+                        <name>MRS</name>
+                        <administrativeGenderCode code="2" codeSystem="1.0.5218"/>
+                        <birthTime value="19720501"/>
+                      </associatedPerson>
+                      <subjectOf2 typeCode="SBJ">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="age"/>
+                          <value xsi:type="PQ" value="50" unit="a"/>
+                        </observation>
+                      </subjectOf2>
+                      <subjectOf2 typeCode="SBJ">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="22" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="lastMenstrualPeriodDate"/>
+                          <value xsi:type="TS" value="19920501"/>
+                        </observation>
+                      </subjectOf2>
+                      <subjectOf2 typeCode="SBJ">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.19"/>
+                          <value xsi:type="PQ" value="5"/>
+                        </observation>
+                      </subjectOf2>
+                      <subjectOf2 typeCode="SBJ">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="7" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="bodyWeight"/>
+                          <value xsi:type="PQ" value="55" unit="kg"/>
+                        </observation>
+                      </subjectOf2>
+                      <subjectOf2 typeCode="SBJ">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="17" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="height"/>
+                          <value xsi:type="PQ" value="13" unit="cm"/>
+                        </observation>
+                      </subjectOf2>
+                      <subjectOf2 typeCode="SBJ">
+                        <organizer classCode="CATEGORY" moodCode="EVN">
+                          <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.20" codeSystemVersion="1.0" displayName="relevantMedicalHistoryAndConcurrentConditions"/>
+                          <component typeCode="COMP">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="10016558" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0"/>
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220503"/>
+                                <high value="20220504"/>
+                              </effectiveTime>
+                              <outboundRelationship2 typeCode="COMP">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="10" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="comment"/>
+                                  <value xsi:type="ED">New Parent's Medical History Comments</value>
+                                </observation>
+                              </outboundRelationship2>
+                              <outboundRelationship2 typeCode="EXPL">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="38" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="familyHistory"/>
+                                  <value xsi:type="BL" value="true"/>
+                                </observation>
+                              </outboundRelationship2>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="continuing"/>
+                                  <value xsi:type="BL" value="false"/>
+                                </observation>
+                              </inboundRelationship>
+                            </observation>
+                          </component>
+                          <component typeCode="COMP">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="18" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="historyAndConcurrentConditionText"/>
+                              <value xsi:type="ED">New Parent Comments</value>
+                            </observation>
+                          </component>
+                        </organizer>
+                      </subjectOf2>
+                      <subjectOf2 typeCode="SBJ">
+                        <organizer classCode="CATEGORY" moodCode="EVN">
+                          <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.20" codeSystemVersion="1.0" displayName="drugHistory"/>
+                          <component typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220503"/>
+                                <high value="20220505"/>
+                              </effectiveTime>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <code code="3379935" codeSystem="TBD-MPID"/>
+                                    <name>wonder</name>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <outboundRelationship2 typeCode="RSON">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="indication"/>
+                                  <value xsi:type="CE" code="10016558" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0"/>
+                                </observation>
+                              </outboundRelationship2>
+                              <outboundRelationship2 typeCode="CAUS">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="reaction"/>
+                                  <value xsi:type="CE" code="10037844" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0"/>
+                                </observation>
+                              </outboundRelationship2>
+                            </substanceAdministration>
+                          </component>
+                          <component typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220503"/>
+                                <high value="20220505"/>
+                              </effectiveTime>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-PhPID"/>
+                                    <name>
+                                      <delimiter qualifier="INV"/>
+                                      <delimiter qualifier="SCI"/>
+                                      <delimiter qualifier="TMK"/>
+                                      <delimiter qualifier="STR"/>
+                                      <delimiter qualifier="FRM"/>
+                                      <delimiter qualifier="CON"/>
+                                      <delimiter qualifier="DEV"/>
+                                      <delimiter qualifier="USE"/>wonder
+                                      </name>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <outboundRelationship2 typeCode="RSON">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="indication"/>
+                                  <value xsi:type="CE" code="10016558" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0"/>
+                                </observation>
+                              </outboundRelationship2>
+                              <outboundRelationship2 typeCode="CAUS">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="reaction"/>
+                                  <value xsi:type="CE" code="10037844" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0"/>
+                                </observation>
+                              </outboundRelationship2>
+                            </substanceAdministration>
+                          </component>
+                        </organizer>
+                      </subjectOf2>
+                    </role>
+                  </player1>
+                  <subjectOf1 typeCode="SBJ">
+                    <researchStudy classCode="CLNTRL" moodCode="EVN">
+                      <id root="2.16.840.1.113883.3.989.2.1.3.5"/>
+                      <code codeSystem="2.16.840.1.113883.3.989.2.1.1.8"/>
+                      <authorization typeCode="AUTH">
+                        <studyRegistration classCode="ACT" moodCode="EVN">
+                          <id root="2.16.840.1.113883.3.989.2.1.3.6"/>
+                          <author typeCode="AUT">
+                            <territorialAuthority classCode="TERR">
+                              <governingPlace classCode="COUNTRY" determinerCode="INSTANCE">
+                                <code codeSystem="1.0.3166.1.2.2"/>
+                              </governingPlace>
+                            </territorialAuthority>
+                          </author>
+                        </studyRegistration>
+                      </authorization>
+                    </researchStudy>
+                  </subjectOf1>
+                  <subjectOf2 typeCode="SBJ">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="age"/>
+                      <value xsi:type="PQ" value="30" unit="a"/>
+                    </observation>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="16" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="gestationPeriod"/>
+                      <value xsi:type="PQ" value="34" unit="d"/>
+                    </observation>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="ageGroup"/>
+                      <value xsi:type="CE" code="5" codeSystem="2.16.840.1.113883.3.989.2.1.1.9" codeSystemVersion="1.0"/>
+                    </observation>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="7" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="bodyWeight"/>
+                      <value xsi:type="PQ" value="67" unit="kg"/>
+                    </observation>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="17" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="height"/>
+                      <value xsi:type="PQ" value="13" unit="cm"/>
+                    </observation>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="22" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="lastMenstrualPeriodDate"/>
+                      <value xsi:type="TS" value="20210202"/>
+                    </observation>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <organizer classCode="CATEGORY" moodCode="EVN">
+                      <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.20" codeSystemVersion="2.0" displayName="relevantMedicalHistoryAndConcurrentConditions"/>
+                      <component typeCode="COMP">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="10037844" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0"/>
+                          <effectiveTime xsi:type="IVL_TS">
+                            <low value="20220502"/>
+                            <high value="20220503"/>
+                          </effectiveTime>
+                          <outboundRelationship2 typeCode="COMP">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="10" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="comment"/>
+                              <value xsi:type="ED">New Patient's Medical History Comments</value>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="38" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="familyHistory"/>
+                              <value xsi:type="ED">true</value>
+                            </observation>
+                          </outboundRelationship2>
+                          <inboundRelationship typeCode="REFR">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="13" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="continuing"/>
+                              <value xsi:type="BL" value="false"/>
+                            </observation>
+                          </inboundRelationship>
+                        </observation>
+                      </component>
+                      <component typeCode="COMP">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="18" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="historyAndConcurrentConditionText"/>
+                          <value xsi:type="ED">No Comments</value>
+                        </observation>
+                      </component>
+                      <component typeCode="COMP">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="11" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="concomitantTherapy"/>
+                          <value xsi:type="BL" value="false"/>
+                        </observation>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <organizer classCode="CATEGORY" moodCode="EVN">
+                      <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.20" codeSystemVersion="2.0" displayName="drugHistory"/>
+                      <component typeCode="COMP">
+                        <substanceAdministration classCode="SBADM" moodCode="EVN">
+                          <effectiveTime xsi:type="IVL_TS">
+                            <low value="20220502"/>
+                            <high value="20220503"/>
+                          </effectiveTime>
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <code codeSystem="TBD-MPID" codeSystemVersion="3379907"/>
+                                <name>
+                                  <delimiter qualifier="INV"/>
+                                  <delimiter qualifier="SCI"/>
+                                  <delimiter qualifier="TMK"/>
+                                  <delimiter qualifier="STR"/>
+                                  <delimiter qualifier="FRM"/>
+                                  <delimiter qualifier="CON"/>
+                                  <delimiter qualifier="DEV"/>
+                                  <delimiter qualifier="USE"/>wonder
+                                  </name>
+                              </kindOfProduct>
+                            </instanceOfKind>
+                          </consumable>
+                          <outboundRelationship2 typeCode="RSON">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="indication"/>
+                              <value xsi:type="CE" code="10037844" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0"/>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="CAUS">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="reaction"/>
+                              <value xsi:type="CE" code="10016558" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0"/>
+                            </observation>
+                          </outboundRelationship2>
+                        </substanceAdministration>
+                      </component>
+                      <component typeCode="COMP">
+                        <substanceAdministration classCode="SBADM" moodCode="EVN">
+                          <effectiveTime xsi:type="IVL_TS">
+                            <low value="20220502"/>
+                            <high value="20220503"/>
+                          </effectiveTime>
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <code codeSystem="TBD-PhPID"/>
+                                <name>
+                                  <delimiter qualifier="INV"/>
+                                  <delimiter qualifier="SCI"/>
+                                  <delimiter qualifier="TMK"/>
+                                  <delimiter qualifier="STR"/>
+                                  <delimiter qualifier="FRM"/>
+                                  <delimiter qualifier="CON"/>
+                                  <delimiter qualifier="DEV"/>
+                                  <delimiter qualifier="USE"/>wonder
+                                  </name>
+                              </kindOfProduct>
+                            </instanceOfKind>
+                          </consumable>
+                          <outboundRelationship2 typeCode="RSON">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="indication"/>
+                              <value xsi:type="CE" code="10037844" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0"/>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="CAUS">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="reaction"/>
+                              <value xsi:type="CE" code="10016558" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0"/>
+                            </observation>
+                          </outboundRelationship2>
+                        </substanceAdministration>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <code code="5" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="autopsy"/>
+                      <value xsi:type="BL" value="true"/>
+                    </observation>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <id root="154eb889-958b-45f2-a02f-42d4d6f4657f"/>
+                      <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="reaction"/>
+                      <effectiveTime xsi:type="IVL_TS">
+                        <low value="20220426"/>
+                        <high value="20220504"/>
+                      </effectiveTime>
+                      <value xsi:type="CE" code="10016558" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0">
+                        <originalText language="abk">fever</originalText>
+                      </value>
+                      <location typeCode="LOC">
+                        <locatedEntity classCode="LOCE">
+                          <locatedPlace classCode="COUNTRY" determinerCode="INSTANCE">
+                            <code code="US" codeSystem="1.0.3166.1.2.2"/>
+                          </locatedPlace>
+                        </locatedEntity>
+                      </location>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="30" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="reactionForTranslation"/>
+                          <value xsi:type="ED">fever</value>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="37" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="termHighlightedByReporter"/>
+                          <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.10" code="1"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="34" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="resultsInDeath"/>
+                          <value xsi:type="BL" nullFlavor="NI"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="21" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="isLifeThreatening"/>
+                          <value xsi:type="BL" value="true"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="33" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="requiresInpatientHospitalization"/>
+                          <value xsi:type="BL" value="true"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="35" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="resultsInPersistentOrSignificantDisability"/>
+                          <value xsi:type="BL" nullFlavor="NI"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="12" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="congenitalAnomalyBirthDefect"/>
+                          <value xsi:type="BL" nullFlavor="NI"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="26" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="otherMedicallyImportantCondition"/>
+                          <value xsi:type="BL" value="true"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="27" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="outcome"/>
+                          <value xsi:type="CE" code="0" codeSystem="2.16.840.1.113883.3.989.2.1.1.11" codeSystemVersion="1.0"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="24" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="medicalConfirmationByHealthProfessional"/>
+                          <value xsi:type="BL" value="true"/>
+                        </observation>
+                      </outboundRelationship2>
+                    </observation>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <observation classCode="OBS" moodCode="EVN">
+                      <id root="2baa28d6-c9e8-4e6c-93e9-5b860b314220"/>
+                      <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="reaction"/>
+                      <effectiveTime xsi:type="IVL_TS">
+                        <low value="20220426"/>
+                        <width value="12" unit="h"/>
+                      </effectiveTime>
+                      <value xsi:type="CE" code="10016558" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0">
+                        <originalText language="abk">fever</originalText>
+                      </value>
+                      <location typeCode="LOC">
+                        <locatedEntity classCode="LOCE">
+                          <locatedPlace classCode="COUNTRY" determinerCode="INSTANCE">
+                            <code code="US" codeSystem="1.0.3166.1.2.2"/>
+                          </locatedPlace>
+                        </locatedEntity>
+                      </location>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="30" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="reactionForTranslation"/>
+                          <value xsi:type="ED">fever</value>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="37" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="termHighlightedByReporter"/>
+                          <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.10" code="1"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="34" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="resultsInDeath"/>
+                          <value xsi:type="BL" nullFlavor="NI"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="21" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="isLifeThreatening"/>
+                          <value xsi:type="BL" value="true"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="33" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="requiresInpatientHospitalization"/>
+                          <value xsi:type="BL" value="true"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="35" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="resultsInPersistentOrSignificantDisability"/>
+                          <value xsi:type="BL" nullFlavor="NI"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="12" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="congenitalAnomalyBirthDefect"/>
+                          <value xsi:type="BL" nullFlavor="NI"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="26" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="otherMedicallyImportantCondition"/>
+                          <value xsi:type="BL" value="true"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="27" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="outcome"/>
+                          <value xsi:type="CE" code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.11" codeSystemVersion="1.0"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="24" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="medicalConfirmationByHealthProfessional"/>
+                          <value xsi:type="BL" value="true"/>
+                        </observation>
+                      </outboundRelationship2>
+                    </observation>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <organizer classCode="CATEGORY" moodCode="EVN">
+                      <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.20" codeSystemVersion="2.0" displayName="testsAndProceduresRelevantToTheInvestigation"/>
+                      <component typeCode="COMP">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="10016558" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0">
+                            <originalText>fever</originalText>
+                          </code>
+                          <effectiveTime value="20220504"/>
+                          <value xsi:type="IVL_PQ">
+                            <center value="3233" unit="{#}/[HPF]"/>
+                          </value>
+                          <interpretationCode code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.12"/>
+                          <referenceRange typeCode="REFV">
+                            <observationRange classCode="OBS" moodCode="EVN.CRT">
+                              <value xsi:type="PQ" value="2" unit="mg/dl"/>
+                              <interpretationCode code="L" codeSystem="2.16.840.1.113883.5.83"/>
+                            </observationRange>
+                          </referenceRange>
+                          <referenceRange typeCode="REFV">
+                            <observationRange classCode="OBS" moodCode="EVN.CRT">
+                              <value xsi:type="PQ" value="3" unit="mg/dl"/>
+                              <interpretationCode code="H" codeSystem="2.16.840.1.113883.5.83"/>
+                            </observationRange>
+                          </referenceRange>
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="10" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="comment"/>
+                              <value xsi:type="ED">Patient Lab Test</value>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="25" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.1" displayName="moreInformationAvailable"/>
+                              <value xsi:type="BL" value="true"/>
+                            </observation>
+                          </outboundRelationship2>
+                        </observation>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <organizer classCode="CATEGORY" moodCode="EVN">
+                      <code code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.20" codeSystemVersion="2.0" displayName="drugInformation"/>
+                      <component typeCode="COMP">
+                        <substanceAdministration classCode="SBADM" moodCode="EVN">
+                          <id root="a154x0000062YIgAAM"/>
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <code codeSystem="TBD-MPID"/>
+                                <name>
+                                  <delimiter qualifier="INV"/>
+                                  <delimiter qualifier="SCI"/>
+                                  <delimiter qualifier="TMK"/>
+                                  <delimiter qualifier="STR"/>
+                                  <delimiter qualifier="FRM"/>
+                                  <delimiter qualifier="CON"/>
+                                  <delimiter qualifier="DEV"/>
+                                  <delimiter qualifier="USE"/>wonder
+                                  </name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <id root="2.16.840.1.113883.3.989.2.1.3.4"/>
+                                      <holder typeCode="HLD">
+                                        <role classCode="HLD">
+                                          <playingOrganization classCode="ORG" determinerCode="INSTANCE">
+                                            <name>Drugs R Us (France)</name>
+                                          </playingOrganization>
+                                        </role>
+                                      </holder>
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <code code="AL" codeSystem="1.0.3166.1.2.2"/>
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="26" unit="kBq"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>Starch</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="24" unit="10*6/mL"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>Quail egss</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="23" unit="10*6/kg"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>Agar jelly</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="25" unit="Bq"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>IVP Ingredient 1</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="22" unit="10*6.[iU]"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>Balsamic vinegar</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="25" unit="Bq"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>IVP Ingredient 1</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="21" unit="%"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>Paracetamol</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" displayName="retailSupply"/>
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>AF</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <outboundRelationship1 typeCode="SAS">
+                            <pauseQuantity value="12" unit="h"/>
+                            <actReference classCode="OBS" moodCode="EVN">
+                              <id root="a0g4x000002bMlQAAU"/>
+                            </actReference>
+                          </outboundRelationship1>
+                          <outboundRelationship1 typeCode="SAE">
+                            <pauseQuantity value="21" unit="h"/>
+                            <actReference classCode="OBS" moodCode="EVN">
+                              <id root="a0g4x000002bMlQAAU"/>
+                            </actReference>
+                          </outboundRelationship1>
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="6" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="blinded"/>
+                              <value xsi:type="BL" value="false"/>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <period value="23" unit="h"/>
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <low value="20220503"/>
+                                  <high value="20220504"/>
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <width value="48" unit="h"/>
+                                </comp>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <period value="23" unit="h"/>
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <low value="20220503"/>
+                                  <high value="20220504"/>
+                                </comp>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <period value="23" unit="h"/>
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <low value="20220503"/>
+                                  <width value="48" unit="h"/>
+                                </comp>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <period value="23" unit="h"/>
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <low value="20220503"/>
+                                  <width value="48" unit="h"/>
+                                </comp>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <period value="23" unit="h"/>
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <width value="48" unit="h"/>
+                                  <high value="20220504"/>
+                                </comp>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <period value="23" unit="h"/>
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <width value="48" unit="h"/>
+                                  <high value="20220504"/>
+                                </comp>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="SUMM">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="14" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="cumulativeDoseToReaction"/>
+                              <value xsi:type="PQ" value="32" unit="%"/>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="16" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="gestationPeriod"/>
+                              <value xsi:type="PQ" value="22" unit="d"/>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="31" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="recurranceOfReaction"/>
+                              <value xsi:type="CE" code="NA" codeSystem="2.16.840.1.113883.3.989.2.1.1.16" codeSystemVersion="G.k.9.i.4.CSV"/>
+                              <outboundRelationship1 typeCode="REFR">
+                                <actReference classCode="OBS" moodCode="EVN">
+                                  <id root="a0g4x000002bMlQAAU"/>
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="REFR">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="9" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="codedDrugInformation"/>
+                              <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.17" code="1"/>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="REFR">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="additionalInformation"/>
+                              <value xsi:type="ST">Additional Information Non Study Product Comments</value>
+                            </observation>
+                          </outboundRelationship2>
+                          <inboundRelationship typeCode="RSON">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.0" displayName="indication"/>
+                              <value xsi:type="CE" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0" code="10016558">
+                                <originalText>fever</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="1.0" displayName="sourceReporter"/>
+                                </assignedEntity>
+                              </performer>
+                            </observation>
+                          </inboundRelationship>
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code codeSystem="2.16.840.1.113883.3.989.2.1.1.15" code="0"/>
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                      <component typeCode="COMP">
+                        <substanceAdministration classCode="SBADM" moodCode="EVN">
+                          <id root="a154x0000062YIgAAM"/>
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <code codeSystem="TBD-PhPID"/>
+                                <name>wonder</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <id root="2.16.840.1.113883.3.989.2.1.3.4"/>
+                                      <holder typeCode="HLD">
+                                        <role classCode="HLD">
+                                          <playingOrganization classCode="ORG" determinerCode="INSTANCE">
+                                            <name>Drugs R Us (France)</name>
+                                          </playingOrganization>
+                                        </role>
+                                      </holder>
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <code code="AL" codeSystem="1.0.3166.1.2.2"/>
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="26" unit="kBq"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>Starch</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="24" unit="10*6/mL"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>Quail egss</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="23" unit="10*6/kg"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>Agar jelly</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="25" unit="Bq"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>IVP Ingredient 1</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="22" unit="10*6.[iU]"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>Balsamic vinegar</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="25" unit="Bq"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>IVP Ingredient 1</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="21" unit="%"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <code codeSystem="TBD-Substance"/>
+                                    <name>Paracetamol</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" displayName="retailSupply"/>
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>AF</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <outboundRelationship1 typeCode="SAS">
+                            <pauseQuantity value="12" unit="h"/>
+                            <actReference classCode="OBS" moodCode="EVN">
+                              <id root="a0g4x000002bMlQAAU"/>
+                            </actReference>
+                          </outboundRelationship1>
+                          <outboundRelationship1 typeCode="SAE">
+                            <pauseQuantity value="21" unit="h"/>
+                            <actReference classCode="OBS" moodCode="EVN">
+                              <id root="a0g4x000002bMlQAAU"/>
+                            </actReference>
+                          </outboundRelationship1>
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="6" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="blinded"/>
+                              <value xsi:type="BL" value="false"/>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220503"/>
+                                <high value="20220504"/>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220503"/>
+                                <width value="48" unit="h"/>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="IVL_TS">
+                                <width value="48" unit="h"/>
+                                <high value="20220504"/>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <period value="23" unit="h"/>
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <low value="20220503"/>
+                                </comp>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <period value="23" unit="h"/>
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <high value="20220504"/>
+                                </comp>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="SXPR_TS">
+                                <comp xsi:type="PIVL_TS">
+                                  <period value="23" unit="h"/>
+                                </comp>
+                                <comp xsi:type="IVL_TS" operator="A">
+                                  <width value="48" unit="h"/>
+                                </comp>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="PIVL_TS">
+                                <period value="23" unit="h"/>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="IVL_TS">
+                                <low value="20220503"/>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="IVL_TS">
+                                <high value="20220504"/>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <text>45.000% BID</text>
+                              <effectiveTime xsi:type="IVL_TS">
+                                <width value="48" unit="h"/>
+                              </effectiveTime>
+                              <routeCode code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.14" codeSystemVersion="2.2"/>
+                              <doseQuantity value="45" unit="%"/>
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <lotNumberText>432432</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode codeSystem="TBD-DoseForm">
+                                      <originalText>Tablet</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                              <inboundRelationship typeCode="REFR">
+                                <observation classCode="OBS" moodCode="EVN">
+                                  <code code="28" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="parentRouteOfAdministration"/>
+                                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.14">
+                                    <originalText>1</originalText>
+                                  </value>
+                                </observation>
+                              </inboundRelationship>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="SUMM">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="14" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="cumulativeDoseToReaction"/>
+                              <value xsi:type="PQ" value="32" unit="%"/>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="16" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="gestationPeriod"/>
+                              <value xsi:type="PQ" value="22" unit="d"/>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="31" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="recurranceOfReaction"/>
+                              <value xsi:type="CE" code="NA" codeSystem="2.16.840.1.113883.3.989.2.1.1.16" codeSystemVersion="G.k.9.i.4.CSV"/>
+                              <outboundRelationship1 typeCode="REFR">
+                                <actReference classCode="OBS" moodCode="EVN">
+                                  <id root="a0g4x000002bMlQAAU"/>
+                                </actReference>
+                              </outboundRelationship1>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="REFR">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="9" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="codedDrugInformation"/>
+                              <value xsi:type="CE" codeSystem="2.16.840.1.113883.3.989.2.1.1.17" code="1"/>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="REFR">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="additionalInformation"/>
+                              <value xsi:type="ST">Additional Information Non Study Product Comments</value>
+                            </observation>
+                          </outboundRelationship2>
+                          <inboundRelationship typeCode="RSON">
+                            <observation classCode="OBS" moodCode="EVN">
+                              <code code="19" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="1.0" displayName="indication"/>
+                              <value xsi:type="CE" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="22.0" code="10016558">
+                                <originalText>fever</originalText>
+                              </value>
+                              <performer typeCode="PRF">
+                                <assignedEntity classCode="ASSIGNED">
+                                  <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="1.0" displayName="sourceReporter"/>
+                                </assignedEntity>
+                              </performer>
+                            </observation>
+                          </inboundRelationship>
+                          <inboundRelationship typeCode="CAUS">
+                            <act classCode="ACT" moodCode="EVN">
+                              <code codeSystem="2.16.840.1.113883.3.989.2.1.1.15" code="0"/>
+                            </act>
+                          </inboundRelationship>
+                        </substanceAdministration>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                </primaryRole>
+              </subject1>
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="interventionCharacterization"/>
+                  <value xsi:type="CE" code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="G.k.1.CSV"/>
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="a154x0000062YIgAAM"/>
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" displayName="causality"/>
+                  <value xsi:type="CE" code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="G.k.1.CSV"/>
+                  <subject1 typeCode="SUBJ">
+                    <adverseEffectReference classCode="OBS" moodCode="EVN">
+                      <id root="a0g4x000002bMlQAAU"/>
+                    </adverseEffectReference>
+                  </subject1>
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="a154x0000062YIgAAM"/>
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" displayName="causality"/>
+                  <value xsi:type="ST">Unknown</value>
+                  <methodCode>
+                    <originalText>Global Introspection</originalText>
+                  </methodCode>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code>
+                        <originalText>company</originalText>
+                      </code>
+                    </assignedEntity>
+                  </author>
+                  <subject1 typeCode="SUBJ">
+                    <adverseEffectReference classCode="OBS" moodCode="EVN">
+                      <id root="a0g4x000002bMlQAAU"/>
+                    </adverseEffectReference>
+                  </subject1>
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="a154x0000062YIgAAM"/>
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" displayName="causality"/>
+                  <value xsi:type="ST">Not Related</value>
+                  <methodCode>
+                    <originalText>Global Introspection</originalText>
+                  </methodCode>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code>
+                        <originalText>reporter</originalText>
+                      </code>
+                    </assignedEntity>
+                  </author>
+                  <subject1 typeCode="SUBJ">
+                    <adverseEffectReference classCode="OBS" moodCode="EVN">
+                      <id root="a0g4x000002bMlQAAU"/>
+                    </adverseEffectReference>
+                  </subject1>
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="a154x0000062YIgAAM"/>
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="causality"/>
+                  <value xsi:type="CE" code="1" codeSystem="2.16.840.1.113883.3.989.5.1.1.5.3" displayName="Reasonable possibility"/>
+                  <methodCode code="1" codeSystem="2.16.840.1.113883.3.989.5.1.1.5.2" codeSystemVersion="1" displayName="EU Method of Assessment"/>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code code="1" codeSystem="2.16.840.1.113883.3.989.5.1.1.5.4" codeSystemVersion="4" displayName="Investigator"/>
+                    </assignedEntity>
+                  </author>
+                </causalityAssessment>
+              </component>
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="company"/>
+                  <value xsi:type="CE" code="1" codeSystem="2.16.840.1.113883.3.989.5.1.1.5.3" displayName="Reasonable possibility"/>
+                  <methodCode code="1" codeSystem="2.16.840.1.113883.3.989.5.1.1.5.2" codeSystemVersion="1" displayName="EU Method of Assessment"/>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code code="1" codeSystem="2.16.840.1.113883.3.989.5.1.1.5.4" codeSystemVersion="1" displayName="Investigator"/>
+                    </assignedEntity>
+                  </author>
+                </causalityAssessment>
+              </component>
+              <component1 typeCode="COMP">
+                <observationEvent classCode="OBS" moodCode="EVN">
+                  <code code="10" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" displayName="comment"/>
+                  <value xsi:type="ED">Reporter Comments</value>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" displayName="sourceReporter"/>
+                    </assignedEntity>
+                  </author>
+                </observationEvent>
+              </component1>
+              <component1 typeCode="COMP">
+                <observationEvent classCode="OBS" moodCode="EVN">
+                  <code code="15" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="diagnosis"/>
+                  <value xsi:type="CE" codeSystem="2.16.840.1.113883.6.163" code="10016558" codeSystemVersion="22.0"/>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sender"/>
+                    </assignedEntity>
+                  </author>
+                </observationEvent>
+              </component1>
+              <component1 typeCode="COMP">
+                <observationEvent classCode="OBS" moodCode="EVN">
+                  <code code="10" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="comment"/>
+                  <value xsi:type="ED">Company Comments</value>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sender"/>
+                    </assignedEntity>
+                  </author>
+                </observationEvent>
+              </component1>
+            </adverseEventAssessment>
+          </component>
+          <component typeCode="COMP">
+            <observationEvent classCode="OBS" moodCode="EVN">
+              <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" displayName="additionalDocumentsAvailable"/>
+              <value xsi:type="BL" value="false"/>
+            </observationEvent>
+          </component>
+          <component typeCode="COMP">
+            <observationEvent classCode="OBS" moodCode="EVN">
+              <code code="23" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" displayName="localCriteriaForExpedited"/>
+              <value xsi:type="BL" value="true"/>
+            </observationEvent>
+          </component>
+          <component typeCode="COMP">
+            <observationEvent classCode="OBS" moodCode="EVN">
+              <code code="36" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" displayName="summaryAndComment"/>
+              <value xsi:type="ED" language="eng">New Case Assessment - Reporter Comment</value>
+              <author typeCode="AUT">
+                <assignedEntity classCode="ASSIGNED">
+                  <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" displayName="reporter"/>
+                </assignedEntity>
+              </author>
+            </observationEvent>
+          </component>
+          <outboundRelationship typeCode="SPRT">
+            <relatedInvestigation classCode="INVSTG" moodCode="EVN">
+              <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.22" codeSystemVersion="1.0" displayName="initialReport"/>
+              <subjectOf2 typeCode="SUBJ">
+                <controlActEvent classCode="CACT" moodCode="EVN">
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.3" codeSystemVersion="1.0"/>
+                    </assignedEntity>
+                  </author>
+                </controlActEvent>
+              </subjectOf2>
+            </relatedInvestigation>
+          </outboundRelationship>
+          <outboundRelationship typeCode="SPRT">
+            <priorityNumber value="1"/>
+            <relatedInvestigation classCode="INVSTG" moodCode="EVN">
+              <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.22" codeSystemVersion="1.0" displayName="sourceReport"/>
+              <subjectOf2 typeCode="SUBJ">
+                <controlActEvent classCode="CACT" moodCode="EVN">
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <addr>
+                        <streetAddressLine>Avantika</streetAddressLine>
+                        <city>California</city>
+                        <state>California</state>
+                        <postalCode>110085</postalCode>
+                      </addr>
+                      <telecom value="tel:2423434344"/>
+                      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+                        <name>
+                          <prefix>Mr</prefix>
+                          <given>Anuj</given>
+                          <given>kumar</given>
+                          <family>sharma</family>
+                        </name>
+                        <asQualifiedEntity classCode="QUAL">
+                          <code code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.6"/>
+                        </asQualifiedEntity>
+                        <asLocatedEntity classCode="LOCE">
+                          <location classCode="COUNTRY" determinerCode="INSTANCE">
+                            <code code="US" codeSystem="1.0.3166.1.2.2"/>
+                          </location>
+                        </asLocatedEntity>
+                      </assignedPerson>
+                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <name>IT</name>
+                        <assignedEntity classCode="ASSIGNED">
+                          <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <name>TCS</name>
+                          </representedOrganization>
+                        </assignedEntity>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </author>
+                </controlActEvent>
+              </subjectOf2>
+            </relatedInvestigation>
+          </outboundRelationship>
+          <subjectOf1 typeCode="SUBJ">
+            <controlActEvent classCode="CACT" moodCode="EVN">
+              <author typeCode="AUT">
+                <assignedEntity classCode="ASSIGNED">
+                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.7" codeSystemVersion="1.0"/>
+                  <addr>
+                    <streetAddressLine>Address</streetAddressLine>
+                    <city>BNG</city>
+                    <state>Alaska</state>
+                  </addr>
+                  <telecom value="tel: 911234567890123"/>
+                  <telecom value="fax: 911234560000111"/>
+                  <telecom value="mailto: party.sm@iqvia.com"/>
+                  <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+                    <name>
+                      <given>Fname</given>
+                      <given>M</given>
+                      <family>Laname</family>
+                    </name>
+                    <asLocatedEntity classCode="LOCE">
+                      <location classCode="COUNTRY" determinerCode="INSTANCE">
+                        <code codeSystem="1.0.3166.1.2.2"/>
+                      </location>
+                    </asLocatedEntity>
+                  </assignedPerson>
+                  <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <name>Pharma</name>
+                    <assignedEntity classCode="ASSIGNED">
+                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <name>IQVIA</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </representedOrganization>
+                </assignedEntity>
+              </author>
+            </controlActEvent>
+          </subjectOf1>
+          <subjectOf1 typeCode="SUBJ">
+            <controlActEvent classCode="CACT" moodCode="EVN">
+              <id root="2.16.840.1.113883.3.989.2.1.3.3"/>
+            </controlActEvent>
+          </subjectOf1>
+          <subjectOf2 typeCode="SUBJ">
+            <investigationCharacteristic classCode="OBS" moodCode="EVN">
+              <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.23" codeSystemVersion="1.0" displayName="ichReportType"/>
+              <value xsi:type="CE" code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.2"/>
+            </investigationCharacteristic>
+          </subjectOf2>
+          <subjectOf2 typeCode="SUBJ">
+            <investigationCharacteristic classCode="OBS" moodCode="EVN">
+              <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.23" codeSystemVersion="1.0" displayName="otherCaseIds"/>
+              <value xsi:type="BL" nullFlavor="NI"/>
+            </investigationCharacteristic>
+          </subjectOf2>
+          <subjectOf2 typeCode="SUBJ">
+            <investigationCharacteristic classCode="OBS" moodCode="EVN">
+              <value xsi:type="CE">
+                <originalText>MedDRA code change due to internal Review or Expert Opinion</originalText>
+              </value>
+            </investigationCharacteristic>
+          </subjectOf2>
+          <subjectOf2 typeCode="SUBJ">
+            <investigationCharacteristic classCode="OBS" moodCode="EVN">
+              <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.23" codeSystemVersion="2.0" displayName="nullificationAmendmentCode"/>
+              <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.5" codeSystemVersion="C.1.11.1.CSV"/>
+            </investigationCharacteristic>
+          </subjectOf2>
+          <subjectOf2 typeCode="SUBJ">
+            <investigationCharacteristic classCode="OBS" moodCode="EVN">
+              <code code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.23" codeSystemVersion="2.0" displayName="nullificationAmendmentReason"/>
+              <value xsi:type="CE">
+                <originalText>MedDRA code change due to internal Review or Expert Opinion</originalText>
+              </value>
+            </investigationCharacteristic>
+          </subjectOf2>
+        </investigationEvent>
+      </subject>
+    </controlActProcess>
+  </PORR_IN049016UV>
+  <receiver typeCode="RCV">
+    <device classCode="DEV" determinerCode="INSTANCE">
+      <id root="2.16.840.1.113883.3.989.2.1.3.14" extension="PTY-000"/>
+    </device>
+  </receiver>
+  <sender typeCode="SND">
+    <device classCode="DEV" determinerCode="INSTANCE">
+      <id root="2.16.840.1.113883.3.989.2.1.3.13" extension="PTY-011"/>
+    </device>
+  </sender>
+</MCCI_IN200100UV01>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Case Intake Study" parallel="methods" thread-count="3">
+    <parameter name="retry_count" value="1"/>
+
+    <test name="SITD0002">
+        <classes>
+            <class name="web.caseintake.inboxitems.ELEM_89305.VerifyInboxEmailSDColumnsTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_89305.VerifyInboxAffiliateEmailSDColumnsTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_89305.VerifyInboxAS2ColumnsTest"/>
+
+            <class name="web.caseintake.intakeitems.print.ELEM_81783.VerifyPrintReportModalWindowTest"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_81784.VerifySuccessfulNotificationPrintFeatureTest"/>
+
+            <class name="web.caseprocessing.print.ELEM_86806.VerifyCasePrintModalWindowTest"/>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyCasePrintFRCountryTest"/>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyCasePrintUSCountryTest"/>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyLocalCasePrintFRCountryTest"/>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyLocalCasePrintUSCountryTest"/>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyCasePrintOpenLabelProductDEUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyCasePrintBlindedProductReadOnlyUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyCasePrintUnblindingProductDEUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyCasePrintUnblindingProductUnblindingUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_86808.VerifyCasePrintPIIReadOnlyUserTest"/>
+
+            <class name="web.caseprocessing.print.ELEM_86818.VerifyCasePrintCaseForCPReadOnlyUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_86818.VerifyCasePrintCaseForDataEntryUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_86818.VerifyCasePrintCaseForSponsorUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_86818.VerifyCasePrintCaseForUnblindedUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_86818.VerifyCasePrintForOwnerOfCaseTest"/>
+
+            <class name="web.caseprocessing.print.ELEM_88474.VerifyBlindedLabelSponsorUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_88474.VerifyOpenLabelSponsorUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_88474.VerifyUnblindedCheckboxHiddenDataEntryUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_88474.VerifyUnblindedCheckboxHiddenSponsorUserTest"/>
+            <class name="web.caseprocessing.print.ELEM_88474.VerifyUnblindedLabelSponsorUserTest"/>
+
+            <class name="web.caseintake.intakeitems.print.ELEM_83122.VerifyITAFFIntakePrintTest"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_83122.VerifyEmailIntakePrintTest"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_83122.VerifyManualIntakePrintTest"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_83122.VerifyE2BIntakePrintTest"/>
+
+        </classes>
+    </test>
+</suite>

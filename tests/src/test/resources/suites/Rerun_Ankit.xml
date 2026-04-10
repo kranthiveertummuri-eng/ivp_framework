@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Actinium ankit" parallel="classes" thread-count="3">
+    <listeners>
+        <listener class-name="reporting.LightningCustomEmailReport"/>
+    </listeners>
+    <test name="Ankit - Debug">
+        <groups>
+            <run>
+                <include name="ELEM-158576"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.beryllium.*"/>
+        </packages>
+        <!--<classes>
+           &lt;!&ndash; <class name="web.beryllium.CI.cpd.v_8_2.ELEM_175780_CI_Email_CombinationForRegionConstituentsNotSameRegion"/>
+            <class name="web.beryllium.CI.cpd.v_8_2.ELEM_174751_CI_Email_СombinationProductAndConstituentSameRegionLicense"/>
+           &lt;!&ndash; <class name="web.beryllium.CI.cpd.v_8_2.ELEM_174747_CI_Email_ConstituentInformationDiffCountrySameRegion"/>&ndash;&gt;
+           &lt;!&ndash; <class name="web.beryllium.CI.cpd.v_8_2.ELEM_174743_CI_Email_ConstituentСombinationProductSameLicenseCountry"/>&ndash;&gt;&ndash;&gt;
+
+        </classes>-->
+    </test>
+</suite>

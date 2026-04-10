@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Case Intake Smoke2021R2" parallel="methods" thread-count="4">
+
+    <parameter name="retry_count" value="2"/>
+    <test name="Smoke suite">
+        <classes>
+            <class name="web.caseintake.smoke.emailintake.NewUploadedDocumentShouldBeUnprotectedTest"/>
+            <class name="web.caseintake.smoke.as2intake.CreateNewCaseFromAs2R2PlusInboxTest"/>
+            <class name="web.caseintake.smoke.invalidFeature.MarkInboxAsInvalidTest"/>
+            <class name="web.caseintake.smoke.invalidFeature.MarkSDAsInvalidFromSourceGroupTest"/>
+            <class name="web.caseintake.smoke.fileupload.UploadUniqueFileToInboxInProgressTest"/>
+            <class name="web.caseintake.intakeitems.archive.UnarchiveIntakeTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_42219.CreateIntakeManuallyTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_66848.VerifyProductSalesforceLogicSaveButtonTest"/>
+            <class name="web.caseintake.intakeitems.codings.meddra.MedDraSystemCodingOneResultTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_60812.VerifySeriousCheckboxTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_61636.VerifyEventProductSuccessSortingOrderTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_62171.VerifyMarkingDocumentStatusUploadedManuallyTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_64204.VerifyOtherOnHoldJustification"/>
+            <class name="web.caseintake.intakeitems.ELEM_65288.VerifyIntakeMultiLangCommentTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_68003.GenerateMultipleICSRTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_81338.VerifyUserNotAccessToProductsIntakeFromE2BTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_81338.VerifyUserNotAccessToIntakeFromE2BTest"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_81783.VerifyPrintFeatureForNewIntakeStatusTest"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_81785.NotOwnerDownloadPrintReportTest"/>
+            <class name="web.caseintake.intakeitems.print.ELEM_81785.OwnerDownloadPrintReportTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_77824.CreateInboxUsingMSGFileTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_77824.CreateInboxUsingNomenclatureMsgTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_81012.VerifyTheSystemIsAbleToExtractDataFromSourceDocumentGermanTest"/>
+        </classes>
+    </test>
+</suite>

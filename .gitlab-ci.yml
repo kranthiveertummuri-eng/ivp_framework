@@ -1,0 +1,350 @@
+stages:
+  - user_login_check
+  - package_management
+  - execute_QA_tests
+  - send_qa_reports
+  - email_notification
+  - download_artifacts
+  - run_failed_suite
+  - publish_QA_results_to_synapseRT
+
+before_script:
+  - if [ "$CI_JOB_STAGE" = "execute_QA_tests" ] ; then echo "User who triggered unit tests execution = email - $GITLAB_USER_EMAIL, name - $GITLAB_USER_NAME. Datetime = $(date)"; fi
+
+variables:
+  MAVEN_CACHE: ".m2/repository"
+  MAVEN_CLI_OPTS: "-s .m2/settings.xml"
+  ARTIFACT_FILE: target/svcs-regdb-multiregion-keys.jar
+  ARTIFACT_NAME: svcs-regdb-multiregion-keys
+
+
+cache:
+  paths:
+    - ${MAVEN_CACHE}
+
+
+##################### Salesforce Users Password verification ###################################################################################
+user_login_check:
+  image: maven:3.6-jdk-11
+  stage: user_login_check
+  rules:
+    - if: $USER_LOGIN_CHECK
+  script:
+    - echo "pte_code=$PTE_CODE"
+    - mvn install -DskipTests -pl "sdf-maven-plugin" -am
+    - mvn sdf:UsersValidity -Denvironment="$PTE_CODE"
+  artifacts:
+    when: always
+    paths:
+      - tests/Artifacts/SFUserValidation_${PTE_CODE}.html
+    expire_in: 7 days
+  tags:
+    - RWTS-PV
+
+stop_execution:
+  image: maven:3.6-jdk-11
+  stage: user_login_check
+  needs:
+    - user_login_check
+  rules:
+    - if: $USER_LOGIN_CHECK
+  script:
+    - 'curl --request POST --header "PRIVATE-TOKEN:$GITLAB_GROUP_ACCESS_TOKEN" "${CI_API_V4_URL}/projects/${CI_PROJECT_ID}/pipelines/$CI_PIPELINE_ID/cancel"'
+  tags:
+    - RWTS-PV
+
+
+###############################################################################
+# Package Management
+###############################################################################
+package_management:
+  interruptible: true
+  stage: package_management
+  image: maven:3.6-jdk-11
+  tags:
+    - selenoid
+  only:
+    refs:
+      - pipelines
+      - triggers
+      - api
+    variables:
+      - $JOB_NAME == "package_management"
+      - $SUITE_NAME == "PreInstallation" || $SUITE_NAME == "PostInstallation"
+  script:
+    - |
+      mvn clean install \
+        -Dsuite=$SUITE_NAME \
+        -Dremote.url=$Selenoid_URL \
+        -Ddriver.type=$DRIVER_TYPE \
+        -Dremote.driver.type=$REMOTE_DRIVER_TYPE \
+        -Dsfdx.url=$SFDX_URL \
+        -Dmulesoft.endpoint.url=$MULESOFT_ENDPOINT_URL \
+        -Dmulesoft.client=$MULESOFT_CLIENT \
+        -Dmulesoft.secret=$MULESOFT_SECRET \
+        -Dpackage.name=$PACKAGE_NAME \
+        -Dsite.label.name=$SITE_LABEL \
+        -Dparallel.mode=$PARALLEL_MODE \
+        -Dthread.count=$THREAD_COUNT
+    - |
+      if [ -n "$CALLBACK_JOB" ]; then
+        curl -f -X POST \
+          -F "token=${DEV_PROJECT_TOKEN}" \
+          -F "ref=${CI_COMMIT_REF_NAME}" \
+          -F "variables[PACKAGE_NAME]=${PACKAGE_NAME}" \
+          -F "variables[SITE_LABEL]=${SITE_LABEL}" \
+          -F "variables[JOB_NAME]=${CALLBACK_JOB}" \
+          -F "variables[SFDX_URL]=${SFDX_URL}" \
+          -F "variables[MULESOFT_ENDPOINT_URL]=${MULESOFT_ENDPOINT_URL}" \
+          -F "variables[MULESOFT_CLIENT]=${MULESOFT_CLIENT}" \
+          -F "variables[MULESOFT_SECRET]=${MULESOFT_SECRET}" \
+          -F "variables[NAMED_CREDENTIAL]=${NAMED_CREDENTIAL}" \
+          -F "variables[BOX_PATH]=${BOX_PATH}" \
+          -F "variables[TARGET_SFDX_AUTH_URL]=${TARGET_SFDX_AUTH_URL}" \
+          $GITLAB_HOST/api/v4/projects/$DEV_PROJECT_ID/trigger/pipeline
+      fi
+  after_script:
+    - mvn allure:report
+  artifacts:
+    when: always
+    paths:
+      - allure-report
+    expire_in: 6 mos
+
+###############################################################################
+# Automation Run
+###############################################################################
+execute_QA_tests:
+  stage: execute_QA_tests
+  services:
+    - docker:24-dind
+  variables:
+    SELENOID_CONFIGURATION_MANAGER_VERSION: latest-release
+    SELENOID_PORT: 4444
+    WORK_DIR: /usr/src/project
+  when: always
+  allow_failure: true
+  script:
+    - 'DATA_TEMPLATE_NAME="${DATA_TEMPLATE_NAME}"'
+    - 'echo PTE_CODE=${PTE_CODE}, SKIP_OVERRIDING_OUTPUT_CSV"=${SKIP_OVERRIDING_OUTPUT_CSV}", DATA_TEMPLATE_NAME=${DATA_TEMPLATE_NAME}'
+    - '[ "${SKIP_OVERRIDING_OUTPUT_CSV}" = "true" ] || wget -O tests/Artifacts/Output-${PTE_CODE}.csv --header "PRIVATE-TOKEN:$GITLAB_GROUP_ACCESS_TOKEN" "https://gitlab.rwts-tools.com/api/v4/projects/1306/repository/files/Utilities%2FCase_Data_Generation%2FArtifacts%2F${DATA_TEMPLATE_NAME}_${PTE_CODE}%2Ecsv/raw?ref=master_backend_test_data" || true'
+    - 'ls -la tests/Artifacts'
+    - docker login --username "${DOCKER_HUB_USER}" --password "${DOCKER_HUB_TOKEN}"
+    - >
+      docker run
+      -v /var/run/docker.sock:/var/run/docker.sock 
+      -v /root/.docker:/root/.docker/ 
+      -v ~/.aerokube/selenoid:/root/.aerokube/selenoid 
+      nexus-docker-anonymous.rwts-tools.com/aerokube/cm:latest-release
+      selenoid start --registry https://nexus-docker-anonymous.rwts-tools.com 
+      --browsers 'chrome;MicrosoftEdge' --last-versions 3 --shm-size 2048 --tmpfs 1024 --args "-timeout 30m"
+    - docker ps -a | grep "aerokube/selenoid" | awk '{print $1}' | xargs -I {} docker logs {}
+    - DOCKER_RESOLVED_IP=$(getent ahostsv4 docker | head -n 1 | awk '{ print $1 }')
+    - SELENOID_HOST=http://${DOCKER_RESOLVED_IP}:${SELENOID_PORT}
+    - echo "SELENOID_HOST:${SELENOID_HOST}"
+    - echo "Selenoid status:"
+    - wget -nv -O - ${SELENOID_HOST}/status
+    - echo "environment=$PTE_CODE"
+    - echo "suiteName = $SUITE_NAME"
+    - echo "testPlan = $TEST_PLAN_ID"
+    - echo "team name="$TEAM_NAME"
+
+    - >
+      docker run
+      -v ${PWD}:/${WORK_DIR}
+      -w $WORK_DIR
+      --entrypoint /bin/bash
+      realtechdx/sfdx-mvn-java:latest
+      -c "sfdx --version;
+          mvn --version;
+          sfdx force:config:set instanceUrl=\"$INSTANCE_URL_DEVA002\" --global;
+          mvn clean test -Dmaven.repo.local=${WORK_DIR}/${MAVEN_CACHE} \
+            -Dremote.url=\"${SELENOID_HOST}/wd/hub\" -Dremote.driver.status=\"ENABLED\" -Ddriver.type=\"$DRIVER_TYPE\" -Dremote.driver.type=\"$REMOTE_DRIVER_TYPE\" \
+            -Duser.name=\"$GITLAB_USER_NAME\" -Duser.id=\"$GITLAB_USER_LOGIN\" -Duser.email=\"$GITLAB_USER_EMAIL\" \
+            -Djob.id=\"$CI_JOB_ID\" -Djob.url=\"$CI_JOB_URL\" -Dserver.name=\"$CI_SERVER_NAME\" -Dproject.url=\"$CI_PROJECT_URL\" \
+            -Denvironment=\"$PTE_CODE\" -Dthread.count=\"$THREAD_COUNT\" \
+            -Dinclude=\"$INCLUDE_GROUPS\" \
+            -Dexclude=\"$EXCLUDE_GROUPS\" \
+            -DmethodPattern=\"$METHOD_PATTERN\" \
+            -Dsuite=\"$SUITE_NAME\" \
+            -Duser.email.id=\"$USEREMAILID\" -Duser.email.password=\"$USEREMAILPASSWORD\" -Dselenoid.host=${SELENOID_HOST}
+          "
+  artifacts:
+    when: always
+    paths:
+      - tests/Artifacts
+      - test/target/*.jar
+      - tests/target/surefire-reports/*.xml
+      - tests/target/*.html
+      - tests/target/*.txt
+    expire_in: 325 days
+    reports:
+      junit:
+        tests/target/surefire-reports/TEST-*.xml
+  tags:
+    - RWTS-PV
+
+
+###############################################################################
+# Slack Notification
+###############################################################################
+
+send_qa_reports:
+  stage: send_qa_reports
+  image: sarangmech07/salesforcedx:7.139.0-latest
+  when: manual
+  before_script:
+    - pwd
+    - ls -lrt
+    - echo $TEAM_NAME > tests/Artifacts/JiraArtifacts/team_name.txt
+  dependencies:
+    - execute_QA_tests
+  script:
+    - pwd
+    - chmod +x Scripts/testqa.sh
+    - bash Scripts/testqa.sh
+    - pwd
+    - ls -lrt
+    - curl --request PUT --header "PRIVATE-TOKEN:$GITLAB_GROUP_ACCESS_TOKEN" -F branch="V7_Smoke" -F "content=<./tests/Artifacts/test_result.txt" -F commit_message="file updated [skip-ci]" "https://gitlab.rwts-tools.com/api/v4/projects/1858/repository/files/tests%2FArtifacts%2Ftest_reports%2FPolonium_test_reslts%2Etxt"
+
+  artifacts:
+    when: always
+    paths:
+      - tests/Artifacts/JiraArtifacts/test_result.txt
+      - tests/Artifacts/test_result.txt
+  tags:
+    - RWTS-PV
+
+
+###############################################################################
+# Scheduled Email Report
+###############################################################################
+email_notification:
+  stage: email_notification
+  when: manual
+  image:
+    name: nexus-docker.rwts-tools.com/ivp_mulesoft_certificate_manager:latest
+  tags:
+    - RWTS-PV
+  script:
+    - cd Scripts
+    - chmod +x sendtestresultemail.sh
+    - bash sendtestresultemail.sh
+
+##############################################################################
+# Download Artifacts (xml file for Failed test cases)
+###############################################################################
+download_artifacts:
+  stage: download_artifacts
+  image:
+    name: nexus-docker.rwts-tools.com/ivp_mulesoft_certificate_manager:latest
+  allow_failure: true
+  when: manual
+  script:
+    - 'curl --location --header "PRIVATE-TOKEN: ${GITLAB_API_TOKEN}" "https://gitlab.rwts-tools.com/api/v4/projects/${PROJECT_ID}/jobs/${JOB_ID}/artifacts/tests/target/surefire-reports/testng-failed.xml" > tests/src/main/resources/failedTests.xml'
+  artifacts:
+    when: always
+    paths:
+      - tests/src/main/resources/failedTests.xml
+    expire_in: 1 mos
+  tags:
+    - RWTS-PV
+
+##############################################################################
+# Failed Automation Run
+###############################################################################
+run_failed_suite:
+  stage: run_failed_suite
+  services:
+    - docker:24-dind
+  variables:
+    SELENOID_CONFIGURATION_MANAGER_VERSION: latest-release
+    SELENOID_PORT: 4444
+    WORK_DIR: /usr/src/project
+
+  allow_failure: true
+  except:
+    variables:
+      - $FAILED == "false"
+  only:
+    - schedules
+  script:
+    - docker login --username "${DOCKER_HUB_USER}" --password "${DOCKER_HUB_TOKEN}"
+    - >
+      docker run
+      -v /var/run/docker.sock:/var/run/docker.sock 
+      -v /root/.docker:/root/.docker/ 
+      -v ~/.aerokube/selenoid:/root/.aerokube/selenoid 
+      nexus-docker-anonymous.rwts-tools.com/aerokube/cm:latest-release
+      selenoid start --registry https://nexus-docker-anonymous.rwts-tools.com 
+      --browsers 'chrome' --last-versions 3 --shm-size 2048 --tmpfs 1024 --args "-timeout 30m"
+    - docker ps -a | grep "aerokube/selenoid" | awk '{print $1}' | xargs -I {} docker logs {}
+    - DOCKER_RESOLVED_IP=$(getent ahostsv4 docker | head -n 1 | awk '{ print $1 }')
+    - SELENOID_HOST=http://${DOCKER_RESOLVED_IP}:${SELENOID_PORT}
+    - echo "SELENOID_HOST:${SELENOID_HOST}"
+    - echo "Selenoid status:"
+    - wget -nv -O - ${SELENOID_HOST}/status
+
+    - echo "environment=$PTE_CODE"
+    - echo "suiteName = $SUITE_NAME"
+    - echo "testPlan = $TEST_PLAN_ID"
+    - echo "team name="$TEAM_NAME"
+    - >
+      docker run
+      -v ${PWD}:/${WORK_DIR}
+      -w $WORK_DIR
+      --entrypoint /bin/bash
+      realtechdx/sfdx-mvn-java:latest
+      -c "sfdx --version;
+          mvn --version;
+          sfdx force:config:set instanceUrl=\"$INSTANCE_URL_DEVA002\" --global;
+          mvn clean test -Dmaven.repo.local=${WORK_DIR}/${MAVEN_CACHE} \
+            -Dremote.url=\"${SELENOID_HOST}/wd/hub\" -Dremote.driver.status=\"ENABLED\" -Ddriver.type=\"$DRIVER_TYPE\" -Dremote.driver.type=$REMOTE_DRIVER_TYPE\
+            -Duser.name=\"$GITLAB_USER_NAME\" -Duser.id=\"$GITLAB_USER_LOGIN\" -Duser.email=\"$GITLAB_USER_EMAIL\" \
+            -Djob.id=\"$CI_JOB_ID\" -Djob.url=\"$CI_JOB_URL\" -Dserver.name=\"$CI_SERVER_NAME\" -Dproject.url=\"$CI_PROJECT_URL\" \
+            -Denvironment=\"$PTE_CODE\" -Dthread.count=\"$THREAD_COUNT\" \
+            -Dsuite=\"failedTests\"
+            -Duser.email.id=\"$USEREMAILID\" -Duser.email.password=\"$USEREMAILPASSWORD\"
+          "
+  artifacts:
+    when: always
+    paths:
+      - allure-report
+      - tests/src/test/resources/suites
+      - tests/target/*.html
+      - tests/target/*.txt
+      - tests/target/surefire-reports/*.xml
+    expire_in: 6 mos
+  tags:
+    - RWTS-PV
+
+###############################################################################
+# Scheduled published results
+##############################################################################
+publish_QA_results_to_synapseRT:
+  stage: publish_QA_results_to_synapseRT
+  image: maven:3.6-jdk-11
+  when: manual
+  before_script:
+    - mvn install -DskipTests -pl "sdf-maven-plugin" -am
+  dependencies:
+    - execute_QA_tests
+  script:
+    - echo $TEST_PLAN_ID
+    - echo $PTE_CODE
+    - echo $CYCLE
+    - echo $BUILD
+    - echo $SUITE_NAME
+    - mvn sdf:synapse -Djira.host=$JIRA_HOST -Djira.user=$JIRA_USER -Djira.pass=$JIRA_PASSWORD -Dtest.plan.id=$TEST_PLAN -Denvironment=$PTE_CODE -Dcycle.name=$CYCLE -Dbuild="$BUILD" -Dsuite="$SUITE_NAME" -Dsynapsert.token=$JIRA_AUTH_TOKEN -Dupload.artifacts="$ARTIFACTS_UPLOAD"
+  artifacts:
+    when: always
+    paths:
+      - allure-report
+      - tests/target/*.html
+      - tests/target/*.txt
+      - tests/target/surefire-reports/*.xml
+      - tests/Artifacts
+      - tests/Artifacts/JiraArtifacts/*.txt
+    expire_in: 3 mos
+  tags:
+    - RWTS-PV

@@ -1,0 +1,33 @@
+package db.queries.objects;
+
+import utils.TestContext;
+
+public enum VwRefStudyHierarchyColumns {
+    BLINDED_PRODUCT_NAME("BLINDED_PRODUCT_NAME_LOCALIZED"),
+    PRODUCT_NAME("PRODUCT_NAME_LOCALIZED"),
+    LICENSE_TYPE("LICENSE_TYPE_LOCALIZED"),
+    LICENSE_NAME("LICENSE_NAME"),
+    CLINICAL_NAME("CLINICAL_NAME_LOCALIZED"),
+    APPROVAL_NAME("APPROVAL_NAME"),
+    GENERIC_NAME("GENERIC_NAME_LOCALIZED"),
+    FORMULATION("FORMULATION_LOCALIZED"),
+    STUDY_PRODUCT_NAME("STUDY_PRODUCT_NAME_LOCALIZED"),
+    PROTOCOL_NUM("PROTOCOL_NUM"),
+    STUDY_ARM_PROD_VAR_CODE("STUDY_ARM_PROD_VAR_CODE"),
+    STUDY_ARM_NAME("STUDY_ARM_NAME_LOCALIZED"),
+    IS_PRIMARY("IS_PRIMARY"),
+    COUNTRY("COUNTRY_LOCALIZED"),
+    LICENSE_PRODUCT_TYPE("LICENSE_PRODUCT_TYPE_LOCALIZED"),
+    STUDY_CODE("STUDY_CODE"),
+    STUDY_TITLE("STUDY_TITLE_LOCALIZED");
+
+    private final String column;
+
+    VwRefStudyHierarchyColumns(String column) {
+        this.column = column;
+    }
+
+    public String getColumn() {
+        return column.replace("_LOCALIZED", TestContext.getLocalizationPrefix());
+    }
+}

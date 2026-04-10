@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="4" parallel="tests" name="Failed suite [Intake_Part2]" guice-stage="DEVELOPMENT" verbose="0">
+
+
+
+    <test name="CP | Verify DVCs trigger for different Product type and CPD dictionary coding">
+        <classes>
+            <class name="web.actinium.dvc.v8.ELEM_174026_Verify_DVC_trigger_for_different_Product_Typ_CPD_dictionary_coding"></class>
+        </classes>
+    </test>
+
+
+</suite>

@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Actinium V8 Sanity" parallel="classes" thread-count="4">
+
+
+    <test name="V8 | CI |Verify new fields added under Device details part 1">
+        <classes>
+            <class name="web.actinium.v8.ELEM_157809_Validate_the_presence_of_new_fields_device_details"/>
+        </classes>
+    </test>
+
+    <test name="V8 | CI |Verify new fields added under Device details part 2">
+        <classes>
+            <class name="web.actinium.v8.ELEM_157824_Validate_the_presence_of_new_fields_device_details"/>
+        </classes>
+    </test>
+
+    <test name="Verify updation of case level seriousness when event is re-encoded multiple times">
+        <classes>
+            <class name="web.caseintake.intakeitems.ELEM_158589.ELEM_152996_CI"/>
+        </classes>
+    </test>
+    <test name="Changes to CSR form when event present in Always serious list is encoded">
+        <classes>
+            <class name="web.caseintake.intakeitems.ELEM_158589.ELEM_152816_CP"/>
+        </classes>
+    </test>
+
+    <test name="V8 | CI |Verify new fields added under Device details ">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158197_Verify_new_field_Contact_Name_under_Manufacturer_Details_for_Device"></class>
+        </classes>
+    </test>
+
+    <test name="V8 | CI |Verify new fields available in Product Page">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158214_Validate_the_presence_of_new_fields_in_product_section"></class>
+        </classes>
+    </test>
+
+    <test name="V8 | CI |Verify new fields available in Product - Dosage Information Page">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158044_Validate_the_presence_of_new_fields_under_Dosage_Information"></class>
+        </classes>
+    </test>
+
+    <test name="CP | Verify new sub-sections - Substance information added on Vaccine CSR form ">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158451_Verify_new_subSection_Substance_info"/>
+        </classes>
+    </test>
+
+    <test name="CI | Verify the new fields under Product Administration for Vaccine ">
+        <classes>
+            <class name="web.actinium.v8.ELEM_159242_Verify_new_fields_vaccine_details"/>
+        </classes>
+    </test>
+
+
+    <test name="V8 | CP |  Vaccines | Verify UI fields updates for Vaccination details section">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158349_Verify_UI_Fields_update_for_Vaccine_details_section"></class>
+        </classes>
+    </test>
+
+    <test name="V8 | CP | Verify new sub-sections Batch information added on Vaccine CSR form">
+        <classes>
+            <class name="web.actinium.v8.ELEM_158416_Verify_new_subSection_Batch_Information_For_Vaccine_Product"></class>
+        </classes>
+    </test>
+
+    <test name="CP |Verify new fields on CSR form under Product Information section">
+        <classes>
+            <class name="web.actinium.v8.ELEM_153933_Verify_New_Fields_Available_In_Product_Details"></class>
+        </classes>
+    </test>
+
+    <test name="CP | Verify new sub-sections - Substance information added on Drug CSR form">
+        <classes>
+            <class name="web.actinium.v8.ELEM_153954_Verify_new_subSection_Substance_info_Drug"></class>
+        </classes>
+    </test>
+
+  <test name="V8.1 | CP | Patient | Verify the presence of field Gender Identification">
+        <classes>
+            <class name="web.actinium.v8.ELEM_166709_CP_PatientVerifyThePresenceOfFieldGenderIdentification"></class>
+        </classes>
+    </test>
+
+
+    <!-- V8.1 -->
+
+    <test name="V8.1 | CI | Verify new field - WHO Drug code under Additional Information">
+        <classes>
+            <class name="web.actinium.productSectionNewFiledVerification.v8_1.ELEM_166701_VerifyNewFieldWHODrugCodeUnderAdditionalInformation"></class>
+        </classes>
+    </test>
+
+
+
+    <test name="CI | Validate the presence of fields Date Event Became Serious, AESI Event and AESI Event Override Justification">
+        <classes>
+            <class name="web.actinium.v8.ELEM_153078_Validate_the_presence_of_New_field_For_Event_Overlay"></class>
+        </classes>
+    </test>
+
+    <test name="V8 | CP | Validate the presence of fields Dropout Reason and Dose Sequence">
+        <classes>
+            <class name="web.actinium.v8.ELEM_152857_Validate_the_presence_of_fields_Dropout_Reason_and_Dose_Sequence"></class>
+        </classes>
+    </test>
+    <test name="CI | Intermediary Reporter > Verify Fields under Intermediary Reporter Details Sub Section">
+        <classes>
+            <class name="web.actinium.v8.ELEM_157999_Validate_FieldUnderIntermediaryReporter"></class>
+        </classes>
+    </test>
+
+    <test name="V8 | CP | Verify the scenario when user edits and save Device Details on Global Forms">
+        <classes>
+            <class name="web.actinium.v8.ELEM_161227_CP_Verify_When_User_Edits_And_Save_Device_Details_Global_Forms"></class>
+        </classes>
+    </test>
+
+    <test name="V8 | CI | Verify Substance Information sub-section under Patient Product History">
+        <classes>
+            <class name="web.actinium.v8.ELEM_153264_VerifySubstanceInformationSectionUnderPatientProductHistory"></class>
+        </classes>
+    </test>
+    <test name="V8 | CI |Verify new fields available in Parent Product History">
+        <classes>
+            <class name="web.actinium.v8.ELEM_153705_ValidateThePresenceOfFieldsIForParentProductHistory"></class>
+        </classes>
+    </test>
+    <test name="V8 | CI | Validate the presence of new custom fields Infusion Drug and Home Infusion">
+        <classes>
+            <class name="web.actinium.v8.ELEM_153799_ValidateThePresenceOfFieldsInfusionDrugAndHomeInfusion"></class>
+        </classes>
+    </test>
+    
+    <test name="Null flavor automation | Verify CI Trigger NF point when Case is open in CP">
+        <classes>
+            <class name="web.actinium.nullflavor.v8.ELEM_158682_Auto_NF_Verify_CI_Trigger_NF_point_when_Case_is_open_in_CP"></class>
+        </classes>
+    </test>
+
+    <test name="V8 | CI | Verify the Race field for Patient and Parent">
+        <classes>
+            <class name="web.actinium.PatientSectionNewFieldVerifications.v8.ELEM_155832_CI_Verify_the_Race_field_for_Patient_Parent"></class>
+        </classes>
+    </test>
+
+
+</suite>

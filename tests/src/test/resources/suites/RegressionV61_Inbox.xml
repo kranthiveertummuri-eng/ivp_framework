@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Regression V6.1" parallel="classes" thread-count="3">
+    <test name="Inbox">
+        <classes>
+            <class name="web.caseintake.inboxitems.ELEM_6126.AcceptSourceGroupByAcceptButtonTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_11277.AddToAllGroupsAndAcceptAllTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_29911.DuplicateInboxFunctionalityTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_11277.VerifyProtectedDocNotPresentInSourceGroupTest"/>
+            <class name="web.caseintake.inboxitems.AffiliateInboxFunctionalityTest"/>
+            <class name="web.caseintake.inboxitems.AffiliateNewInboxFunctionalityTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_77155.VerifyInboxCheckboxesStatesAfterProcessingTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_75457.VerifyInvalidAffiliateInboxUsingOtherOptionTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_75457.VerifyInvalidInboxUsingOtherOptionTest"/>
+            <class name="web.caseintake.inboxitems.MarkInboxAsAffiliateCompleteTest"/>
+            <class name="web.caseintake.inboxitems.MarkInboxAsInvalidTest"/>
+            <class name="web.caseintake.inboxitems.MarkSDAsInvalidFromSDGridTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_81012.VerifyTheSystemIsAbleToExtractDataFromSourceDocumentGermanTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_81012.VerifyTheSystemIsAbleToExtractDataFromSourceDocumentPortugeseTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_81012.VerifyTheSystemIsAbleToExtractDataFromSourceDocumentGermanTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_81012.VerifyTheSystemIsAbleToExtractDataFromSourceDocumentPortugeseTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupPviCaseCreationAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2EMACaseCreationAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2FDACaseCreationAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2PlusCaseCreationAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR2PlusDuplicateInboxAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.AcceptGroupR3EMAACaseCreationAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_AcceptAllGroupsR3EMAAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_AcceptGroupR2FDAAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_AS2R2PlusInvalidInboxAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_Mode_AcceptGroupPviCaseCreationAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_Mode_AcceptGroupR2EMACaseCreationAndVerifyACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_Mode_AcceptGroupR2FDACaseCreationAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_R3EMADuplicateInboxAndVerifyACKAndMDNReceivedStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxPVIAndVerifyNACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxR2EMAAndVerifyNACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxR2FDAAndVerifyNACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxR3EMAAndVerifyNACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.ELEM_104710.InvalidInboxR3EMAAndVerifyNACKAndMDNErrorStatusTest"/>
+            <class name="web.caseintake.inboxitems.MarkAffiliateNewInboxAsInvalidTest"/>
+            <class name="web.caseintake.inboxitems.MarkSDAsInvalidFromSDGridTest"/>
+            <class name="web.caseintake.inboxitems.MarkSDAsInvalidFromSourceGroupTest"/>
+            <class name="web.caseintake.inboxitems.MarkSDAsRedactedTest"/>
+            <class name="web.caseintake.inboxitems.SendDocumentForProcessingTest"/>
+            <class name="web.caseintake.inboxitems.UploadExistedFileToAs2InboxTest"/>
+            <class name="web.caseintake.inboxitems.UploadUniqueFileToAs2InboxTest"/>
+            <class name="web.caseintake.inboxitems.UploadUniqueFileToInboxAffiliateIntakeTest"/>
+            <class name="web.caseintake.inboxitems.UploadUnsupportedFileToAs2InboxTest"/>
+        </classes>
+    </test>
+</suite>

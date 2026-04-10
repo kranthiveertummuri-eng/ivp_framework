@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="E2B_ACK_MDN" parallel="methods" thread-count="4">
+
+    <parameter name = "retry_count" value="1"/>
+
+    <test name="E2B ACK MDN">
+        <packages>
+            <package name="web.caseintake.inboxitems.ELEM_115912.*"/>
+        </packages>
+        <classes>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_AcceptAllGroupsR3EMAAndVerifyACKAndMDNErrorStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_AcceptGroupR2FDAAndVerifyACKAndMDNErrorStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_AS2R2PlusInvalidInboxAndVerifyACKAndMDNErrorStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_Mode_AcceptGroupPviCaseCreationAndVerifyACKAndMDNErrorStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_Mode_AcceptGroupR2EMACaseCreationAndVerifyACKAndMDNErrorStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_Mode_AcceptGroupR2FDACaseCreationAndVerifyACKAndMDNReceivedStatusTest"></class>
+            <class name="web.caseintake.inboxitems.ELEM_104710.CI_R3EMADuplicateInboxAndVerifyACKAndMDNReceivedStatusTest"></class>
+            <class name="web.caseintake.intakeitems.ELEM_68003.GenerateMultipleICSRTest"></class>
+
+        </classes>
+    </test>
+</suite>

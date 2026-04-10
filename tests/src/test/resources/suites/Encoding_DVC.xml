@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Encoding_DVC" parallel="methods" thread-count="3">
+
+    <test name="Meddra CPD WHODD DVC check">
+        <packages>
+            <package name="web.caseintake.intakeitems.ELEM_64216.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_61636.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_66848.*"/>
+            <package name="web.caseintake.intakeitems.codings.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_65310.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_75006.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_67103.*"/>
+        </packages>
+    </test>
+</suite>

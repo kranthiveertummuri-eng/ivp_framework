@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="ReRun3" parallel="classes" thread-count="3">
+
+    <listeners>
+        <listener class-name="reporting.LightningCustomEmailReport"></listener>
+    </listeners>
+
+    <test name="TestSuiteStan">
+        <groups>
+            <run>
+<!--                <include name="ELEM-179084"/>-->
+                <include name="ELEM-174598"/>
+                <include name="ELEM-174463"/>
+                <include name="ELEM-174509"/>
+<!--                <include name="ELEM-174341"/>-->
+                <include name="ELEM-174173"/>
+                <include name="ELEM-174560"/>
+                <include name="ELEM-174596"/>
+<!--                <include name="ELEM-167779"/>-->
+<!--                <include name="ELEM-175495"/>-->
+<!--                <include name="ELEM-167059"/>-->
+<!--                <include name="ELEM-167786"/>-->
+<!--                <include name="ELEM-167452"/>-->
+<!--                <include name="ELEM-167451"/>-->
+<!--                <include name="ELEM-166907"/>-->
+<!--                <include name="ELEM-166783"/>-->
+<!--                <include name="ELEM-166741"/>-->
+<!--                <include name="ELEM-167459"/>-->
+<!--                <include name="ELEM-167423"/>-->
+<!--                <include name="ELEM-166916"/>-->
+<!--                <include name="ELEM-166917"/>-->
+<!--                <include name="ELEM-166759"/>-->
+<!--                <include name="ELEM-167453"/>-->
+<!--                <include name="ELEM-167353"/>-->
+<!--                <include name="ELEM-174007"/>-->
+                <include name="ELEM-174006"/>
+                <include name="ELEM-175358"/>
+                <include name="ELEM-175356"/>
+<!--                <include name="ELEM-175249"/>-->
+<!--                <include name="ELEM-166919"/>-->
+<!--                <include name="ELEM-166921"/>-->
+<!--                <include name="ELEM-166912"/>-->
+<!--                <include name="ELEM-166910"/>-->
+<!--                <include name="ELEM-167429"/>-->
+<!--                <include name="ELEM-167351"/>-->
+                <include name="ELEM-175194"/>
+<!--                <include name="ELEM-175294"/>-->
+<!--                <include name="ELEM-154719"/>-->
+<!--                <include name="ELEM-154721"/>-->
+<!--                <include name="ELEM-167782"/>-->
+<!--                <include name="ELEM-168090"/>-->
+            </run>
+        </groups>
+        <packages>
+            <package name="web.*"/>
+        </packages>
+    </test>
+
+</suite>

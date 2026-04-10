@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Smoke_Chromium" parallel="classes" thread-count="3">
+    <suite-files>
+        <suite-file path="Smoke_Chromium_Single_Thread.xml"/>
+    </suite-files>
+    <test name="Smoke Chromium">
+        <groups>
+            <run>
+                <include name="Smoke"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.Chromium.*"/>
+        </packages>
+    </test>
+</suite>

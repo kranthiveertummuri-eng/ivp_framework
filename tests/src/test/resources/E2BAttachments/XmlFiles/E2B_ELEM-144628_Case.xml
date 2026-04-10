@@ -1,0 +1,127 @@
+<ichicsr lang="en">
+    <ichicsrmessageheader>
+        <messagetype>ichicsr</messagetype>
+        <messageformatversion>2.1</messageformatversion>
+        <messageformatrelease>2.0</messageformatrelease>
+        <messagenumb>R2-FDA_STOdgfdfRYTdfdgdEST_SEP1_2023_5DFSDFSDHJKJKFCDFGD</messagenumb>
+        <messagesenderidentifier>PTY-012</messagesenderidentifier>
+        <messagereceiveridentifier>PTY-000</messagereceiveridentifier>
+        <messagedateformat>204</messagedateformat>
+        <messagedate>20191021112839</messagedate>
+    </ichicsrmessageheader>
+    <safetyreport>
+        <safetyreportversion>1</safetyreportversion>
+        <safetyreportid>PT-NORGINEss LIMsITED-NOR2gg0190283021</safetyreportid>
+        <primarysourcecountry>CH</primarysourcecountry>
+        <occurcountry>CH</occurcountry>
+        <transmissiondateformat>102</transmissiondateformat>
+        <transmissiondate>20191021</transmissiondate>
+        <reporttype>2</reporttype>
+        <serious>2</serious>
+        <seriousnessdeath>2</seriousnessdeath>
+        <seriousnesslifethreatening>2</seriousnesslifethreatening>
+        <seriousnesshospitalization>2</seriousnesshospitalization>
+        <seriousnessdisabling>2</seriousnessdisabling>
+        <seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+        <seriousnessother>2</seriousnessother>
+        <receivedateformat>102</receivedateformat>
+        <receivedate>20190703</receivedate>
+        <receiptdateformat>102</receiptdateformat>
+        <receiptdate>20190703</receiptdate>
+        <additionaldocument>1</additionaldocument>
+        <documentlist>Literature Article</documentlist>
+        <fulfillexpeditecriteria>1</fulfillexpeditecriteria>
+        <companynumb>ES-KERNPHARMA-20193451</companynumb>
+        <duplicate>1</duplicate>
+        <medicallyconfirm>1</medicallyconfirm>
+        <reportduplicate>
+            <duplicatesource>KERNPHARMA</duplicatesource>
+            <duplicatenumb>PT-KERNPHARMA-20193451</duplicatenumb>
+        </reportduplicate>
+        <primarysource>
+            <reportertitle>test</reportertitle>
+            <reportergivename>V</reportergivename>
+            <reporterfamilyname>Martins</reporterfamilyname>
+            <reportercountry>US</reportercountry>
+            <qualification>1</qualification>
+            <literaturereference>Martins V, Nascimento R.. A suspicion of nocturnal hypotension that has been shown to be hypertension. Portuguese Journal of Hypertension and Cardiovascular risk. 2019;69:33</literaturereference>
+            <studyname>2015-004914-79#A Phase 1/2a Study of BMS-986205 Administered in Combination with Nivolumab </studyname>
+            <sponsorstudynumb>IVP001</sponsorstudynumb>
+            <observestudytype>1</observestudytype>
+        </primarysource>
+        <sender>
+            <sendertype>1</sendertype>
+            <senderorganization>01001927719T</senderorganization>
+            <senderstreetaddress>Norgine House, Widewater Place Moorhall Road, Harefield, Uxbridge UB9 6NS, United Kingdom</senderstreetaddress>
+        </sender>
+        <receiver>
+            <receivertype>2</receivertype>
+            <receiverorganization>CDETEST</receiverorganization>
+            <receivercountrycode>HU</receivercountrycode>
+        </receiver>
+        <patient>
+            <patientinitial>PRIVACY</patientinitial>
+            <gestationperiod>6</gestationperiod>
+            <gestationperiodunit>802</gestationperiodunit>
+            <medicalhistoryepisode>
+                <patientepisodenamemeddraversion>22.0</patientepisodenamemeddraversion>
+                <patientepisodename>10058110</patientepisodename>
+                <patientmedicalcontinue>1</patientmedicalcontinue>
+            </medicalhistoryepisode>
+            <medicalhistoryepisode>
+                <patientepisodenamemeddraversion>22.0</patientepisodenamemeddraversion>
+                <patientepisodename>10067013</patientepisodename>
+                <patientmedicalcontinue>1</patientmedicalcontinue>
+                <patientmedicalcomment>Normal pressure glaucoma</patientmedicalcomment>
+            </medicalhistoryepisode>
+            <medicalhistoryepisode>
+                <patientepisodenamemeddraversion>22.0</patientepisodenamemeddraversion>
+                <patientepisodename>10020775</patientepisodename>
+                <patientmedicalcontinue>1</patientmedicalcontinue>
+            </medicalhistoryepisode>
+            <medicalhistoryepisode>
+                <patientepisodenamemeddraversion>22.0</patientepisodenamemeddraversion>
+                <patientepisodename>10028596</patientepisodename>
+                <patientmedicalcontinue>1</patientmedicalcontinue>
+            </medicalhistoryepisode>
+            <reaction>
+                <primarysourcereaction>rash</primarysourcereaction>
+                <reactionmeddraversionllt>22.0</reactionmeddraversionllt>
+                <reactionmeddrallt>10037844</reactionmeddrallt>
+                <reactionmeddraversionpt>22.0</reactionmeddraversionpt>
+                <reactionmeddrapt>10037844</reactionmeddrapt>
+                <reactionoutcome>1</reactionoutcome>
+            </reaction>
+            <drug>
+                <drugcharacterization>1</drugcharacterization>
+                <medicinalproduct>Wonder Flosser</medicinalproduct>
+                <obtaindrugcountry>US</obtaindrugcountry>
+                <drugauthorizationnumb/>
+                <drugauthorizationcountry/>
+                <drugauthorizationholder/>
+                <drugdosageform>Tab</drugdosageform>
+                <drugrecurrence>
+                    <drugrecuractionmeddraversion>25.0</drugrecuractionmeddraversion>
+                    <drugrecuraction>10051055</drugrecuraction>
+                </drugrecurrence>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>25.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10051055</drugreactionasses>
+                    <drugassessmentsource>Reporter</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>25.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10051055</drugreactionasses>
+                    <drugassessmentsource>Company</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Related</drugresult>
+                </drugreactionrelatedness>
+            </drug>
+            <summary>
+                <narrativeincludeclinical>This serious regulatory authority case was received from physician from PORTUGAL (ES-KERNPHARMA-20193451) concerning an 82-year-old male patient who took ISOSORBIDE MONONITRATE and had normal pressure glaucoma and recording of the GPN (condition aggravated).</narrativeincludeclinical>
+            </summary>
+        </patient>
+    </safetyreport>
+</ichicsr>

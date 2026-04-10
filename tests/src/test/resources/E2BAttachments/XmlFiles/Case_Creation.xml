@@ -1,0 +1,261 @@
+<ichicsr lang = "en">
+  <ichicsrmessageheader>
+   <messagetype>ichicsr</messagetype>
+   <messageformatversion>2.1</messageformatversion>
+   <messageformatrelease>2.0</messageformatrelease>
+   <messagenumb>IVP_00303183233</messagenumb>
+   <messagesenderidentifier>PTY-US-R2-EMAIL</messagesenderidentifier>
+   <messagereceiveridentifier>IQVIA_E2B_DEV</messagereceiveridentifier>
+   <messagedateformat>204</messagedateformat>
+   <messagedate>20211117000041</messagedate>
+  </ichicsrmessageheader>
+
+    <safetyreport>
+     <safetyreportversion>1</safetyreportversion>
+     <safetyreportid>ES-PHARMA-PHR-2021-0030313233</safetyreportid>
+     <primarysourcecountry>US</primarysourcecountry>
+     <transmissiondateformat>102</transmissiondateformat>
+     <transmissiondate>20211117</transmissiondate>
+     <reporttype>2</reporttype>
+     <serious>1</serious>
+     <seriousnessdeath>2</seriousnessdeath>
+     <seriousnesslifethreatening>2</seriousnesslifethreatening>
+     <seriousnesshospitalization>2</seriousnesshospitalization>
+     <seriousnessdisabling>2</seriousnessdisabling>
+     <seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+     <seriousnessother>1</seriousnessother>
+     <receivedateformat>102</receivedateformat>
+     <receivedate>20210831</receivedate>
+     <receiptdateformat>102</receiptdateformat>
+     <receiptdate>20210831</receiptdate>
+     <additionaldocument>1</additionaldocument>
+     <documentlist>Literature</documentlist>
+     <fulfillexpeditecriteria>1</fulfillexpeditecriteria>
+     <companynumb>ES-PHARMA-PHR-2021-0030313233</companynumb>
+      <primarysource>
+       <reportergivename>Esteban</reportergivename>
+       <reporterfamilyname>Martinez</reporterfamilyname>
+       <reporterorganization>Hospital Clinic-IDIBAPS, Universitat de Barcelona</reporterorganization>
+       <reporterdepartment>Infectious Diseases Unit</reporterdepartment>
+       <reporterstate>09</reporterstate>
+       <reportercountry>ES</reportercountry>
+       <qualification>1</qualification>
+       <literaturereference>Martinez E, Gonzalez-cordon A, Ferrer E, Domingo P, Negredo E, Gutierrez F, et al. Differential body composition effects of protease inhibitors recommended for initial treatment of HIV infection: a randomized clinical trial. Clinical Infectious Diseases. 2015;60(5):811-20</literaturereference>
+       <studyname>A non-solicited program in which a patient received a PHR product.</studyname>
+       <sponsorstudynumb>PdM UAT 002</sponsorstudynumb>
+       <observestudytype>3</observestudytype>
+      </primarysource>
+	  <primarysource>
+	   <reportergivename>John</reportergivename>
+       <reporterfamilyname>Smith</reporterfamilyname>
+       <reportercountry>US</reportercountry>
+       <qualification>2</qualification>
+       <literaturereference>Ichimura T, et al. How to compile medical records using pharmacological thinking skill to be well understood by multiple professionals. lesson 5: evaluation of adverse drug reactions based on physical findings of patients and suggestions to physicians - part 1. The Pharmaceuticals Monthly. 2021;63(6):1136-44</literaturereference>
+      </primarysource>
+      <sender>
+       <sendertype>1</sendertype>
+       <senderorganization>01001927719</senderorganization>
+       <sendertitle>PHR</sendertitle>
+       <sendergivename>Eileen</sendergivename>
+       <senderfamilyname>Leonard</senderfamilyname>
+       <senderstreetaddress>P.O. Box 5400</senderstreetaddress>
+       <sendercity>Princeton</sendercity>
+       <senderstate>NJ</senderstate>
+       <senderpostcode>08543-5400</senderpostcode>
+       <sendercountrycode>US</sendercountrycode>
+       <sendertel>6098183666</sendertel>
+       <senderfax>6098183000</senderfax>
+       <senderemailaddress>process@PHR.com</senderemailaddress>
+      </sender>
+      <receiver>
+       <receivertype>2</receivertype>
+       <receiverorganization>PTY-012</receiverorganization>
+       <receivertitle>RHA UK</receivertitle>
+       <receiverstreetaddress>10 South Colonnade Canary Wharf</receiverstreetaddress>
+       <receivercity>London</receivercity>
+       <receiverpostcode>E14 4PU</receiverpostcode>
+       <receivercountrycode>GB</receivercountrycode>
+       <receivertel>2070842944</receivertel>
+       <receivertelcountrycode>44</receivertelcountrycode>
+       <receiveremailaddress>SafetyTest@quintiles.com</receiveremailaddress>
+      </receiver>
+      <patient>
+       <patientinitial>UNKNOWN</patientinitial>
+        <reaction>
+         <primarysourcereaction>HIV infection</primarysourcereaction>
+         <reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+         <reactionmeddrallt>10020161</reactionmeddrallt>
+         <reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+         <reactionmeddrapt>HIV infection</reactionmeddrapt>
+         <reactionoutcome>3</reactionoutcome>
+        </reaction>
+		<test>
+         <testdateformat>102</testdateformat>
+         <testdate>20210507</testdate>
+         <testname>10060325</testname>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testdateformat>602</testdateformat>
+         <testdate>2021</testdate>
+         <testname>10073198</testname>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testdateformat>602</testdateformat>
+         <testdate>2021</testdate>
+         <testname>10005727</testname>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testname>10044712</testname>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testdateformat>102</testdateformat>
+         <testdate>20210517</testdate>
+         <testname>10044712</testname>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testdateformat>610</testdateformat>
+         <testdate>202105</testdate>
+         <testname>10005906</testname>
+         <testresult>36.0</testresult>
+         <testunit>°C</testunit>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testname>10059720</testname>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testdateformat>610</testdateformat>
+         <testdate>202105</testdate>
+         <testname>10037485</testname>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testname>10062026</testname>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testdateformat>610</testdateformat>
+         <testdate>202105</testdate>
+         <testname>10062026</testname>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testdateformat>610</testdateformat>
+         <testdate>202105</testdate>
+         <testname>10038709</testname>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testdateformat>610</testdateformat>
+         <testdate>202105</testdate>
+         <testname>10071484</testname>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testdateformat>610</testdateformat>
+         <testdate>202105</testdate>
+         <testname>10055157</testname>
+         <testresult>0.61</testresult>
+         <testunit>ng/dL</testunit>
+         <moreinformation>1</moreinformation>
+        </test>
+        <test>
+         <testdateformat>610</testdateformat>
+         <testdate>202105</testdate>
+         <testname>10053792</testname>
+         <testresult>1.71</testresult>
+         <testunit>pg/ml</testunit>
+         <moreinformation>1</moreinformation>
+        </test>
+        <drug>
+         <drugcharacterization>1</drugcharacterization>
+         <medicinalproduct>PdM UAT INV Clinical Drug 1</medicinalproduct>
+         <obtaindrugcountry>ES</obtaindrugcountry>
+		 <drugauthorizationholder>PHR</drugauthorizationholder>
+         <drugstructuredosagenumb>295</drugstructuredosagenumb>
+         <drugstructuredosageunit>003</drugstructuredosageunit>
+         <drugseparatedosagenumb>1</drugseparatedosagenumb>
+         <drugintervaldosageunitnumb>2</drugintervaldosageunitnumb>
+         <drugintervaldosagedefinition>804</drugintervaldosagedefinition>
+         <drugdosagetext>295 milligram, QOD</drugdosagetext>
+         <drugadministrationroute>065</drugadministrationroute>
+         <drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+         <drugindication>10057097</drugindication>
+         <drugstartdateformat>102</drugstartdateformat>
+         <drugstartdate>20210521</drugstartdate>
+		 <drugenddateformat>102</drugenddateformat>
+         <drugenddate>20210528</drugenddate>
+         <actiondrug>4</actiondrug>
+          <activesubstance>
+           <activesubstancename>PdM UAT Drug Ingredient 1</activesubstancename>
+          </activesubstance>
+          <drugreactionrelatedness>
+           <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+           <drugreactionasses>10020161</drugreactionasses>
+           <drugassessmentsource>REPORTER</drugassessmentsource>
+           <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+           <drugresult>Not Related</drugresult>
+          </drugreactionrelatedness>
+          <drugreactionrelatedness>
+           <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+           <drugreactionasses>10020161</drugreactionasses>
+           <drugassessmentsource>COMPANY</drugassessmentsource>
+           <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+           <drugresult>Related</drugresult>
+          </drugreactionrelatedness>
+        </drug>
+        <summary>
+         <narrativeincludeclinical>This case was received via PHR Pharma (Reference number: JP-PHR-2021JP013442) on 31-May-2021 and was forwarded to PHR on 04-Jun-2021.   
+This literature post marketing case was reported in a literature article and describes the occurrence of HYPOTHYROIDISM in 73-year-old female patient who received Tylenol (PdM) solution for injection (batch no. unknown) for Gastric cancer. 
+
+
+LITERATURE REFERENCE:
+Ichimura T, et al. How to compile medical records using pharmacological thinking skill to be well understood by multiple professionals. lesson 5: evaluation of adverse drug reactions based on physical findings of patients and suggestions to physicians - part 1. The Pharmaceuticals Monthly. 2021;63(6):1136-44 
+ 
+The patient's past medical history included Hypertension.
+Concurrent medical conditions included Gastric cancer, Metastases to liver and Metastases to lymph nodes.
+ 
+
+
+In March 2021, the patient started PdM (batch no. unknown) (IV drip) at an unspecified dose every 2 weeks. On an unknown date, the dose was changed to an unspecified dose and frequency. On an unknown date, the patient experienced HYPOTHYROIDISM (seriousness criterion medically significant). The patient was treated with Levothyroxine Sodium (oral) in May 2021 for Hypothyroidism, at a dose of 25 microgram and Levothyroxine Sodium (oral) for Hypothyroidism, at a dose of 50 microgram. PdM(IV drip) was interrupted due to event. At the time of the report, HYPOTHYROIDISM was resolving. On an unspecified date, all pre-therapy examinations (including blood count/biochemical tests and a series of hormone tests performed before therapy initiation) showed no abnormal values.
+
+On an unspecified date in Mar-2021, the patient was started on therapy with Tylenol (dose unspecified, q2w) for unresectable, advanced or recurrent gastric cancer aggravated after anticancer chemotherapy.
+
+On an unspecified date in May-2021, 8 weeks after the therapy initiation, the patient made an outpatient visit on the day of the 4th course of Tylenol drip infusion. In recent 1 week, physical condition was unfavorable. The patient had lassitude of the body and was not motivated. The patient reported to the physician that there was no common cold symptom, but actually he had a slight sore throat. There was no nasal discharge, cough, or pyrexia. Compared to 2 weeks before, physical findings included hoarseness and lower leg oedema, and no cough or sputum was noted. Blood count/biochemical tests showed no abnormal values. Endocrine function test performed 1 month before revealed no abnormal values. Because the physician confirmed swelling of the neck on palpation, endocrine function test was performed for suspected thyroid dysfunction. No thyroid echography was performed. Based on the test results of TSH 55.12 mcIU/mL, FT3 1.71 pg/mL, and FT4 0.61 ng/dL, hypothyroidism was diagnosed. No thyroid autoantibodies (anti-TSH receptor antibody (TRAb), anti-thyroid peroxidase antibody (anti-TPO antibody), and anti-thyroglobulin antibody (anti-Tg antibody)) were observed. In addition, no adrenal dysfunction (abnormal cortisol and adrenocorticotropin (ACTH) was noted. Tylenol therapy was postponed, and oral treatment with levothyroxine sodium tablet (25 mcg) was started on the same date.
+
+On an unspecified date, when a hospital visit was made 2 weeks later, subjective symptoms including malaise slightly improved, while TSH was high at 58.92 mcIU/mL. Thus, the dose of levothyroxine sodium tablet was increased to 50 mcg.
+
+On an unspecified date, subsequently, subjective symptoms improved along with decrease in TSH. Thus, Tylenol therapy was resumed while hypothyroidism-associated subjective symptoms and laboratory values were being monitored. Hypothyroidism was alleviated. 
+
+DIAGNOSTIC RESULTS (normal ranges are provided in parenthesis if available):
+In May 2021, Anti-thyroid antibody:  No thyroid autoantibodies, Anti-thyroid antibody:  No thyroid autoantibodies, Blood pressure measurement:  130/65 mmHg, Blood thyroid stimulating hormone:  55.12 uIU/mL, Body temperature: 36.0 °C, Heart rate:  50 beats/min, Investigation:  Blood count/biochemical tests showed no abnormal values, Respiratory rate:  18 breaths/min, Thyroid stimulating immunoglobulin:  No thyroid autoantibodies, Thyroxine free: 0.61 ng/dL and Tri-iodothyronine free: 1.71 pg/ml.
+On an unknown date, Blood thyroid stimulating hormone:  58.92 mcIU/mL, Endocrine test:  no abnormal values and Investigation:  pre-therapy examinations (including blood count/biochemical tests and a series of hormone tests performed before therapy initiation) showed no abnormal values.. 
+
+
+For PdM(IV drip), the reporter considered HYPOTHYROIDISM to be related. 
+The reporter opinion: 
+The pharmacist opinion: The causal relationship of hypothyroidism with Tylenol cannot be ruled out.
+
+In the present case, while it is necessary to take into account previous treatment history for gastric cancer and medical history, the patient may have experienced Tylenol -induced immune-related adverse event because no drugs were newly administered besides Tylenol therapy.
+
+The patient reported intense malaise, hoarseness, and oedema. Besides, vital sign measurement revealed bradycardia (50 beats/min). Considering ongoing medications, administration duration, and symptoms comprehensively, Tylenol -induced hypothyroidism is suspected.
+
+The physician diagnosis: Before initiation of Tylenol therapy, laboratory values of hormones were normal. However, rapid increase in TSH (55.12 mcIU/mL) was noted after therapy initiation, and therefore Tylenol-induced hypothyroidism was diagnosed. 
+Original published article requested..
+ 
+
+PHR Medical Evaluation Comment:
+This patient had hypothyroidism after therapy with Tylenol. Event was resolving after interruption of suspect therapy. Based on the immune mediated nature of suspect therapy, its causal role in reported event is considered possible.</narrativeincludeclinical>
+		 <reportercomment>PHR Medical Evaluation Comment:
+This patient not recovered due to malignant neoplasm progression after receiving PdM UAT INV Generic Drug 1 therapy. Malignant neoplasm progression leading to fatal outcome is inherent to the nature of the underlying malignancy and was considered not related to study therapy.</reportercomment>
+        </summary>
+      </patient>
+    </safetyreport>
+
+</ichicsr>

@@ -1,0 +1,570 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<MCCI_IN200100UV01 xmlns="urn:hl7-org:v3" ITSVersion="XML_1.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:hl7-org:v3 MCCI_IN200100UV01.xsd">
+  <id extension="20211020-1asdasddsdadsaa321djjhjh132ads213213dasdasd212" root="2.16.840.1.113883.3.989.2.1.3.22"/>
+  <creationTime value="20210307043524"/>
+  <responseModeCode code="D"/>
+  <interactionId root="2.16.840.1.113883.1.6" extension="MCCI_IN200100UV01"/>
+  <name code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.1" codeSystemVersion="2.0"/>
+  <PORR_IN049016UV>
+    <id extension="JP-IQVIA-2018000567AA" root="2.16.840.1.113883.3.989.2.1.3.1"/>
+    <creationTime value="20210307042333"/>
+    <interactionId root="2.16.840.1.113883.1.6" extension="PORR_IN049016UV"/>
+    <processingCode code="P"/>
+    <processingModeCode code="T"/>
+    <acceptAckCode code="AL"/>
+    <receiver typeCode="RCV">
+      <device classCode="DEV" determinerCode="INSTANCE">
+        <id extension="PTY-000" root="2.16.840.1.113883.3.989.2.1.3.12"/>
+      </device>
+    </receiver>
+    <sender typeCode="SND">
+      <device classCode="DEV" determinerCode="INSTANCE">
+        <id extension="PTY-PMDA-SENDER" root="2.16.840.1.113883.3.989.2.1.3.11"/>
+      </device>
+    </sender>
+    <controlActProcess classCode="CACT" moodCode="EVN">
+      <code code="PORR_TE049016UV" codeSystem="2.16.840.1.113883.1.18"/>
+      <effectiveTime value="20210307042333"/>
+      <subject typeCode="SUBJ">
+        <investigationEvent classCode="INVSTG" moodCode="EVN">
+          <id root="2.16.840.1.113883.3.989.2.1.3.1" extension="JP-IQVIA-2018000567AA"/>
+          <id root="2.16.840.1.113883.3.989.2.1.3.2" extension="JP-IQVIA-2018000567AA"/>
+          <code code="PAT_ADV_EVNT" codeSystem="2.16.840.1.113883.5.4"/>
+          <text>未完了に対するコメント</text>
+          <statusCode code="active"/>
+          <effectiveTime>
+            <low value="20210306"/>
+          </effectiveTime>
+          <availabilityTime value="20210306"/>
+          <component typeCode="COMP">
+            <adverseEventAssessment classCode="INVSTG" moodCode="EVN">
+              <subject1 typeCode="SBJ">
+                <primaryRole classCode="INVSBJ">
+                  <player1 classCode="PSN" determinerCode="INSTANCE">
+                    <name>A.B.C.</name>
+                    <administrativeGenderCode code="1" codeSystem="1.0.5218"/>
+                  </player1>
+                  <subjectOf1 typeCode="SBJ">
+                    <researchStudy classCode="CLNTRL" moodCode="EVN">
+                      <id extension="PdM UAT 003" root="2.16.840.1.113883.3.989.2.1.3.5"/>
+                      <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.8" codeSystemVersion="2.0"/>
+                      <title>PdM UAT: A Phase II double-blinded company sponsored  trial for PdM testing purposes</title>
+                    </researchStudy>
+                  </subjectOf1>
+                  <subjectOf2 typeCode="SBJ">
+                    <organizer classCode="CATEGORY" moodCode="EVN">
+                      <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.20" codeSystemVersion="2.0" displayName="relevantMedicalHistoryAndConcurrentConditions"/>
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="18" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="historyAndConcurrentConditionText"/>
+                          <value xsi:type="ED" nullFlavor="UNK"/>
+                        </observation>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <observation moodCode="EVN" classCode="OBS">
+                      <id root="7a04d7e8-481b-cdf3-e053-935e030a70c1"/>
+                      <code code="29" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="reaction"/>
+                      <value xsi:type="CE" codeSystem="2.16.840.1.113883.6.163" code="10022116" codeSystemVersion="20.1">
+                        <originalText language="jpn">損傷</originalText>
+                      </value>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="37" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="termHighlightedByReporter"/>
+                          <value xsi:type="CE" code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.10" codeSystemVersion="2.0"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="34" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="resultsInDeath"/>
+                          <value xsi:type="BL" nullFlavor="NI"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="21" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="isLifeThreatening"/>
+                          <value xsi:type="BL" nullFlavor="NI"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="33" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="requiresInpatientHospitalization"/>
+                          <value xsi:type="BL" nullFlavor="NI"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="35" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="resultsInPersistentOrSignificantDisability"/>
+                          <value xsi:type="BL" nullFlavor="NI"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="12" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="congenitalAnomalyBirthDefect"/>
+                          <value xsi:type="BL" nullFlavor="NI"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="26" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="otherMedicallyImportantCondition"/>
+                          <value xsi:type="BL" value="true"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="27" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="outcome"/>
+                          <value xsi:type="CE" code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.11" codeSystemVersion="2.0"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="24" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="medicalConfirmationByHealthProfessional"/>
+                          <value xsi:type="BL" value="true"/>
+                        </observation>
+                      </outboundRelationship2>
+                      <outboundRelationship2 typeCode="PERT">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="11" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.10" codeSystemVersion="1.1" displayName="未知・既知"/>
+                          <value xsi:type="CE" code="1" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.8" codeSystemVersion="1.1"/>
+                        </observation>
+                      </outboundRelationship2>
+                    </observation>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <organizer classCode="CATEGORY" moodCode="EVN">
+                      <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.20" codeSystemVersion="2.0" displayName="testsAndProceduresRelevantToTheInvestigation"/>
+                      <component typeCode="COMP">
+                        <observation moodCode="EVN" classCode="OBS">
+                          <code code="10001546" codeSystem="2.16.840.1.113883.6.163" codeSystemVersion="24.0">
+                            <originalText>アラニンアミノトランスフェラーゼ</originalText>
+                          </code>
+                          <effectiveTime value="20191202"/>
+                          <value xsi:type="ED">F.r.3.4</value>
+                          <value xsi:type="IVL_PQ">
+                            <center value="18" unit="U/L"/>
+                          </value>
+                          <referenceRange typeCode="REFV">
+                            <observationRange classCode="OBS" moodCode="EVN.CRT">
+                              <value xsi:type="PQ" value="10" unit="U/L"/>
+                              <interpretationCode code="L" codeSystem="2.16.840.1.113883.5.83"/>
+                            </observationRange>
+                          </referenceRange>
+                          <referenceRange typeCode="REFV">
+                            <observationRange classCode="OBS" moodCode="EVN.CRT">
+                              <value xsi:type="PQ" value="42" unit="U/L"/>
+                              <interpretationCode code="H" codeSystem="2.16.840.1.113883.5.83"/>
+                            </observationRange>
+                          </referenceRange>
+                          <outboundRelationship2 typeCode="PERT">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="10" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="comment"/>
+                              <value xsi:type="ED"/>
+                            </observation>
+                          </outboundRelationship2>
+                          <outboundRelationship2 typeCode="REFR">
+                            <observation moodCode="EVN" classCode="OBS">
+                              <code code="25" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="moreInformationAvailable"/>
+                              <value xsi:type="BL" value="false"/>
+                            </observation>
+                          </outboundRelationship2>
+                        </observation>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <organizer classCode="CATEGORY" moodCode="EVN">
+                      <code code="4" codeSystem="2.16.840.1.113883.3.989.2.1.1.20" codeSystemVersion="2.0" displayName="drugInformation"/>
+                      <component typeCode="COMP">
+                        <substanceAdministration moodCode="EVN" classCode="SBADM">
+                          <id root="7a04d7e8-481c-cdf3-e053-935e030a70c1"/>
+                          <consumable typeCode="CSM">
+                            <instanceOfKind classCode="INST">
+                              <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                <name>PdM UAT J Screening Clinical Product 1</name>
+                                <asManufacturedProduct classCode="MANU">
+                                  <subjectOf typeCode="SBJ">
+                                    <approval classCode="CNTRCT" moodCode="EVN">
+                                      <id extension="PdM UAT JDRUG 1" root="2.16.840.1.113883.3.989.2.1.3.4"/>
+                                      <holder typeCode="HLD">
+                                        <role classCode="HLD">
+                                          <playingOrganization classCode="ORG" determinerCode="INSTANCE">
+                                            <name>AXS</name>
+                                          </playingOrganization>
+                                        </role>
+                                      </holder>
+                                      <author typeCode="AUT">
+                                        <territorialAuthority classCode="TERR">
+                                          <territory classCode="NAT" determinerCode="INSTANCE">
+                                            <code codeSystem="1.0.3166.1.2.2" code="JP"/>
+                                          </territory>
+                                        </territorialAuthority>
+                                      </author>
+                                    </approval>
+                                  </subjectOf>
+                                  <subjectOf typeCode="SBJ">
+                                    <characteristic classCode="OBS" moodCode="EVN">
+                                      <code code="1" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.10" codeSystemVersion="1.1" displayName="新医薬品等の状況区分"/>
+                                      <value xsi:type="CE" code="4" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.3" codeSystemVersion="1.1"/>
+                                    </characteristic>
+                                  </subjectOf>
+                                </asManufacturedProduct>
+                                <asSpecializedKind classCode="GEN">
+                                  <generalizedMaterialKind classCode="MAT" determinerCode="KIND">
+                                    <code>
+                                      <originalText>CCN-197364</originalText>
+                                    </code>
+                                  </generalizedMaterialKind>
+                                </asSpecializedKind>
+                                <ingredient classCode="ACTI">
+                                  <quantity>
+                                    <numerator value="2" unit="mg"/>
+                                    <denominator value="1"/>
+                                  </quantity>
+                                  <ingredientSubstance classCode="MMAT" determinerCode="KIND">
+                                    <name>PdM UAT Screening Product Ingredient 1</name>
+                                  </ingredientSubstance>
+                                </ingredient>
+                              </kindOfProduct>
+                              <subjectOf typeCode="SBJ">
+                                <productEvent classCode="ACT" moodCode="EVN">
+                                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.18" codeSystemVersion="2.0" displayName="retailSupply"/>
+                                  <performer typeCode="PRF">
+                                    <assignedEntity classCode="ASSIGNED">
+                                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                                        <addr>
+                                          <country>JP</country>
+                                        </addr>
+                                      </representedOrganization>
+                                    </assignedEntity>
+                                  </performer>
+                                </productEvent>
+                              </subjectOf>
+                            </instanceOfKind>
+                          </consumable>
+                          <outboundRelationship2 typeCode="COMP">
+                            <substanceAdministration classCode="SBADM" moodCode="EVN">
+                              <consumable typeCode="CSM">
+                                <instanceOfKind classCode="INST">
+                                  <productInstanceInstance classCode="MMAT" determinerCode="INSTANCE">
+                                    <id nullFlavor="NI"/>
+                                    <lotNumberText>Lot-1232</lotNumberText>
+                                  </productInstanceInstance>
+                                  <kindOfProduct classCode="MMAT" determinerCode="KIND">
+                                    <formCode>
+                                      <originalText>TAB</originalText>
+                                    </formCode>
+                                  </kindOfProduct>
+                                </instanceOfKind>
+                              </consumable>
+                            </substanceAdministration>
+                          </outboundRelationship2>
+                        </substanceAdministration>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                  <subjectOf2 typeCode="SBJ">
+                    <organizer classCode="CATEGORY" moodCode="EVN">
+                      <code code="1" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.11" codeSystemVersion="1.0" displayName="治験の概要"/>
+                      <component typeCode="COMP">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="7" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.10" codeSystemVersion="1.0" displayName="届出回数"/>
+                          <value xsi:type="INT" value="1"/>
+                        </observation>
+                      </component>
+                      <component typeCode="COMP">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="8" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.10" codeSystemVersion="1.0" displayName="対象疾患"/>
+                          <value xsi:type="ED">高血圧</value>
+                        </observation>
+                      </component>
+                      <component typeCode="COMP">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="9" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.10" codeSystemVersion="1.0" displayName="開発相"/>
+                          <value xsi:type="CE" code="8" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.7" codeSystemVersion="1.1"/>
+                        </observation>
+                      </component>
+                      <component typeCode="COMP">
+                        <observation classCode="OBS" moodCode="EVN">
+                          <code code="10" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.10" codeSystemVersion="1.0" displayName="投薬中の症例の有無"/>
+                          <value xsi:type="BL" value="true"/>
+                        </observation>
+                      </component>
+                    </organizer>
+                  </subjectOf2>
+                </primaryRole>
+              </subject1>
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="20" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="interventionCharacterization"/>
+                  <value xsi:type="CE" code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.13" codeSystemVersion="2.0"/>
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="7a04d7e8-481c-cdf3-e053-935e030a70c1"/>
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="causality"/>
+                  <value xsi:type="ST">関連あり</value>
+                  <methodCode>
+                    <originalText>全般的な観察評価</originalText>
+                  </methodCode>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code>
+                        <originalText>報告者</originalText>
+                      </code>
+                    </assignedEntity>
+                  </author>
+                  <subject1 typeCode="SUBJ">
+                    <adverseEffectReference classCode="OBS" moodCode="EVN">
+                      <id root="7a04d7e8-481b-cdf3-e053-935e030a70c1"/>
+                    </adverseEffectReference>
+                  </subject1>
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="7a04d7e8-481c-cdf3-e053-935e030a70c1"/>
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <component typeCode="COMP">
+                <causalityAssessment classCode="OBS" moodCode="EVN">
+                  <code code="39" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="causality"/>
+                  <value xsi:type="ST">関連あり</value>
+                  <methodCode>
+                    <originalText>全般的な観察評価</originalText>
+                  </methodCode>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code>
+                        <originalText>企業</originalText>
+                      </code>
+                    </assignedEntity>
+                  </author>
+                  <subject1 typeCode="SUBJ">
+                    <adverseEffectReference classCode="OBS" moodCode="EVN">
+                      <id root="7a04d7e8-481b-cdf3-e053-935e030a70c1"/>
+                    </adverseEffectReference>
+                  </subject1>
+                  <subject2 typeCode="SUBJ">
+                    <productUseReference classCode="SBADM" moodCode="EVN">
+                      <id root="7a04d7e8-481c-cdf3-e053-935e030a70c1"/>
+                    </productUseReference>
+                  </subject2>
+                </causalityAssessment>
+              </component>
+              <component1 typeCode="COMP">
+                <observationEvent moodCode="EVN" classCode="OBS">
+                  <code code="10" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="comment"/>
+                  <value xsi:type="ED" mediaType="text/plain">未完了に対するコメント</value>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code code="3" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sourceReporter"/>
+                    </assignedEntity>
+                  </author>
+                </observationEvent>
+              </component1>
+              <component1 typeCode="COMP">
+                <observationEvent moodCode="EVN" classCode="OBS">
+                  <code code="10" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="comment"/>
+                  <value xsi:type="ED" mediaType="text/plain">未完了に対するコメント</value>
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.21" codeSystemVersion="2.0" displayName="sender"/>
+                    </assignedEntity>
+                  </author>
+                </observationEvent>
+              </component1>
+              <component1 typeCode="COMP">
+                <observationEvent classCode="OBS" moodCode="EVN">
+                  <code code="3" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.10" codeSystemVersion="1.1" displayName="未完了に対するコメント"/>
+                  <value xsi:type="ED">未完了に対するコメント</value>
+                </observationEvent>
+              </component1>
+              <component1 typeCode="COMP">
+                <observationEvent classCode="OBS" moodCode="EVN">
+                  <code code="5" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.10" codeSystemVersion="1.1" displayName="今後の対応"/>
+                  <value xsi:type="ED">未完了に対するコメント</value>
+                </observationEvent>
+              </component1>
+              <component1 typeCode="COMP">
+                <observationEvent classCode="OBS" moodCode="EVN">
+                  <code code="6" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.10" codeSystemVersion="1.1" displayName="その他参考事項等"/>
+                  <value xsi:type="ED">未完了に対するコメント</value>
+                </observationEvent>
+              </component1>
+            </adverseEventAssessment>
+          </component>
+          <component typeCode="COMP">
+            <observationEvent classCode="OBS" moodCode="EVN">
+              <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0" displayName="additionalDocumentsAvailable"/>
+              <value xsi:type="BL" value="false"/>
+            </observationEvent>
+          </component>
+          <component typeCode="COMP">
+            <observationEvent classCode="OBS" moodCode="EVN">
+              <code code="23" codeSystem="2.16.840.1.113883.3.989.2.1.1.19" codeSystemVersion="2.0"/>
+              <value xsi:type="BL" value="false"/>
+            </observationEvent>
+          </component>
+          <outboundRelationship typeCode="SPRT">
+            <relatedInvestigation classCode="INVSTG" moodCode="EVN">
+              <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.22" codeSystemVersion="2.0" displayName="initialReport"/>
+              <subjectOf2 typeCode="SUBJ">
+                <controlActEvent classCode="CACT" moodCode="EVN">
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.3" codeSystemVersion="2.0"/>
+                    </assignedEntity>
+                  </author>
+                </controlActEvent>
+              </subjectOf2>
+            </relatedInvestigation>
+          </outboundRelationship>
+          <outboundRelationship typeCode="SPRT">
+            <priorityNumber value="1"/>
+            <relatedInvestigation classCode="INVSTG" moodCode="EVN">
+              <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.22" codeSystemVersion="2.0" displayName="sourceReport"/>
+              <subjectOf2 typeCode="SUBJ">
+                <controlActEvent classCode="CACT" moodCode="EVN">
+                  <author typeCode="AUT">
+                    <assignedEntity classCode="ASSIGNED">
+                      <addr>
+                        <streetAddressLine>新レッドライン通り</streetAddressLine>
+                        <city>サンタローザ</city>
+                        <state>DC テスト</state>
+                        <postalCode>8765167893</postalCode>
+                      </addr>
+                      <telecom value="tel:567-100-7878"/>
+                      <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+                        <name>
+                          <prefix>Mr</prefix>
+                          <given>ジェームズ</given>
+                          <given>クラーク</given>
+                          <family>家族</family>
+                        </name>
+                        <asQualifiedEntity classCode="QUAL">
+                          <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.6" codeSystemVersion="2.0" displayName="Physician"/>
+                        </asQualifiedEntity>
+                        <asLocatedEntity classCode="LOCE">
+                          <location classCode="COUNTRY" determinerCode="INSTANCE">
+                            <code codeSystem="1.0.3166.1.2.2" code="GB"/>
+                          </location>
+                        </asLocatedEntity>
+                      </assignedPerson>
+                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <name>安全部門</name>
+                        <assignedEntity classCode="ASSIGNED">
+                          <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                            <name>製薬組織</name>
+                          </representedOrganization>
+                        </assignedEntity>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </author>
+                </controlActEvent>
+              </subjectOf2>
+            </relatedInvestigation>
+          </outboundRelationship>
+          <subjectOf1 typeCode="SUBJ">
+            <controlActEvent classCode="CACT" moodCode="EVN">
+              <author typeCode="AUT">
+                <assignedEntity classCode="ASSIGNED">
+                  <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.7" codeSystemVersion="2.0"/>
+                  <addr>
+                    <streetAddressLine>西新宿六丁目2番2号</streetAddressLine>
+                    <city>新宿区</city>
+                    <state>東京都</state>
+                    <postalCode>160-1020</postalCode>
+                  </addr>
+                  <telecom value="tel:81-3-3348-4060"/>
+                  <telecom value="fax:81-3-3348-1200"/>
+                  <telecom value="mailto:aepbusinessprocess@bms.com"/>
+                  <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+                    <name>
+                      <prefix>代表取締役社長</prefix>
+                      <given>ジャン</given>
+                      <given>クリストフ</given>
+                      <family>バルラン</family>
+                    </name>
+                    <asLocatedEntity classCode="LOCE">
+                      <location classCode="COUNTRY" determinerCode="INSTANCE">
+                        <code code="JP" codeSystem="1.0.3166.1.2.2"/>
+                      </location>
+                    </asLocatedEntity>
+                  </assignedPerson>
+                  <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <name>安全部門</name>
+                    <assignedEntity classCode="ASSIGNED">
+                      <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                        <name>PTY-PMDA-SENDER</name>
+                      </representedOrganization>
+                    </assignedEntity>
+                  </representedOrganization>
+                </assignedEntity>
+              </author>
+              <primaryInformationRecipient typeCode="PRCP">
+                <assignedEntity classCode="ASSIGNED">
+                  <assignedPerson classCode="PSN" determinerCode="INSTANCE">
+                    <name>
+                      <prefix>理事長</prefix>
+                      <family>達也</family>
+                      <given>近藤</given>
+                    </name>
+                  </assignedPerson>
+                  <representedOrganization classCode="ORG" determinerCode="INSTANCE">
+                    <name>独立行政法人医薬品医療機器総合機構</name>
+                  </representedOrganization>
+                </assignedEntity>
+              </primaryInformationRecipient>
+            </controlActEvent>
+          </subjectOf1>
+          <subjectOf2 typeCode="SUBJ">
+            <investigationCharacteristic classCode="OBS" moodCode="EVN">
+              <code code="1" codeSystem="2.16.840.1.113883.3.989.2.1.1.23" codeSystemVersion="2.0" displayName="ichReportType"/>
+              <value xsi:type="CE" code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.2" codeSystemVersion="2.0"/>
+            </investigationCharacteristic>
+          </subjectOf2>
+          <subjectOf2 typeCode="SUBJ">
+            <investigationCharacteristic classCode="OBS" moodCode="EVN">
+              <code code="2" codeSystem="2.16.840.1.113883.3.989.2.1.1.23" codeSystemVersion="2.0" displayName="otherCaseIds"/>
+              <value xsi:type="BL" nullFlavor="NI"/>
+            </investigationCharacteristic>
+          </subjectOf2>
+          <subjectOf2 typeCode="SUBJ">
+            <investigationCharacteristic classCode="OBS" moodCode="EVN">
+              <code code="1" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.12" codeSystemVersion="1.1" displayName="識別番号（報告分類）"/>
+              <value xsi:type="CE" code="DB" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.1" codeSystemVersion="1.2"/>
+            </investigationCharacteristic>
+          </subjectOf2>
+          <subjectOf2 typeCode="SUBJ">
+            <investigationCharacteristic classCode="OBS" moodCode="EVN">
+              <code code="2" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.12" codeSystemVersion="1.1" displayName="報告起算日"/>
+              <value xsi:type="TS" value="20210306"/>
+            </investigationCharacteristic>
+          </subjectOf2>
+          <subjectOf2 typeCode="SUBJ">
+            <investigationCharacteristic classCode="OBS" moodCode="EVN">
+              <code code="3" codeSystem="2.16.840.1.113883.3.989.5.1.3.2.1.12" codeSystemVersion="1.1" displayName="報告起算日に関するコメント"/>
+              <value xsi:type="ED">未完了に対するコメント</value>
+            </investigationCharacteristic>
+          </subjectOf2>
+        </investigationEvent>
+      </subject>
+    </controlActProcess>
+  </PORR_IN049016UV>
+  <receiver typeCode="RCV">
+    <device classCode="DEV" determinerCode="INSTANCE">
+      <id extension="PTY-000" root="2.16.840.1.113883.3.989.2.1.3.14"/>
+    </device>
+  </receiver>
+  <sender typeCode="SND">
+    <device classCode="DEV" determinerCode="INSTANCE">
+      <id extension="PTY-PMDA-SENDER" root="2.16.840.1.113883.3.989.2.1.3.13"/>
+    </device>
+  </sender>
+</MCCI_IN200100UV01>

@@ -1,0 +1,328 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<ichicsr lang="en">
+    <ichicsrmessageheader>
+        <messagetype>ichicsr</messagetype>
+        <messageformatversion>2.1</messageformatversion>
+        <messageformatrelease>2.0</messageformatrelease>
+        <messagenumb>AUTO_1234</messagenumb>
+        <messagesenderidentifier>PTY-012</messagesenderidentifier>
+        <messagereceiveridentifier>PTY-000</messagereceiveridentifier>
+        <messagedateformat>204</messagedateformat>
+        <messagedate>20211203010651</messagedate>
+    </ichicsrmessageheader>
+    <safetyreport>
+        <safetyreportid>US-PTY-000-2021IVP100158A111</safetyreportid>
+        <primarysourcecountry>US</primarysourcecountry>
+        <occurcountry>US</occurcountry>
+        <transmissiondateformat>102</transmissiondateformat>
+        <transmissiondate>20211203</transmissiondate>
+        <reporttype>1</reporttype>
+        <serious>1</serious>
+        <seriousnessdeath>2</seriousnessdeath>
+        <seriousnesslifethreatening>1</seriousnesslifethreatening>
+        <seriousnesshospitalization>1</seriousnesshospitalization>
+        <seriousnessdisabling>2</seriousnessdisabling>
+        <seriousnesscongenitalanomali>2</seriousnesscongenitalanomali>
+        <seriousnessother>1</seriousnessother>
+        <receivedateformat>102</receivedateformat>
+        <receivedate>20211128</receivedate>
+        <receiptdateformat>102</receiptdateformat>
+        <receiptdate>20211128</receiptdate>
+        <additionaldocument>2</additionaldocument>
+        <documentlist/>
+        <fulfillexpeditecriteria>1</fulfillexpeditecriteria>
+        <companynumb>ES-KERNPHARMA-20193451</companynumb>
+        <casenullification>2</casenullification>
+        <medicallyconfirm>1</medicallyconfirm>
+        <primarysource>
+            <reportertitle>Dr.</reportertitle>
+            <reportergivename>John</reportergivename>
+            <reportermiddlename>H</reportermiddlename>
+            <reporterfamilyname>Mark</reporterfamilyname>
+            <reporterorganization>Mark Institution</reporterorganization>
+            <reporterdepartment>Mark Department</reporterdepartment>
+            <reporterstreet>19 Page Rd</reporterstreet>
+            <reportercity>Durham</reportercity>
+            <reporterstate>North Carolina</reporterstate>
+            <reporterpostcode>27278</reporterpostcode>
+            <reportercountry>US</reportercountry>
+            <qualification>1</qualification>
+            <studyname/>
+        </primarysource>
+        <sender>
+            <sendertype>1</sendertype>
+            <senderorganization>PTY-012</senderorganization>
+            <sendertitle>Dr</sendertitle>
+            <sendergivename>Eileen</sendergivename>
+            <senderfamilyname>Leonard</senderfamilyname>
+            <senderstreetaddress>GPV HW19-1.01 P.O. Box 5400</senderstreetaddress>
+            <sendercity>Princeton</sendercity>
+            <senderstate>NJ</senderstate>
+            <senderpostcode>08543-5400</senderpostcode>
+            <sendercountrycode>US</sendercountrycode>
+            <sendertel>6098183513</sendertel>
+            <senderfax>6098183804</senderfax>
+            <senderemailaddress>aepbusinessprocess@bms.com</senderemailaddress>
+        </sender>
+        <receiver>
+            <receivertype>2</receivertype>
+            <receiverorganization>PTY-000</receiverorganization>
+            <receivercountrycode>HU</receivercountrycode>
+        </receiver>
+        <patient>
+            <patientinitial>BWP</patientinitial>
+            <patientinvestigationnumb>16862</patientinvestigationnumb>
+            <patientbirthdateformat>102</patientbirthdateformat>
+            <patientbirthdate>19560301</patientbirthdate>
+            <patientsex>1</patientsex>
+            <reaction>
+                <primarysourcereaction>Coronary artery disease</primarysourcereaction>
+                <reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+                <reactionmeddrallt>10011078</reactionmeddrallt>
+                <reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+                <reactionmeddrapt>Coronary artery disease</reactionmeddrapt>
+                <termhighlighted>3</termhighlighted>
+                <reactionoutcome>1</reactionoutcome>
+            </reaction>
+            <reaction>
+                <primarysourcereaction>Renal failure</primarysourcereaction>
+                <reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+                <reactionmeddrallt>10038435</reactionmeddrallt>
+                <reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+                <reactionmeddrapt>Renal failure</reactionmeddrapt>
+                <termhighlighted>3</termhighlighted>
+                <reactionoutcome>1</reactionoutcome>
+            </reaction>
+            <reaction>
+                <primarysourcereaction>Fever</primarysourcereaction>
+                <reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+                <reactionmeddrallt>10016558</reactionmeddrallt>
+                <reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+                <reactionmeddrapt>Pyrexia</reactionmeddrapt>
+                <termhighlighted>3</termhighlighted>
+                <reactionoutcome>1</reactionoutcome>
+            </reaction>
+            <reaction>
+                <primarysourcereaction>Nausea</primarysourcereaction>
+                <reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+                <reactionmeddrallt>10028813</reactionmeddrallt>
+                <reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+                <reactionmeddrapt>Nausea</reactionmeddrapt>
+                <termhighlighted>3</termhighlighted>
+                <reactionoutcome>1</reactionoutcome>
+            </reaction>
+            <reaction>
+                <primarysourcereaction>Diarrhoea</primarysourcereaction>
+                <reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+                <reactionmeddrallt>10012735</reactionmeddrallt>
+                <reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+                <reactionmeddrapt>Diarrhoea</reactionmeddrapt>
+                <termhighlighted>3</termhighlighted>
+                <reactionoutcome>1</reactionoutcome>
+            </reaction>
+            <reaction>
+                <primarysourcereaction>Extra dose administered</primarysourcereaction>
+                <reactionmeddraversionllt>24.0</reactionmeddraversionllt>
+                <reactionmeddrallt>10064366</reactionmeddrallt>
+                <reactionmeddraversionpt>24.0</reactionmeddraversionpt>
+                <reactionmeddrapt>Extra dose administered</reactionmeddrapt>
+                <termhighlighted>3</termhighlighted>
+                <reactionoutcome>1</reactionoutcome>
+            </reaction>
+            <test>
+                <testdateformat>102</testdateformat>
+                <testdate>20210507</testdate>
+                <testname>10060325</testname>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testdateformat>602</testdateformat>
+                <testdate>2021</testdate>
+                <testname>10073198</testname>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testdateformat>602</testdateformat>
+                <testdate>2021</testdate>
+                <testname>10005727</testname>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testname>10044712</testname>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testdateformat>102</testdateformat>
+                <testdate>20210517</testdate>
+                <testname>10044712</testname>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testdateformat>610</testdateformat>
+                <testdate>202105</testdate>
+                <testname>10005906</testname>
+                <testresult>36.0</testresult>
+                <testunit>°C</testunit>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testname>10059720</testname>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testdateformat>610</testdateformat>
+                <testdate>202105</testdate>
+                <testname>10037485</testname>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testname>10062026</testname>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testdateformat>610</testdateformat>
+                <testdate>202105</testdate>
+                <testname>10062026</testname>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testdateformat>610</testdateformat>
+                <testdate>202105</testdate>
+                <testname>10038709</testname>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testdateformat>610</testdateformat>
+                <testdate>202105</testdate>
+                <testname>10071484</testname>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testdateformat>610</testdateformat>
+                <testdate>202105</testdate>
+                <testname>10055157</testname>
+                <testresult>0.61</testresult>
+                <testunit>ng/dL</testunit>
+                <moreinformation>1</moreinformation>
+            </test>
+            <test>
+                <testdateformat>610</testdateformat>
+                <testdate>202105</testdate>
+                <testname>10053792</testname>
+                <testresult>1.71</testresult>
+                <testunit>pg/ml</testunit>
+                <moreinformation>1</moreinformation>
+            </test>
+            <drug>
+                <drugcharacterization>1</drugcharacterization>
+                <medicinalproduct>PdM UAT Marketed Drug 1-30 mg US</medicinalproduct>
+                <obtaindrugcountry>US</obtaindrugcountry>
+                <drugauthorizationholder>PHR</drugauthorizationholder>
+                <drugstructuredosagenumb>295</drugstructuredosagenumb>
+                <drugstructuredosageunit>003</drugstructuredosageunit>
+                <drugseparatedosagenumb>1</drugseparatedosagenumb>
+                <drugintervaldosageunitnumb>2</drugintervaldosageunitnumb>
+                <drugintervaldosagedefinition>804</drugintervaldosagedefinition>
+                <drugdosagetext>60 mg, BID, Oral</drugdosagetext>
+                <drugadministrationroute>048</drugadministrationroute>
+                <drugindicationmeddraversion>24.0</drugindicationmeddraversion>
+                <drugindication>10057097</drugindication>
+                <drugstartdateformat>102</drugstartdateformat>
+                <drugstartdate>19960403</drugstartdate>
+                <actiondrug>4</actiondrug>
+                <activesubstance>
+                    <activesubstancename>PdM UAT Drug Ingredient 1</activesubstancename>
+                </activesubstance>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10011078</drugreactionasses>
+                    <drugassessmentsource>Investigator</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10011078</drugreactionasses>
+                    <drugassessmentsource>Sponsor</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10038435</drugreactionasses>
+                    <drugassessmentsource>Investigator</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10038435</drugreactionasses>
+                    <drugassessmentsource>Sponsor</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10016558</drugreactionasses>
+                    <drugassessmentsource>Investigator</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10016558</drugreactionasses>
+                    <drugassessmentsource>Sponsor</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10028813</drugreactionasses>
+                    <drugassessmentsource>Investigator</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10028813</drugreactionasses>
+                    <drugassessmentsource>Sponsor</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10012735</drugreactionasses>
+                    <drugassessmentsource>Investigator</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10012735</drugreactionasses>
+                    <drugassessmentsource>Sponsor</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10064366</drugreactionasses>
+                    <drugassessmentsource>Investigator</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+                <drugreactionrelatedness>
+                    <drugreactionassesmeddraversion>24.0</drugreactionassesmeddraversion>
+                    <drugreactionasses>10064366</drugreactionasses>
+                    <drugassessmentsource>Sponsor</drugassessmentsource>
+                    <drugassessmentmethod>Global Introspection</drugassessmentmethod>
+                    <drugresult>Not Related</drugresult>
+                </drugreactionrelatedness>
+            </drug>
+            <summary>
+                <narrativeincludeclinical>Case Narrative - This is a narrative</narrativeincludeclinical>
+                <reportercomment>Reporter Comments  - This is a narrative</reportercomment>
+                <sendercomment>Company Comments - This is a narrative</sendercomment>
+            </summary>
+        </patient>
+    </safetyreport>
+</ichicsr>

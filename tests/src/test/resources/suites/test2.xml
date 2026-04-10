@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Promethium re execution" parallel="methods" thread-count="6">
+
+    <test name="Promethium re execution">
+        <classes>
+            <class name="web.promethium.Delete_Undelete_Case.V8.ELEM_159436_VerifyUserAbleToDeleteAccessibleBULocalPacketViaManually"/>
+        </classes>
+    </test>
+</suite>

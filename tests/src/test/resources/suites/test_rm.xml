@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Promethium New Cases" parallel="classes" thread-count="1">
+
+    <test name="Promethium New Cases">
+        <classes>
+            <class name="web.promethium.localmanagement.V8.ELEM_159009_Verify_The_Layout_For_United_States_Local_Packet"/>
+            <class name="web.promethium.localmanagement.V8.ELEM_158990_Verify_The_Layout_For_Germany_Local_Packet"/>
+            <class name="web.promethium.localmanagement.V8.ELEM_158571_Local_Packet_UI_Changes"/>
+
+            <class name="singlethread.promethium.Security.V8.ELEM_157587_VerifyMultiBUAssignment"/>
+            <class name="web.promethium.BU_Change.V8.ELEM_157123_VerifyBUChangeHistorySectionTest_CP"/>
+            <class name="web.promethium.PII_Protection.V8.ELEM_156382_VerifyPIIToggleBehaviour"/>
+
+            <class name="web.promethium.PII_Protection.V8.ELEM_156313_VerifyUsersWithoutPIIAccess_CI"/>
+            <class name="web.promethium.BU_Change.V8.ELEM_156235_VerifyBUNotChangedWhenCOIIsUpdated"/>
+            <class name="web.promethium.PII_Protection.V8.ELEM_156233_VerifyMultipleUsersPiiAccessForSameBU_CI"/>
+
+            <class name="web.promethium.PII_Protection.V8.ELEM_156043_VerifyMultipleUsersPiiAccessForSameBUCP"/>
+            <class name="web.promethium.BU_Change.V8.ELEM_124285_SecurityCaseChangeBUVerifyUIOfBusinessUnitAssignmentModalWindow"/>
+        </classes>
+    </test>
+</suite>

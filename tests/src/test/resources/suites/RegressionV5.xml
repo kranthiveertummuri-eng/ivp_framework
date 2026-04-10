@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Regression V5" parallel="methods" thread-count="6">
+    <groups>
+        <run>
+            <exclude name="V6"/>
+        </run>
+    </groups>
+    <parameter name="retry_count" value="1"/>
+
+    <test name="Regression V5">
+        <packages>
+            <package name="web.caseintake.inboxitems.*"/>
+            <package name="web.caseintake.intakeitems.*"/>
+            <package name="web.caseprocessing.print.*"/>
+        </packages>
+    </test>
+</suite>

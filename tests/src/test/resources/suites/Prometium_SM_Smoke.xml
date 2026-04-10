@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Promethium - SM Smoke Cases" parallel="classes" thread-count="1">
+
+    <test name="Promethium - SM Smoke Cases">
+        <classes>
+            <class name="web.promethium_sm.actionSecurity.VerifyReportEditDeleteFunc_ELEM152495"/>
+            <class name="web.promethium_sm.filters.VerifyReportTypeFilter_ELEM152366"/>
+            <class name="web.promethium_sm.filters.VerifyReportTypeFilter_ELEM152375"/>
+            <class name="web.promethium_sm.filters.VerifySignificantFilter_ELEM151576"/>
+        </classes>
+    </test>
+</suite>

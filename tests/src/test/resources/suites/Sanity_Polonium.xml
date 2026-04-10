@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Sanity Polonium" parallel="classes" thread-count="4">
+    <test name="Sanity Test">
+        <groups>
+            <run>
+                <include name="SanityV7"/>
+                <include name="SanityV8"/>
+                <include name="SanityV9"/>
+                <exclude name="Japan"/>
+            </run>
+        </groups>
+        <packages>
+            <package name="web.caseintake.*"/>
+            <package name="web.caseprocessing.*"/>
+            <package name="web.polonium.*"/>
+        </packages>
+    </test>
+</suite>

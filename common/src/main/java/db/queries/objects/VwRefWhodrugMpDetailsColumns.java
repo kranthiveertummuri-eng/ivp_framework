@@ -1,0 +1,17 @@
+package db.queries.objects;
+
+public enum VwRefWhodrugMpDetailsColumns {
+    PRODUCT_NAME,
+    GENERIC_NAME,
+    COUNTRY_NAME,
+    MEDICINAL_PROD_ID,
+    FORMULATION_NAME,
+    IVP_FORMULATION_ID,
+    STRENGTH,
+    IVP_STRENGTH,
+    IVP_STRENGTH_UNIT,
+    MAH,
+    INGREDIENT_CSV,
+    WHODRUG_DATE_VERSION,
+    ATC_DESCRIPTION
+}

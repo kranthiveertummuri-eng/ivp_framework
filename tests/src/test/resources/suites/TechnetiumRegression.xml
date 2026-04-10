@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="TechnetiumRegression" parallel="classes" thread-count="4">
+
+    <parameter name="retry_count" value="1"/>
+    <test name="Technetium - Sanity">
+        <classes>
+            <class name="web.Technetium.CI.DVR.V_8_1.ELEM_167396_CI_E2B_R3_VerifyDVRSeverityHasReducedToWarning"/>
+            <class name="web.Technetium.CI.DVR.V_8_1.ELEM_167561_CI_E2B_R3_VerifyDVRSeverityHasReducedToWarning"/>
+            <class name="web.Technetium.CI.DVR.V_8_1.ELEM_167613_CI_E2B_R3_VerifyDVRSeverityHasReducedToWarning"/>
+            <class name="web.Technetium.CI.DVR.V_8_1.ELEM_167617_CI_E2B_R3_VerifyDVRSeverityHasReducedToWarning"/>
+            <class name="web.Technetium.CI.DVR.V_8_1.ELEM_167620_CI_E2B_R3_VerifyDVRSeverityHasReducedToWarning"/>
+            <class name="web.Technetium.CI.DVR.V_8_1.ELEM_167622_CI_E2B_R3_VerifyDVRSeverityHasReducedToWarning"/>
+            <class name="web.Technetium.CI.DVR.V_8_1.ELEM_167664_CI_E2B_R3_VerifyDVRSeverityHasReducedToWarning"/>
+            <class name="web.Technetium.CI.DVR.V_8_1.ELEM_167666_CI_E2B_R3_VerifyDVRSeverityHasReducedToWarning"/>
+            <class name="web.Technetium.CI.DVR.V_8_1.ELEM_167667_CI_E2B_R3_VerifyDVRSeverityHasReducedToWarning"/>
+
+            <class name="web.Technetium.CI.E2B.V_8_1.ELEM_166959_CI_E2B_R3_VerifyInboxesAndRelatedIntakesForMultipleReceiverIds"/>
+            <class name="web.Technetium.CI.E2B.V_8_1.ELEM_166958_CI_E2B_R2_VerifyInboxesAndRelatedIntakesForMultipleReceiverIds"/>
+
+            <class name="web.Technetium.CI.BulkPrint.V_8_1.ELEM_166452_CI_BulkPrint_VerifyGenderIdentificationInBulkPrint"/>
+            <class name="web.Technetium.CI.BulkPrint.V_8_1.ELEM_166453_CI_BulkPrint_VerifyGenderIdentificationInBulkPrint"/>
+            <class name="web.Technetium.CI.IntakePrint.V_8_1.ELEM_166451_CI_IntakePrint_VerifyGenderIdentificationInIntakePrint"/>
+            <class name="web.Technetium.CP.CasePrint.V_8_1.ELEM_166433_CP_CasePrint_VerifyGenderIdentificationInCasePrint"/>
+            <class name="web.Technetium.CP.CasePrint.V_8_1.ELEM_166434_CP_CasePrint_VerifyGenderIdentificationInCasePrint"/>
+            <class name="web.Technetium.CP.BulkPrint.V_8_1.ELEM_166436_CP_BulkPrint_VerifyGenderIdentificationInBulkPrint"/>
+            <class name="web.Technetium.CP.BulkPrint.V_8_1.ELEM_166437_CP_BulkPrint_VerifyGenderIdentificationInBulkPrint"/>
+
+            <class name="web.Technetium.CI.E2BViewer.V_8.ELEM_166838_CI_E2B_R3_VerifyReporterStatePopulated"/>
+            <class name="web.Technetium.CI.E2B.V_8_1.ELEM_167157_CI_E2B_R3_VerifyLRD_MRD_CRDInIntake"/>
+            <class name="web.Technetium.CI.E2B.V_8_1.ELEM_167205_CI_E2B_R2_VerifyLRD_MRD_CRDInIntake"/>
+
+            <class name="web.Technetium.CI.ACK.V_8_1.ELEM_166965_CI_E2B_R2EMA_VerifyIntakeNumberInPositiveACKForR2EMASingleICSR"/>
+
+
+                    </classes>
+                </test>
+            </suite>

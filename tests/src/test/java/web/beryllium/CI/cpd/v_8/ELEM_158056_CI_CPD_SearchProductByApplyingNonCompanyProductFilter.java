@@ -1,0 +1,72 @@
+package web.beryllium.CI.cpd.v_8;
+
+import data.constans.UIStrings;
+import data.dto.CPDSearchFieldsForDto;
+import data.enums.AppUser;
+import data.enums.salesforce.SfAppName;
+import data.models.caseintake.IntakeComponentModel;
+import data.picklists.CaseCategorySnowflake;
+import data.picklists.CaseTypeSnowflake;
+import data.picklists.CountrySnowflake;
+import data.picklists.PeriodicReportingCaseTypeSnowflake;
+import domain.web.featuresimpl.api.CreateIntakeFeature;
+import domain.web.featuresimpl.caseintake.intakeitems.NavigateToIntake_Impl;
+import domain.web.featuresimpl.salesforce.login.LoginAndSwitchApp_Impl;
+import domain.web.featuresimpl.whole_test.beryllium.cpd.ELEM_158056_Impl;
+import io.qameta.allure.TmsLink;
+import io.qameta.allure.TmsLinks;
+import org.testng.annotations.BeforeClass;
+import org.testng.annotations.Test;
+import web.salesforce.NoLoginWebTest;
+
+import java.time.LocalDate;
+import java.util.List;
+
+import static db.labels.UiSheetLabelsFromSnowflake_A_C.APPROVAL_NAME__COMPANY_PRODUCT_DICTIONARY__RESULTS;
+import static db.labels.UiSheetLabelsFromSnowflake_A_C.COUNTRY_REGION__COMPANY_PRODUCT_DICTIONARY__RESULTS;
+import static db.labels.UiSheetLabelsFromSnowflake_D_L.*;
+import static db.labels.UiSheetLabelsFromSnowflake_M_Z.STRENGTH_UNIT__COMPANY_PRODUCT_DICTIONARY__RESULTS;
+
+public class ELEM_158056_CI_CPD_SearchProductByApplyingNonCompanyProductFilter extends NoLoginWebTest {
+    private IntakeComponentModel intakeModel;
+    private CPDSearchFieldsForDto cpdSearchFieldsForDto;
+    private List<String> expectedColumns;
+
+    @BeforeClass(alwaysRun = true)
+    public void beforeClass_ELEM_158056_CI() {
+        intakeModel = IntakeComponentModel.builder()
+                .countryOfIncidence(CountrySnowflake.US.getLabelLocalized())
+                .caseCategory(CaseCategorySnowflake.CLINICAL_TRIAL.getLabelLocalized())
+                .caseType(CaseTypeSnowflake.SOLICITED.getCode())
+                .periodicReportingCaseType(PeriodicReportingCaseTypeSnowflake.CT_SPON.getCode())
+                .localReceiptDate(LocalDate.now().minusDays(2))
+                .manufacturerReceiptDate(LocalDate.now().minusDays(1))
+                .build();
+
+        cpdSearchFieldsForDto = CPDSearchFieldsForDto.builder()
+                .productType(UIStrings.NON_COMPANY_PRODUCT)
+                .productTypes(List.of(UIStrings.COMPANY_PRODUCT,UIStrings.NON_COMPANY_PRODUCT))
+                .country(UIStrings.EMPTY_STRING)
+                .build();
+
+        expectedColumns = List.of(
+                APPROVAL_NAME__COMPANY_PRODUCT_DICTIONARY__RESULTS.getLocalizedLabel(),
+                INGREDIENTS__COMPANY_PRODUCT_DICTIONARY__RESULTS.getLocalizedLabel(),
+                FORMULATION__COMPANY_PRODUCT_DICTIONARY__RESULTS.getLocalizedLabel(),
+                STRENGTH_UNIT__COMPANY_PRODUCT_DICTIONARY__RESULTS.getLocalizedLabel(),
+                COUNTRY_REGION__COMPANY_PRODUCT_DICTIONARY__RESULTS.getLocalizedLabel(),
+                LICENSE_TYPE__COMPANY_PRODUCT_DICTIONARY__RESULTS.getLocalizedLabel());
+    }
+
+
+    @TmsLinks({@TmsLink("ELEM-158056")})
+    @Test(groups = {"Beryllium", "ELEM-158056", "English", "Formal", "V8"},
+            alwaysRun = true, description = "V8 | CI/CP | CPD Browser | Verify user is able to search product by applying \"Company Product\" filter")
+    public void ELEM_158056_CI_CPD_SearchProductByApplyingCompanyProductFilter_TC() {
+        add(new LoginAndSwitchApp_Impl(AppUser.CASE_INTAKE_US_SUPERVISOR, SfAppName.CASE_INTAKE)).trigger();
+        add(new CreateIntakeFeature(AppUser.CASE_INTAKE_US_SUPERVISOR, intakeModel)).trigger();
+        add(new NavigateToIntake_Impl(intakeModel.getIntakeId())).trigger();
+        add(new ELEM_158056_Impl(cpdSearchFieldsForDto,expectedColumns)).trigger();
+
+    }
+}

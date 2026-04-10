@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="V6 Formal" parallel="methods" thread-count="4">
+    <test name="V6 Formal">
+        <packages>
+            <package name="web.caseintake.inboxitems.ELEM_104710.*"/>
+            <package name="web.caseprocessing.bulkprint.*"/>
+            <package name="web.caseintake.intakeitems.bulkprint.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_97375.ELEM_99174.*"/>
+            <package name="web.caseintake.intakeitems.ELEM_94361.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_92124.*"/>
+            <package name="web.caseintake.inboxitems.ELEM_92114.*"/>
+        </packages>
+    </test>
+</suite>

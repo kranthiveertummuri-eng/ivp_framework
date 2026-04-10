@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+<suite name="Case Intake Validation Rules" parallel="methods" thread-count="3">
+    <test name="Case Overview">
+        <classes>
+            <class name="web.caseintake.intakeitems.ELEM_50459.VerifyStudyConfirmationDisplayedTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_50459.VerifyLiteratureConfirmationDisplayedTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_42219.VerifyEditInitialFollowUpMandatoryErrorsTest"/>
+        </classes>
+    </test>
+    <test name="Event Section">
+        <packages>
+            <package name="web.caseintake.intakeitems.codings.meddra.*"/>
+        </packages>
+    </test>
+    <test name="Case Intake">
+        <classes>
+            <class name="web.caseintake.intakeitems.codings.whodrug.WhoDrugSystemCodingDoesNotStartIfProductNameAsReportedBlankTest"/>
+            <class name="web.caseintake.intakeitems.ELEM_40504.VerifyAllWarningsOnModalWindowTest"/>
+        </classes>
+    </test>
+    <test name="Patient Section">
+        <classes>
+            <class name="web.caseintake.intakeitems.validationrules.VerifyPatientSectionRuleSetTest"/>
+        </classes>
+    </test>
+    <test name="Product Section">
+        <classes>
+            <class name="web.beryllium.CI.whodd.v_6.ELEM_19362_WhoDrugSystemCodingOneResultTest"/>
+        </classes>
+    </test>
+</suite>
